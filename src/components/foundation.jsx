@@ -43,7 +43,15 @@ export default function Foundation({ eviu = false }) {
   const [clock, setClock] = useState(0);
   const routePath = `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${eviu ? 'eviu' : 'foundation'}/`;
   const lessonHref = (id) => `${routePath}?lesson=${encodeURIComponent(id)}`;
-  const selected = lessons.find((item) => item.id === selectedId) || null;
+  const selectedIndex = lessons.findIndex((item) => item.id === selectedId);
+  const selected = selectedIndex >= 0 ? lessons[selectedIndex] : null;
+  const prevLesson = selectedIndex > 0 ? lessons[selectedIndex - 1] : null;
+  const nextLesson =
+    selectedIndex >= 0 && selectedIndex < lessons.length - 1 ? lessons[selectedIndex + 1] : null;
+  const selectLesson = (item) => {
+    window.history.pushState(null, '', `${routePath}?lesson=${encodeURIComponent(item.id)}`);
+    setSelectedId(item.id);
+  };
   const load = useCallback(async () => {
     setBusy(true);
     setError('');
@@ -139,8 +147,11 @@ export default function Foundation({ eviu = false }) {
           </Button>
           <h2 className="course-reading-title">{selected.title}</h2>
           <MarkdownWorkspace
+            key={selected.id}
             foundation={selected}
             repeatCompletion
+            onPrevLesson={prevLesson ? () => selectLesson(prevLesson) : null}
+            onNextLesson={nextLesson ? () => selectLesson(nextLesson) : null}
             onFoundationComplete={(completedAt, completionCount, completionHistory) => {
               setClock(Date.now());
               setLessons((current) =>

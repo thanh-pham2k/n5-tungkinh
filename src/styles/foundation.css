@@ -193,18 +193,31 @@
   background: var(--paper);
   display: flex;
   justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-2);
   position: relative;
   z-index: 10;
 }
 .foundation-completion-actions .button {
   min-width: 160px;
 }
+.foundation-completion-actions .foundation-nav-button {
+  min-width: 44px;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
 @media (max-width: 600px) {
   .foundation-completion-actions {
     width: 100%;
   }
-  .foundation-completion-actions .button {
-    width: 100%;
+  .foundation-completion-actions .button:not(.foundation-nav-button) {
+    flex: 1;
+    min-width: 0;
   }
 }
 .foundation-page .markdown-page #lesson-output {
