@@ -43,6 +43,23 @@ export const StructureTopic = z
           .strict(),
       )
       .min(1),
+    presentation: z
+      .object({
+        videoUrl: z.string().optional(),
+        sentences: z
+          .array(
+            z.union([
+              z.string(),
+              z.object({
+                text: z.string().min(1),
+                audioUrl: z.string().optional(),
+                keywords: z.array(z.string()).optional(),
+              }),
+            ]),
+          )
+          .optional(),
+      })
+      .optional(),
   })
   .strict();
 export const SpeakingTopic = z
@@ -61,6 +78,23 @@ export const SpeakingTopic = z
           .strict(),
       )
       .min(1),
+    presentation: z
+      .object({
+        videoUrl: z.string().optional(),
+        sentences: z
+          .array(
+            z.union([
+              z.string(),
+              z.object({
+                text: z.string().min(1),
+                audioUrl: z.string().optional(),
+                keywords: z.array(z.string()).optional(),
+              }),
+            ]),
+          )
+          .optional(),
+      })
+      .optional(),
   })
   .strict();
 export const MAX_SOURCE_BYTES = 1_000_000;
