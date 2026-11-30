@@ -143,6 +143,8 @@ export function SpeakingQuestions({ active }) {
     [part, setPart] = useState('');
   const topics = data?.speaking || [],
     topic = restored || topics[index],
+    activePresentation =
+      topic?.presentation || (/work/i.test(topic?.topic || '') ? WORK_PRESENTATION_FALLBACK : null),
     questions =
       topic?.questions.filter((question) => !part || String(question.part) === part) || [];
   useEffect(() => {
@@ -203,30 +205,27 @@ export function SpeakingQuestions({ active }) {
           Part 3: nêu quan điểm và giải thích ở mức xã hội.
         </p>
       </details>
-      <SpeakingPresentation
-        presentation={
-          topic?.presentation ||
-          (/work/i.test(topic?.topic || '') ? WORK_PRESENTATION_FALLBACK : null)
-        }
-      />
-      <div className="reference-list">
-        {questions.map((question) => (
-          <article className="study-card speaking-card" key={question.id}>
-            <span className="badge">Part {question.part}</span>
-            <h2>{question.text}</h2>
-            {question.points && (
-              <div className="cue-points">
-                <strong>You should say:</strong>
-                <ul>
-                  {question.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </article>
-        ))}
-      </div>
+      <SpeakingPresentation presentation={activePresentation} />
+      {!activePresentation && (
+        <div className="reference-list">
+          {questions.map((question) => (
+            <article className="study-card speaking-card" key={question.id}>
+              <span className="badge">Part {question.part}</span>
+              <h2>{question.text}</h2>
+              {question.points && (
+                <div className="cue-points">
+                  <strong>You should say:</strong>
+                  <ul>
+                    {question.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </article>
+          ))}
+        </div>
+      )}
       {data && !questions.length && (
         <EmptyState title="Chưa có câu hỏi phù hợp.">
           Thử chọn phần thi hoặc chủ đề khác.

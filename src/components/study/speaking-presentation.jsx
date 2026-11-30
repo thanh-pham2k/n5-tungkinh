@@ -141,9 +141,18 @@ export function SpeakingPresentation({ presentation }) {
       {videoUrl && (
         <video
           controls
+          loop
           preload="metadata"
           src={videoUrl}
-          style={{ width: '100%', borderRadius: '10px', marginBottom: '14px' }}
+          style={{
+            display: 'block',
+            width: '100%',
+            aspectRatio: '16 / 9',
+            objectFit: 'cover',
+            background: 'transparent',
+            borderRadius: '10px',
+            marginBottom: '14px',
+          }}
         />
       )}
 
