@@ -7,13 +7,45 @@ function normalizeSentences(rawSentences) {
   if (!Array.isArray(rawSentences)) return [];
   return rawSentences
     .map((item) => {
-      if (typeof item === 'string') return { text: item, audioUrl: null };
+      if (typeof item === 'string') return { text: item, audioUrl: null, keywords: [] };
       if (item && typeof item.text === 'string') {
-        return { text: item.text, audioUrl: item.audioUrl || null };
+        return {
+          text: item.text,
+          audioUrl: item.audioUrl || null,
+          keywords: Array.isArray(item.keywords) ? item.keywords.filter(Boolean) : [],
+        };
       }
       return null;
     })
     .filter(Boolean);
+}
+
+function renderHighlightedText(text, keywords) {
+  if (!keywords || keywords.length === 0) return text;
+  const escaped = keywords
+    .slice()
+    .sort((a, b) => b.length - a.length)
+    .map((kw) => kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const regex = new RegExp(`(${escaped.join('|')})`, 'gi');
+  const parts = text.split(regex);
+  return parts.map((part, i) => {
+    const isMatch = keywords.some((kw) => kw.toLowerCase() === part.toLowerCase());
+    if (!isMatch) return part;
+    return (
+      <mark
+        key={i}
+        style={{
+          background: 'rgba(186, 230, 253, 0.6)',
+          color: 'inherit',
+          padding: '1px 6px',
+          borderRadius: '6px',
+          borderBottom: '2px solid rgba(2, 132, 199, 0.45)',
+        }}
+      >
+        {part}
+      </mark>
+    );
+  });
 }
 
 export function SpeakingPresentation({ presentation }) {
@@ -123,13 +155,15 @@ export function SpeakingPresentation({ presentation }) {
     stopRef.current = false;
     setIsPlaying(true);
 
-    for (const idx of indices) {
-      for (let r = 0; r < repeatCount; r++) {
+    while (!stopRef.current) {
+      for (const idx of indices) {
+        for (let r = 0; r < repeatCount; r++) {
+          if (stopRef.current) break;
+          setActiveSentence(idx);
+          await playSentenceOnce(sentences[idx]);
+        }
         if (stopRef.current) break;
-        setActiveSentence(idx);
-        await playSentenceOnce(sentences[idx]);
       }
-      if (stopRef.current) break;
     }
 
     setIsPlaying(false);
@@ -276,7 +310,7 @@ export function SpeakingPresentation({ presentation }) {
                         opacity: isChecked || isCurrent ? 1 : 0.65,
                       }}
                     >
-                      {item.text}
+                      {renderHighlightedText(item.text, item.keywords)}
                     </span>
                   </label>
                 </li>
