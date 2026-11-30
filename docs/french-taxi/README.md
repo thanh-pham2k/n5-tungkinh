@@ -1,6 +1,6 @@
 # Le Nouveau Taxi 1 · 24 bài
 
-Chương trình tiếng Pháp trình độ A1 theo 6 Unité (24 Leçon) với lý thuyết tinh gọn, từ vựng, tình huống giao tiếp và hệ thống bài tập tương tác `quiz-deck`.
+Chương trình tiếng Pháp trình độ A1 theo 6 Unité (24 Leçon) với lý thuyết tinh gọn, từ vựng, tình huống giao tiếp, sơ đồ trực quan, flashcard và hệ thống bài tập tương tác `quiz-deck`.
 
 ## Danh sách bài học
 

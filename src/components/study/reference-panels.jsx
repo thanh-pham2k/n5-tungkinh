@@ -4,6 +4,7 @@ import useStudyLibrary from '../../hooks/use-study-library';
 import SavedLessons from './saved-lessons';
 import usePracticeData from '../../hooks/use-practice-data';
 import { Button, EmptyState, RubyText, Status } from '../ui/primitives';
+import { SpeakingPresentation } from './speaking-presentation';
 export function SentenceStructures({ onPractice, active }) {
   const library = useStudyLibrary('structures');
   const [restored, setRestored] = useState(null),
@@ -80,6 +81,60 @@ export function SentenceStructures({ onPractice, active }) {
     </div>
   );
 }
+const WORK_PRESENTATION_FALLBACK = {
+  videoUrl: '/media/speaking/work-and-my-career.webm',
+  sentences: [
+    {
+      text: "Today, I'd like to talk about my job, my experience, and my future career goals.",
+      audioUrl: '/media/speaking/work-and-my-career/s01.wav',
+    },
+    {
+      text: 'I work as a software engineer.',
+      audioUrl: '/media/speaking/work-and-my-career/s02.wav',
+    },
+    {
+      text: 'Every day, I write code, fix bugs, and discuss technical problems with my colleagues.',
+      audioUrl: '/media/speaking/work-and-my-career/s03.wav',
+    },
+    {
+      text: 'What I enjoy most is solving problems because it helps me learn new things.',
+      audioUrl: '/media/speaking/work-and-my-career/s04.wav',
+    },
+    {
+      text: 'When I started my career, I mainly handled simple tasks.',
+      audioUrl: '/media/speaking/work-and-my-career/s05.wav',
+    },
+    {
+      text: 'Now, I work on more complex systems.',
+      audioUrl: '/media/speaking/work-and-my-career/s06.wav',
+    },
+    {
+      text: 'One of my achievements was developing a new feature for a business application.',
+      audioUrl: '/media/speaking/work-and-my-career/s07.wav',
+    },
+    {
+      text: 'This experience taught me the importance of teamwork and communication.',
+      audioUrl: '/media/speaking/work-and-my-career/s08.wav',
+    },
+    {
+      text: 'I value job security and career growth more than a high salary alone.',
+      audioUrl: '/media/speaking/work-and-my-career/s09.wav',
+    },
+    {
+      text: 'I believe AI will change the way we work, so continuous learning is essential.',
+      audioUrl: '/media/speaking/work-and-my-career/s10.wav',
+    },
+    {
+      text: 'My goal is to become a senior software engineer and build useful products.',
+      audioUrl: '/media/speaking/work-and-my-career/s11.wav',
+    },
+    {
+      text: 'Overall, I enjoy my career and want to keep improving my skills.',
+      audioUrl: '/media/speaking/work-and-my-career/s12.wav',
+    },
+  ],
+};
+
 export function SpeakingQuestions({ active }) {
   const library = useStudyLibrary('speaking');
   const [restored, setRestored] = useState(null);
@@ -148,6 +203,12 @@ export function SpeakingQuestions({ active }) {
           Part 3: nêu quan điểm và giải thích ở mức xã hội.
         </p>
       </details>
+      <SpeakingPresentation
+        presentation={
+          topic?.presentation ||
+          (/work/i.test(topic?.topic || '') ? WORK_PRESENTATION_FALLBACK : null)
+        }
+      />
       <div className="reference-list">
         {questions.map((question) => (
           <article className="study-card speaking-card" key={question.id}>
