@@ -152,47 +152,49 @@ export function SpeakingPresentation({ presentation }) {
           <div
             style={{
               display: 'flex',
-              flexWrap: 'wrap',
               alignItems: 'center',
               justifyContent: 'space-between',
-              gap: '10px',
+              gap: '12px',
               marginBottom: '12px',
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <Button type="button" onClick={handlePlay}>
-                {isPlaying ? 'Dừng' : 'Phát'}
-              </Button>
-              <label
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  whiteSpace: 'nowrap',
-                }}
+              <Button
+                type="button"
+                onClick={handlePlay}
+                aria-label={isPlaying ? 'Dừng' : 'Phát'}
+                style={{ minWidth: '44px', padding: '8px 12px', fontSize: '18px' }}
               >
-                <input
-                  type="checkbox"
-                  checked={sentences.length > 0 && selected.every(Boolean)}
-                  onChange={(e) => setSelected(sentences.map(() => e.target.checked))}
-                  style={{ width: '18px', height: '18px', cursor: 'pointer' }}
-                />
-                Chọn tất cả
-              </label>
+                {isPlaying ? '⏹️' : '▶️'}
+              </Button>
+              <input
+                type="checkbox"
+                checked={sentences.length > 0 && selected.every(Boolean)}
+                onChange={(e) => setSelected(sentences.map(() => e.target.checked))}
+                aria-label="Chọn tất cả"
+                title="Chọn tất cả"
+                style={{
+                  width: '22px',
+                  height: '22px',
+                  cursor: 'pointer',
+                  accentColor: 'var(--ink, #111)',
+                }}
+              />
             </div>
 
             <label
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: '8px',
-                fontWeight: 600,
+                gap: '6px',
+                fontWeight: 700,
                 whiteSpace: 'nowrap',
               }}
+              title="Số lần lặp mỗi câu"
             >
-              Lặp mỗi câu
+              <span aria-hidden="true" style={{ fontSize: '18px' }}>
+                🔁
+              </span>
               <input
                 type="number"
                 min={1}
@@ -204,15 +206,14 @@ export function SpeakingPresentation({ presentation }) {
                 }}
                 aria-label="Số lần lặp mỗi câu"
                 style={{
-                  width: '68px',
-                  padding: '6px 10px',
+                  width: '56px',
+                  padding: '6px 8px',
                   borderRadius: '8px',
                   border: '2px solid var(--ink, #111)',
                   fontWeight: 700,
                   textAlign: 'center',
                 }}
               />
-              lần
             </label>
           </div>
 
