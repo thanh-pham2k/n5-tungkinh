@@ -23,6 +23,9 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
   await page.locator('.foundation-lesson').first().click();
   const reading = page.locator('.course-reading');
   await expect(reading.locator('.lesson-deck').first()).toBeVisible();
+  await expect(reading.getByText('bị dính CSS do copy từ giao diện ChatGPT')).toHaveCount(0);
+  await expect(reading.locator('.mermaid-card svg').first()).toBeVisible();
+  await expect(reading.locator('.lesson-error')).toHaveCount(0);
 
   await reading.getByRole('button', { name: 'Đánh dấu hoàn thành', exact: true }).click();
   await expect(reading.getByRole('button', { name: 'Bỏ đánh dấu hoàn thành' })).toBeVisible();
