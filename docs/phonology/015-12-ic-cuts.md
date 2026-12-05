@@ -1,16 +1,16 @@
-# **12 – IC Cuts (Phân tích thành tố trực tiếp)**
+# 12 – IC Cuts (Phân tích thành tố trực tiếp)
 
-## **TL;DR**
+## TL;DR
 
-- **Immediate Constituents (ICs):** Hai thành phần trực tiếp tạo nên một cấu trúc từ tại mỗi bước phân tích.
-- **IC Division:** Chia từ thành hai thành phần có nghĩa, tiếp tục chia cho đến khi còn các Morphemes.
-- **Ba nguyên tắc:** Tách biến tố trước, ưu tiên thành phần đứng độc lập và đảm bảo quan hệ về nghĩa.
+- **Immediate constituents (ICs):** Hai thành phần trực tiếp tạo nên một cấu trúc từ tại mỗi bước phân tích.
+- **IC division:** Chia từ thành hai thành phần có nghĩa rồi tiếp tục chia cho đến khi còn các morphemes.
+- **Ba nguyên tắc:** Tách biến tố trước, ưu tiên thành phần đứng độc lập và đảm bảo quan hệ nghĩa.
 
-## **1. Immediate Constituents – Thành tố trực tiếp**
+## 1. Immediate Constituents – Thành tố trực tiếp
 
 Quan sát từ *meetings* (những cuộc họp).
 
-Từ này gồm ba Morphemes: *meet*, *-ing* và *-s*. Tuy nhiên, chúng không được kết hợp đồng thời.
+Từ này gồm ba morphemes: *meet*, *-ing* và *-s*, nhưng chúng không kết hợp đồng thời.
 
 ```mermaid
 flowchart TD
@@ -24,21 +24,25 @@ flowchart TD
 
 **Câu hỏi:** Khi phân tích *unhappiness*, nên tách *un-* hay *-ness* trước?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
-**Immediate Constituents (ICs)** là các thành phần trực tiếp tạo nên một cấu trúc tại một cấp độ phân tích.
+**Immediate constituents (ICs)** là hai thành phần trực tiếp tạo nên một cấu trúc tại một cấp độ phân tích.
 
-**IC Division** là phương pháp chia một từ thành hai thành phần, sau đó tiếp tục chia từng thành phần cho đến khi không thể chia nhỏ hơn về mặt hình thái.
+**IC division** chia từ thành hai thành phần rồi tiếp tục chia từng phần cho đến khi không thể tách nhỏ hơn về mặt hình thái.
 
 Ví dụ: *meetings*.
 
-LevelIC Division1meeting + -s2meet + -ingFinal morphemesmeet, -ing, -s
+| Level | IC Division |
+| --- | --- |
+| 1 | meeting + -s |
+| 2 | meet + -ing |
+| Final morphemes | meet, -ing, -s |
 
-Các Morphemes nhỏ nhất thu được ở cuối quá trình được gọi là **Ultimate Constituents (UCs)**.
+Ta gọi các morphemes nhỏ nhất thu được ở cuối quá trình là **ultimate constituents (UCs)**.
 
-### **1.2. Morpheme Division vs. IC Division**
+### 1.2. Morpheme Division vs. IC Division
 
-Biết một từ chứa những Morphemes nào chưa đủ. Cần xác định chúng kết hợp theo thứ tự nào.
+Biết một từ chứa những morphemes nào vẫn chưa đủ; ta cần xác định thứ tự kết hợp của chúng.
 
 Ví dụ: *teachers*.
 
@@ -50,11 +54,14 @@ flowchart TD
     B --> E["-er"]
 ```
 
-MethodKết quảMorpheme Divisionteach + -er + -sIC Division(teach + -er) + -s
+| Method | Kết quả |
+| --- | --- |
+| Morpheme Division | teach + -er + -s |
+| IC Division | (teach + -er) + -s |
 
-Morpheme Division xác định các hình vị. IC Division xác định cả hình vị và quan hệ cấu tạo giữa chúng.
+Morpheme division liệt kê các hình vị; IC division chỉ rõ cả hình vị lẫn quan hệ cấu tạo giữa chúng.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -62,13 +69,13 @@ quiz-deck
 S12-P1-02 | single_choice | Hai immediate constituents ở cấp độ đầu tiên của workers là gì? | work và -ers | -er và -s | work và -s | worker và -s | 4 | Worker được hình thành trước khi thêm biến tố số nhiều -s.
 S12-P1-03 | single_choice | Một sinh viên chia friendliness thành friend, -ly và -ness rồi cho rằng đã hoàn thành IC Division. Cần bổ sung gì? | Thứ tự kết hợp friendly + -ness rồi friend + -ly | Phiên âm IPA | Số lượng âm tiết | Vị trí trọng âm | 1 | IC Division cần thể hiện quan hệ cấu tạo theo từng cấp độ.`
 
-## **2. How to Cut the Constituents of a Word?**
+## 2. How to Cut the Constituents of a Word?
 
-Để phân tích đúng, áp dụng ba nguyên tắc sau.
+Áp dụng ba nguyên tắc sau để phân tích đúng.
 
-### **2.1. Rule 1 – Tách Inflectional Suffix trước**
+### 2.1. Rule 1 – Tách Inflectional Suffix trước
 
-Nếu từ kết thúc bằng hậu tố biến tố, lần cắt đầu tiên nên tách hậu tố đó khỏi phần còn lại.
+Nếu từ kết thúc bằng inflectional suffix, lần cắt đầu tiên tách hậu tố đó khỏi phần còn lại.
 
 Ví dụ: *malformations*.
 
@@ -82,17 +89,25 @@ flowchart TD
     E --> G["-ation"]
 ```
 
-*-s* được tách trước vì đây là Inflectional Suffix biểu thị số nhiều.
+Ta tách *-s* trước vì đây là inflectional suffix biểu thị số nhiều.
 
-WordFirst IC Cutpreconceivedpreconceive + -edmalformationsmalformation + -sdevelopmentsdevelopment + -s
+| Word | First IC Cut |
+| --- | --- |
+| preconceived | preconceive + -ed |
+| malformations | malformation + -s |
+| developments | development + -s |
 
-**Lý do:** Derivation thường tạo từ vựng trước, sau đó Inflection bổ sung thông tin ngữ pháp.
+**Lý do:** Derivation tạo từ mới trước, rồi inflection bổ sung thông tin ngữ pháp sau.
 
-### **2.2. Rule 2 – Ưu tiên Free Form**
+### 2.2. Rule 2 – Ưu tiên Free Form
 
-Nếu có thể, ít nhất một trong hai Immediate Constituents nên là một dạng có thể đứng độc lập.
+Nếu có thể, ít nhất một trong hai immediate constituents nên là dạng đứng độc lập.
 
-WordFirst IC Cutenlargementenlarge + -mentindependentin- + dependentinsupportablein- + supportable
+| Word | First IC Cut |
+| --- | --- |
+| enlargement | enlarge + -ment |
+| independent | in- + dependent |
+| insupportable | in- + supportable |
 
 Ví dụ: *enlargement*.
 
@@ -104,21 +119,24 @@ flowchart TD
     B --> E["large (Adj)"]
 ```
 
-*Enlarge* là một từ có thể đứng độc lập và là Base trực tiếp nhận hậu tố *-ment*.
+*Enlarge* đứng độc lập được và là base trực tiếp nhận hậu tố *-ment*.
 
-Đây là nguyên tắc ưu tiên, không phải điều kiện bắt buộc. Một số từ chứa Bound Bases không thể đứng độc lập.
+Đây là nguyên tắc ưu tiên, không phải điều kiện bắt buộc: nhiều từ chứa bound bases không thể đứng độc lập.
 
-### **2.3. Rule 3 – Đảm bảo quan hệ về nghĩa**
+### 2.3. Rule 3 – Đảm bảo quan hệ về nghĩa
 
-Các thành phần được tách phải có nghĩa liên quan đến nghĩa tổng thể của từ.
+Hai thành phần tách ra phải có nghĩa liên quan đến nghĩa tổng thể của từ.
 
 Ví dụ: *restrain* (kiềm chế).
 
-IC CutKết quảrest + rainSai: nghỉ ngơi + mưa không tạo nghĩa kiềm chếre- + strainPhù hợp hơn theo cách phân tích của môn học
+| IC Cut | Kết quả |
+| --- | --- |
+| rest + rain | Sai: nghỉ ngơi + mưa không tạo nghĩa kiềm chế |
+| re- + strain | Phù hợp hơn theo cách phân tích của môn học |
 
-Không nên chia từ chỉ vì nhận ra những chuỗi chữ giống các từ độc lập.
+Đừng chia từ chỉ vì thấy chuỗi chữ cái giống các từ độc lập.
 
-### **2.4. Thứ tự cấu tạo và ý nghĩa**
+### 2.4. Thứ tự cấu tạo và ý nghĩa
 
 Xét từ *unlockable*.
 
@@ -142,15 +160,26 @@ flowchart TD
 
 Cách 2: *unlock* + *-able* → Có thể mở khóa được.
 
-Cùng ba Morphemes nhưng thứ tự kết hợp khác nhau tạo ra hai nghĩa khác nhau. Vì vậy, cần xét ngữ cảnh khi thực hiện IC Division.
+Cùng ba morphemes nhưng thứ tự kết hợp khác nhau tạo ra hai nghĩa khác nhau. Vì vậy, hãy xét ngữ cảnh khi thực hiện IC division.
 
-### **2.5. Phân tích các từ thực tế**
+### 2.5. Phân tích các từ thực tế
 
-WordFirst IC CutMorphemesCountitemizeditemize + -editem, -ize, -ed3preprofessionalpre- + professionalpre-, pro-, fess, -ion, -al5newspaperdomnewspaper + -domnews, paper, -dom3counterdeclarationcounter- + declarationcounter-, de-, clar, -ation4malconstructionmal- + constructionmal-, con-, struct, -ion4contradictorycontradict + -orycontra-, dict, -ory3disenthronedis- + enthronedis-, en-, throne3midafternoonmid- + afternoonmid-, after, noon3IcelandicIceland + -icIce, land, -ic3supernaturalsuper- + naturalsuper-, nature, -al3
+| Word | First IC Cut | Morphemes | Count |
+| --- | --- | --- | --- |
+| itemized | itemize + -ed | item, -ize, -ed | 3 |
+| preprofessional | pre- + professional | pre-, pro-, fess, -ion, -al | 5 |
+| newspaperdom | newspaper + -dom | news, paper, -dom | 3 |
+| counterdeclaration | counter- + declaration | counter-, de-, clar, -ation | 4 |
+| malconstruction | mal- + construction | mal-, con-, struct, -ion | 4 |
+| contradictory | contradict + -ory | contra-, dict, -ory | 3 |
+| disenthrone | dis- + enthrone | dis-, en-, throne | 3 |
+| midafternoon | mid- + afternoon | mid-, after, noon | 3 |
+| Icelandic | Iceland + -ic | Ice, land, -ic | 3 |
+| supernatural | super- + natural | super-, nature, -al | 3 |
 
-Bảng giữ cách phân tách hình vị của môn học. Một số từ có nguồn gốc Latin như *professional* và *declaration* có thể được phân tích khác nếu chỉ xét tiếng Anh hiện đại.
+Bảng giữ nguyên cách tách hình vị của môn học. Với các từ gốc Latin như *professional* hay *declaration*, tiếng Anh hiện đại có thể phân tích khác.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -158,9 +187,9 @@ quiz-deck
 S12-P2-02 | single_choice | Nếu unlockable mang nghĩa có thể mở khóa được thì lần cắt đầu tiên là gì? | unlock + -able | un- + lockable | un- + lock | lock + -able | 1 | Unlock là động từ nhận hậu tố -able để biểu thị khả năng mở khóa.
 S12-P2-03 | single_choice | Một sinh viên chia enlargement thành en- và largement. Nên sửa thế nào? | large + -ment | en- + large | enlarg + -ement | enlarge + -ment | 4 | Enlarge là free form nhận trực tiếp hậu tố -ment.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Unhappiness* nên được tách thành *unhappy* + *-ness* trước, sau đó tách *unhappy* thành *un-* + *happy*.
+Ta tách *unhappiness* thành *unhappy* + *-ness* trước, rồi tách *unhappy* thành *un-* + *happy*.
 
 ```mermaid
 flowchart TD
@@ -170,9 +199,9 @@ flowchart TD
     B --> E["happy (Adj)"]
 ```
 
-**Dấu hiệu tự kiểm tra:** Đọc sơ đồ từ dưới lên. Nếu từng bước kết hợp tạo ra nghĩa và từ loại phù hợp, cách phân tích có cơ sở.
+**Dấu hiệu tự kiểm tra:** Đọc sơ đồ từ dưới lên. Nếu mỗi bước kết hợp đều tạo ra nghĩa và từ loại hợp lý, cách phân tích có cơ sở.
 
-## **Mental Model – Quy trình IC Division**
+## Mental Model – Quy trình IC Division
 
 ```mermaid
 flowchart TD
@@ -186,11 +215,16 @@ flowchart TD
     F -->|"No"| G["Ultimate Constituents"]
 ```
 
-RuleQuestionExampleInflection firstCó biến tố ngoài cùng không?worker + -sFree formCó thành phần đứng độc lập không?enlarge + -mentMeaningNghĩa các thành phần có phù hợp không?unlock + -ableRecursive divisionCòn chia nhỏ được không?un- + happy
+| Rule | Question | Example |
+| --- | --- | --- |
+| Inflection first | Có biến tố ngoài cùng không? | worker + -s |
+| Free form | Có thành phần đứng độc lập không? | enlarge + -ment |
+| Meaning | Nghĩa các thành phần có phù hợp không? | unlock + -able |
+| Recursive division | Còn chia nhỏ được không? | un- + happy |
 
-**Lưu ý:** Tài liệu gọi các hình vị cuối cùng là Immediate Constituents. Bài học phân biệt rõ ICs là thành tố trực tiếp tại mỗi cấp độ, còn UCs là các thành tố nhỏ nhất cuối quá trình. Các ví dụ bổ sung nhằm minh họa thứ tự cấu tạo và sự mơ hồ về nghĩa.
+**Lưu ý:** Tài liệu gốc gọi các hình vị cuối cùng là immediate constituents. Bài học phân biệt rõ: ICs là thành tố trực tiếp tại mỗi cấp độ, còn UCs là các thành tố nhỏ nhất ở bước cuối. Các ví dụ bổ sung minh họa thứ tự cấu tạo và sự mơ hồ về nghĩa.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -207,6 +241,6 @@ S12-R10 | single_choice | Hai từ có cùng tập hợp morphemes có nhất th
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Immediate Constituents, Ultimate Constituents và ba nguyên tắc IC Division.
+- **Hiểu gì:** Immediate constituents, ultimate constituents và ba nguyên tắc IC division.
 - **Làm được gì:** Phân tích từ theo từng cấp độ, vẽ cây hình thái và xác định thứ tự kết hợp phụ tố.
 - **Áp dụng ở đâu:** Bài tập IC Cuts, Word Formation và ôn thi English Morphology.

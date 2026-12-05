@@ -1,33 +1,39 @@
-# **14 – Word Formation Processes (Các quá trình cấu tạo từ)**
+# 14 – Word Formation Processes (Các quá trình cấu tạo từ)
 
-## **TL;DR**
+## TL;DR
 
 - **Word Formation:** Quá trình tạo từ mới bằng cách kết hợp, biến đổi, rút gọn hoặc tiếp nhận từ.
 - Ngoài Derivation, tiếng Anh còn có 10 quá trình tạo từ như Compounding, Blending, Clipping và Borrowing.
-- Muốn phân loại chính xác, hãy xác định từ ban đầu và cơ chế tạo ra từ mới.
+- Muốn phân loại chính xác, hãy xác định từ ban đầu và cơ chế tạo từ mới.
 
-## **1. Word Formation – Cấu tạo từ**
+## 1. Word Formation – Cấu tạo từ
 
-Hãy tưởng tượng bạn đang đọc một bài báo tiếng Anh và gặp những từ sau:
+Giả sử bạn gặp những từ sau trong một bài báo tiếng Anh:
 
-WordOriginal formMeaningbreakfastbreak + fastBữa sángbrunchbreakfast + lunchBữa ăn giữa sáng và trưaexamexaminationKỳ thiediteditorBiên tậpgarageTiếng PhápNhà để xe
+| Word | Original form | Meaning |
+| --- | --- | --- |
+| breakfast | break + fast | Bữa sáng |
+| brunch | breakfast + lunch | Bữa ăn giữa sáng và trưa |
+| exam | examination | Kỳ thi |
+| edit | editor | Biên tập |
+| garage | Tiếng Pháp | Nhà để xe |
 
-Tất cả đều là từ tiếng Anh, nhưng được hình thành theo những cách khác nhau.
+Tất cả đều là từ tiếng Anh nhưng hình thành theo những cách khác nhau.
 
-**Câu hỏi:** Tại sao *exam* và *edit* đều được tạo bằng cách rút ngắn từ có sẵn nhưng thuộc hai quá trình khác nhau?
+**Câu hỏi:** Tại sao *exam* và *edit* đều rút ngắn từ có sẵn nhưng thuộc hai quá trình khác nhau?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
-**Word Formation** là quá trình tạo ra từ vựng mới trong một ngôn ngữ.
+**Word Formation** là quá trình tạo từ vựng mới trong một ngôn ngữ.
 
-Ở các buổi trước, chúng ta đã học Derivation:
+Ở các buổi trước, ta đã học Derivation:
 
 - agree + -ment → agreement.
 - dis- + grace + -ful + -ly → disgracefully.
 
 Tuy nhiên, thêm phụ tố chỉ là một trong nhiều cách tạo từ.
 
-### **1.2. Compounding – Ghép từ**
+### 1.2. Compounding – Ghép từ
 
 Kết hợp hai hoặc nhiều từ thành một đơn vị từ vựng mới.
 
@@ -37,13 +43,19 @@ flowchart LR
     B["fast"] --> C
 ```
 
-Kết quả được gọi là **Compound Word**.
+Từ mới tạo thành là **compound word**.
 
-Original wordsCompoundMeaningair + stripairstripĐường băngcorn + flakescornflakesNgũ cốc dạng mảnhbusy + bodybusybodyNgười hay xen vào chuyện người khácdown + pourdownpourMưa lớnhigh + schoolhigh schoolTrường trung học
+| Original words | Compound | Meaning |
+| --- | --- | --- |
+| air + strip | airstrip | Đường băng |
+| corn + flakes | cornflakes | Ngũ cốc dạng mảnh |
+| busy + body | busybody | Người hay xen vào chuyện người khác |
+| down + pour | downpour | Mưa lớn |
+| high + school | high school | Trường trung học |
 
 Các ví dụ khác: *hang glider, cutoff, alongside, long-haired, devil-may-care*.
 
-### **1.3. Blending – Hòa trộn từ**
+### 1.3. Blending – Hòa trộn từ
 
 Kết hợp các phần của hai từ để tạo thành từ mới.
 
@@ -53,23 +65,33 @@ flowchart LR
     B["lunch → unch"] --> C
 ```
 
-Kết quả được gọi là **Blend**.
+Từ mới tạo thành là **blend**.
 
-Original wordsBlendMeaningbreakfast + lunchbrunchBữa ăn giữa sáng và trưasmoke + fogsmogKhói mùgasoline + alcoholgasoholNhiên liệu pha cồn
+| Original words | Blend | Meaning |
+| --- | --- | --- |
+| breakfast + lunch | brunch | Bữa ăn giữa sáng và trưa |
+| smoke + fog | smog | Khói mù |
+| gasoline + alcohol | gasohol | Nhiên liệu pha cồn |
 
-**Phân biệt:** Compounding thường giữ nguyên các thành phần; Blending cắt bớt và hòa trộn chúng.
+**Phân biệt:** Compounding giữ nguyên các thành phần; Blending cắt bớt và hòa trộn chúng.
 
-### **1.4. Clipping – Rút gọn từ**
+### 1.4. Clipping – Rút gọn từ
 
 Cắt bỏ một phần của từ nhưng vẫn giữ nghĩa cơ bản và từ loại.
 
-Original wordClipped wordlaboratorylabdormitorydormprofessorprofexaminationexamgymnasiumgym
+| Original word | Clipped word |
+| --- | --- |
+| laboratory | lab |
+| dormitory | dorm |
+| professor | prof |
+| examination | exam |
+| gymnasium | gym |
 
-Clipping có thể cắt phần đầu, phần cuối hoặc cả hai đầu của từ.
+Clipping cắt phần đầu, phần cuối hoặc cả hai đầu của từ.
 
-### **1.5. Backformation – Cấu tạo ngược**
+### 1.5. Backformation – Cấu tạo ngược
 
-Tạo từ mới bằng cách loại bỏ một thành phần được xem là phụ tố của từ đã tồn tại.
+Tạo từ mới bằng cách bỏ thành phần giống phụ tố khỏi từ đã tồn tại.
 
 ```mermaid
 flowchart LR
@@ -79,23 +101,35 @@ flowchart LR
 
 Backformation đi theo hướng ngược với Derivation.
 
-Original wordNew wordpeddler (N)peddle (V)beggar (N)beg (V)editor (N)edit (V)
+| Original word | New word |
+| --- | --- |
+| peddler (N) | peddle (V) |
+| beggar (N) | beg (V) |
+| editor (N) | edit (V) |
 
-Cần biết lịch sử hình thành từ để xác định chính xác Backformation.
+Cần biết lịch sử hình thành từ để xác định chính xác backformation.
 
-### **1.6. Acronymy – Tạo từ viết tắt**
+### 1.6. Acronymy – Tạo từ viết tắt
 
 Tạo từ hoặc dạng viết tắt từ các chữ cái đầu hoặc phần đầu của một nhóm từ.
 
-AbbreviationFull formMPMember of ParliamentNATONorth Atlantic Treaty OrganizationradarRadio Detection and RanginglaserLight Amplification by Stimulated Emission of Radiation
+| Abbreviation | Full form |
+| --- | --- |
+| MP | Member of Parliament |
+| NATO | North Atlantic Treaty Organization |
+| radar | Radio Detection and Ranging |
+| laser | Light Amplification by Stimulated Emission of Radiation |
 
 Có hai dạng cần phân biệt:
 
-TypeCách đọcExampleAcronymĐọc như một từNATO, radar, laserInitialismĐọc từng chữ cáiMP
+| Type | Cách đọc | Example |
+| --- | --- | --- |
+| Acronym | Đọc như một từ | NATO, radar, laser |
+| Initialism | Đọc từng chữ cái | MP |
 
-Theo nghĩa rộng trong môn học, cả hai được trình bày trong nhóm Acronymy.
+Theo nghĩa rộng trong môn học, cả hai thuộc nhóm Acronymy.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -103,19 +137,24 @@ quiz-deck
 S14-P1-02 | single_choice | Từ motel được tạo từ motor và hotel bằng cách kết hợp các phần của chúng thuộc quá trình nào? | Clipping | Borrowing | Backformation | Blending | 4 | Motel được tạo bằng cách hòa trộn các phần của motor và hotel.
 S14-P1-03 | single_choice | Một sinh viên phân loại lab từ laboratory là backformation. Cần sửa thế nào? | Đây là clipping vì từ được rút ngắn nhưng giữ nghĩa và từ loại | Đây là compounding | Đây là acronymy | Đây là derivation vì thêm hậu tố | 1 | Lab là dạng rút gọn của laboratory chứ không phải từ được tạo bằng cấu tạo ngược.`
 
-## **2. Các quá trình tạo từ khác**
+## 2. Các quá trình tạo từ khác
 
-Không phải mọi từ mới đều được tạo bằng cách biến đổi những từ tiếng Anh có sẵn. Chúng còn có thể đến từ tên riêng, ngôn ngữ khác hoặc sự mô phỏng âm thanh.
+Từ mới không chỉ xuất hiện qua biến đổi từ tiếng Anh có sẵn mà còn đến từ tên riêng, ngôn ngữ khác hoặc sự mô phỏng âm thanh.
 
-### **2.1. Coinage – Sáng tạo từ**
+### 2.1. Coinage – Sáng tạo từ
 
-Tạo ra một từ mới, thường bằng cách đặt tên cho sản phẩm, phát minh hoặc khái niệm mới.
+Tạo từ mới bằng cách đặt tên cho sản phẩm, phát minh hoặc khái niệm mới.
 
-WordMeaningKodakTên thương hiệunylonSợi tổng hợpblurbĐoạn giới thiệu ngắnquarkMột loại hạt cơ bản
+| Word | Meaning |
+| --- | --- |
+| Kodak | Tên thương hiệu |
+| nylon | Sợi tổng hợp |
+| blurb | Đoạn giới thiệu ngắn |
+| quark | Một loại hạt cơ bản |
 
-Kết quả được gọi là **Coinage**.
+Từ mới tạo thành là **coinage**.
 
-### **2.2. Antonomasia – Tạo từ từ tên riêng**
+### 2.2. Antonomasia – Tạo từ từ tên riêng
 
 Tạo danh từ chung, động từ hoặc tính từ từ tên người, nhân vật hoặc địa danh.
 
@@ -126,39 +165,73 @@ flowchart LR
     E["Don Quixote"] --> F["quixotic"]
 ```
 
-WordOriginMeaningsandwichEarl of SandwichBánh mì kẹpchampagneVùng ChampagneRượu vang sủiquixoticDon QuixoteLý tưởng viển vông
+| Word | Origin | Meaning |
+| --- | --- | --- |
+| sandwich | Earl of Sandwich | Bánh mì kẹp |
+| champagne | Vùng Champagne | Rượu vang sủi |
+| quixotic | Don Quixote | Lý tưởng viển vông |
 
-### **2.3. Borrowing – Vay mượn từ**
+### 2.3. Borrowing – Vay mượn từ
 
 Tiếp nhận từ vựng từ một ngôn ngữ khác.
 
-Kết quả thường được gọi là **Loanword**.
+Từ tiếp nhận là **loanword**.
 
-Source languageExamplesFrenchchampagne, garage, beige, rouge, chauffeur, couchetteGermanrucksack, kindergartenItaliancantata, opera, concertoLatincampus, audience, legibleGreek rootsphoto, microcosm
+| Source language | Examples |
+| --- | --- |
+| French | champagne, garage, beige, rouge, chauffeur, couchette |
+| German | rucksack, kindergarten |
+| Italian | cantata, opera, concerto |
+| Latin | campus, audience, legible |
+| Greek roots | photo, microcosm |
 
 Một số nguồn gốc từ vựng cần nhớ:
 
-English wordOriginOriginal meaningchauffeurFrenchNgười đốt lò, người lái xecampusLatinCánh đồngguruHindi/SanskritNgười hướng dẫn tinh thầnsheikhArabicTrưởng lão, thủ lĩnhalligatorSpanishThằn lằnwindowOld NorseMắt gióagnosticGreek rootsKhông thể biếtbazaarPersianChợchow meinChineseMì xàosakeJapaneseRượu NhậtmachoSpanishGiống đực, nam giới
+| English word | Origin | Original meaning |
+| --- | --- | --- |
+| chauffeur | French | Người đốt lò, người lái xe |
+| campus | Latin | Cánh đồng |
+| guru | Hindi/Sanskrit | Người hướng dẫn tinh thần |
+| sheikh | Arabic | Trưởng lão, thủ lĩnh |
+| alligator | Spanish | Thằn lằn |
+| window | Old Norse | Mắt gió |
+| agnostic | Greek roots | Không thể biết |
+| bazaar | Persian | Chợ |
+| chow mein | Chinese | Mì xào |
+| sake | Japanese | Rượu Nhật |
+| macho | Spanish | Giống đực, nam giới |
 
-Một từ có thể trải qua nhiều quá trình. Ví dụ, *champagne* vừa có nguồn gốc địa danh (Antonomasia), vừa được vay mượn từ tiếng Pháp (Borrowing).
+Một từ có thể trải qua nhiều quá trình. Ví dụ, *champagne* vừa có nguồn gốc địa danh (antonomasia), vừa mượn từ tiếng Pháp (borrowing).
 
-### **2.4. Onomatopoeia/Echoism – Tượng thanh**
+### 2.4. Onomatopoeia/Echoism – Tượng thanh
 
-Tạo từ có âm thanh mô phỏng hoặc gợi lên âm thanh trong thực tế.
+Tạo từ có âm thanh mô phỏng hoặc gợi lên âm thanh thực tế.
 
-WordMeaninghissTiếng xìmoanTiếng rênclickTiếng táchmurmurTiếng rì rầmquackTiếng vịt kêuthunderTiếng sấmwhisperTiếng thì thầm
+| Word | Meaning |
+| --- | --- |
+| hiss | Tiếng xì |
+| moan | Tiếng rên |
+| click | Tiếng tách |
+| murmur | Tiếng rì rầm |
+| quack | Tiếng vịt kêu |
+| thunder | Tiếng sấm |
+| whisper | Tiếng thì thầm |
 
 Ví dụ: *quack* mô phỏng tiếng vịt kêu.
 
-### **2.5. Reduplication – Lặp âm**
+### 2.5. Reduplication – Lặp âm
 
 Tạo từ bằng cách lặp lại toàn bộ hoặc một phần hình thức âm thanh, đôi khi thay đổi nguyên âm hoặc phụ âm đầu.
 
-TypeExamplesExact repetitionpooh-poohVowel changezigzag, ping-pong, dilly-dally, tiptopRhyming repetitionhanky-panky, boogie-woogie
+| Type | Examples |
+| --- | --- |
+| Exact repetition | pooh-pooh |
+| Vowel change | zigzag, ping-pong, dilly-dally, tiptop |
+| Rhyming repetition | hanky-panky, boogie-woogie |
 
-Ví dụ: *zigzag* được tạo bằng cách lặp lại cấu trúc phụ âm và thay đổi nguyên âm.
+Ví dụ: *zigzag* lặp lại cấu trúc phụ âm và thay đổi nguyên âm.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -166,13 +239,13 @@ quiz-deck
 S14-P2-02 | single_choice | Từ buzz mô phỏng tiếng vo ve của côn trùng thuộc quá trình nào? | Onomatopoeia | Acronymy | Coinage | Backformation | 1 | Buzz có hình thức âm thanh mô phỏng âm thanh thực tế.
 S14-P2-03 | single_choice | Một sinh viên cho rằng champagne chỉ có thể thuộc antonomasia và không thể thuộc borrowing. Nhận định nào đúng? | Champagne là clipping | Champagne là reduplication | Mỗi từ chỉ trải qua một quá trình | Một từ có thể trải qua cả antonomasia và borrowing | 4 | Champagne có nguồn gốc địa danh và được vay mượn từ tiếng Pháp.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Exam* là Clipping vì rút ngắn *examination* nhưng giữ nghĩa cơ bản và từ loại. *Edit* là Backformation vì được tạo từ danh từ *editor* bằng cách loại bỏ thành phần được xem là hậu tố để hình thành động từ.
+*Exam* thuộc nhóm clipping vì rút ngắn *examination* mà vẫn giữ nghĩa cơ bản và từ loại. *Edit* thuộc nhóm backformation vì bỏ phần giống hậu tố ở danh từ *editor* để tạo động từ.
 
 **Dấu hiệu tự kiểm tra:** Xác định từ gốc, hướng biến đổi và chức năng của từ mới.
 
-## **Tổng hợp kiến thức**
+## Tổng hợp kiến thức
 
 ```mermaid
 flowchart TD
@@ -193,11 +266,23 @@ flowchart TD
     E --> E2["Reduplication"]
 ```
 
-ProcessDấu hiệu nhận biếtExampleDerivationThêm phụ tốagree → agreementCompoundingGhép các từgreen + houseBlendingHòa trộn các phần của từsmoke + fog → smogClippingRút ngắn từlaboratory → labBackformationLoại bỏ phụ tố được giả địnheditor → editAcronymyLấy chữ cái hoặc phần đầuNATOCoinageSáng tạo tên hoặc từ mớiKodakAntonomasiaChuyển tên riêng thành từ vựngsandwichBorrowingVay mượn từ ngôn ngữ khácgarageOnomatopoeiaMô phỏng âm thanhquackReduplicationLặp lại hình thức âm thanhzigzag
+| Process | Dấu hiệu nhận biết | Example |
+| --- | --- | --- |
+| Derivation | Thêm phụ tố | agree → agreement |
+| Compounding | Ghép các từ | green + house |
+| Blending | Hòa trộn các phần của từ | smoke + fog → smog |
+| Clipping | Rút ngắn từ | laboratory → lab |
+| Backformation | Bỏ phụ tố giả định | editor → edit |
+| Acronymy | Lấy chữ cái hoặc phần đầu | NATO |
+| Coinage | Sáng tạo tên hoặc từ mới | Kodak |
+| Antonomasia | Chuyển tên riêng thành từ vựng | sandwich |
+| Borrowing | Vay mượn từ ngôn ngữ khác | garage |
+| Onomatopoeia | Mô phỏng âm thanh | quack |
+| Reduplication | Lặp lại hình thức âm thanh | zigzag |
 
-**Lưu ý:** Bài học sửa *cantana* thành *cantata*, phân biệt Acronym với Initialism và làm rõ rằng một từ có thể trải qua nhiều quá trình cấu tạo. Một số từ có gốc Hy Lạp được tạo trong tiếng Anh hoặc qua ngôn ngữ trung gian, không nhất thiết được vay mượn trực tiếp. Hai slide chứa hình ảnh ví dụ bổ sung chưa được đối chiếu.
+**Lưu ý:** Bài học sửa *cantana* thành *cantata*, phân biệt acronym với initialism và làm rõ rằng một từ có thể trải qua nhiều quá trình cấu tạo. Tiếng Anh tạo một số từ gốc Hy Lạp trực tiếp hoặc qua ngôn ngữ trung gian, không nhất thiết mượn trực tiếp. Hai slide chứa hình ảnh ví dụ bổ sung chưa qua đối chiếu.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 

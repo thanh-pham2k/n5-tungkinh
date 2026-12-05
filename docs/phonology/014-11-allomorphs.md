@@ -1,26 +1,30 @@
-# **11 – Allomorphs (Biến thể hình vị)**
+# 11 – Allomorphs (Biến thể hình vị)
 
-## **TL;DR**
+## TL;DR
 
-- **Allomorph:** Những hình thức khác nhau của cùng một Morpheme, giữ nguyên nghĩa hoặc chức năng ngữ pháp.
-- **Phonologically conditioned:** Biến thể được quyết định bởi môi trường âm thanh.
-- **Morphologically conditioned:** Biến thể được quyết định bởi hình vị cụ thể, thường gặp trong các dạng bất quy tắc.
+- **Allomorph:** Hình thức biến thể của cùng một morpheme, giữ nguyên nghĩa hoặc chức năng ngữ pháp.
+- **Phonologically conditioned:** Môi trường âm thanh quyết định biến thể.
+- **Morphologically conditioned:** Hình vị cụ thể quyết định biến thể, thường gặp ở dạng bất quy tắc.
 
-## **1. Allomorphs – Biến thể hình vị**
+## 1. Allomorphs – Biến thể hình vị
 
 Quan sát cách phát âm hậu tố quá khứ *-ed*:
 
-WordPronunciationSuffixwalked/wɔːkt//t/played/pleɪd//d/wanted/ˈwɒntɪd//ɪd/
+| Word | Pronunciation | Suffix |
+| --- | --- | --- |
+| walked | /wɔːkt/ | /t/ |
+| played | /pleɪd/ | /d/ |
+| wanted | /ˈwɒntɪd/ | /ɪd/ |
 
-Cả ba hậu tố đều biểu thị thì quá khứ, nhưng có cách phát âm khác nhau.
+Cả ba hậu tố đều biểu thị thì quá khứ nhưng phát âm khác nhau.
 
 **Câu hỏi:** Tại sao số nhiều của *cat* là *cats*, của *foot* là *feet*, còn của *sheep* vẫn là *sheep*?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
-**Allomorph** là một trong những hình thức khác nhau của cùng một Morpheme.
+**Allomorph** là một trong các hình thức biến thể của cùng một morpheme.
 
-Các Allomorphs khác nhau về hình thức âm thanh nhưng biểu thị cùng một nghĩa hoặc chức năng ngữ pháp.
+Các allomorphs khác nhau về âm thanh nhưng giữ cùng một nghĩa hoặc chức năng ngữ pháp.
 
 ```mermaid
 flowchart TD
@@ -29,27 +33,38 @@ flowchart TD
     A --> D["/ɪd/ — wanted"]
 ```
 
-Ba cách phát âm trên là ba Allomorphs của cùng một hình vị quá khứ.
+Ba cách phát âm trên là ba allomorphs của cùng một hình vị quá khứ.
 
-### **1.2. Notation – Ký hiệu**
+### 1.2. Notation – Ký hiệu
 
-SymbolMeaningExample{ }Morpheme{-D pt}/ /Hình thức âm vị của Allomorph/t/~Các biến thể luân phiên/t/ ~ /d/∞Biến thể phụ thuộc hình vị cụ thểMorphological conditioningØZero allomorphsheep → sheep←Sự thay thế âm/iː ← ʊ/
+| Symbol | Meaning | Example |
+| --- | --- | --- |
+| { } | Morpheme | {-D pt} |
+| / / | Hình thức âm vị của allomorph | /t/ |
+| ~ | Các biến thể luân phiên | /t/ ~ /d/ |
+| ∞ | Biến thể phụ thuộc hình vị cụ thể | Morphological conditioning |
+| Ø | Zero allomorph | sheep → sheep |
+| ← | Sự thay thế âm | /iː ← ʊ/ |
 
 Ví dụ:
 
 {-D pt} = /t/ ~ /d/ ~ /ɪd/
 
-### **1.3. Phonologically Conditioned Allomorphs**
+### 1.3. Phonologically Conditioned Allomorphs
 
-Đây là những Allomorphs được lựa chọn dựa trên môi trường âm thanh.
+Môi trường âm thanh quyết định các allomorphs này.
 
-Trong trường hợp hậu tố số nhiều và quá khứ, âm cuối của Base quyết định cách phát âm hậu tố.
+Với hậu tố số nhiều và quá khứ, âm cuối của base quyết định cách phát âm hậu tố.
 
-#### **A. Plural Morpheme – Hình vị số nhiều**
+#### A. Plural Morpheme – Hình vị số nhiều
 
 {-S pl} = /ɪz/ ~ /z/ ~ /s/
 
-AllomorphĐiều kiệnExample/ɪz/Sau /s, z, ʃ, ʒ, tʃ, dʒ/buses, watches/s/Sau phụ âm vô thanh còn lạicats, books/z/Sau nguyên âm hoặc phụ âm hữu thanh còn lạidogs, boys
+| Allomorph | Điều kiện | Example |
+| --- | --- | --- |
+| /ɪz/ | Sau /s, z, ʃ, ʒ, tʃ, dʒ/ | buses, watches |
+| /s/ | Sau phụ âm vô thanh còn lại | cats, books |
+| /z/ | Sau nguyên âm hoặc phụ âm hữu thanh còn lại | dogs, boys |
 
 ```mermaid
 flowchart TD
@@ -63,11 +78,15 @@ flowchart TD
 
 *Sibilants* là nhóm âm có tiếng rít, gồm /s, z, ʃ, ʒ, tʃ, dʒ/.
 
-#### **B. Past Tense Morpheme – Hình vị quá khứ**
+#### B. Past Tense Morpheme – Hình vị quá khứ
 
 {-D pt} = /t/ ~ /d/ ~ /ɪd/
 
-AllomorphĐiều kiệnExample/ɪd/Sau /t, d/wanted, needed/t/Sau phụ âm vô thanh khác /t/walked, washed/d/Sau nguyên âm hoặc phụ âm hữu thanh khác /d/played, cleaned
+| Allomorph | Điều kiện | Example |
+| --- | --- | --- |
+| /ɪd/ | Sau /t, d/ | wanted, needed |
+| /t/ | Sau phụ âm vô thanh khác /t/ | walked, washed |
+| /d/ | Sau nguyên âm hoặc phụ âm hữu thanh khác /d/ | played, cleaned |
 
 ```mermaid
 flowchart TD
@@ -79,17 +98,20 @@ flowchart TD
     D --> D1["/d/ — played"]
 ```
 
-**Nguyên tắc:** Xét âm cuối được phát ra, không xét chữ cái cuối.
+**Nguyên tắc:** Xét âm cuối phát ra, không xét chữ cái cuối.
 
-Ví dụ: *laugh* kết thúc bằng /f/, nên *laughed* có hậu tố /t/.
+Ví dụ: *laugh* kết thúc bằng /f/, nên *laughed* mang hậu tố /t/.
 
-### **1.4. Allomorph vs. Allophone**
+### 1.4. Allomorph vs. Allophone
 
-ConceptBiến thể củaExampleAllophonePhoneme – âm vị[pʰ] trong pin, [p] trong spinAllomorphMorpheme – hình vị/s/ trong cats, /z/ trong dogs
+| Concept | Biến thể của | Example |
+| --- | --- | --- |
+| Allophone | Phoneme – âm vị | [pʰ] trong pin, [p] trong spin |
+| Allomorph | Morpheme – hình vị | /s/ trong cats, /z/ trong dogs |
 
-Allophone thuộc phạm vi Phonology. Allomorph thuộc phạm vi Morphology.
+Allophone thuộc phạm vi phonology; allomorph thuộc phạm vi morphology.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -97,19 +119,24 @@ quiz-deck
 S11-P1-02 | single_choice | Hậu tố số nhiều trong watches được phát âm như thế nào? | /s/ | /z/ | /d/ | /ɪz/ | 4 | Base watch kết thúc bằng âm sibilant /tʃ/ nên hậu tố là /ɪz/.
 S11-P1-03 | single_choice | Một sinh viên cho rằng laughed có hậu tố /d/ vì laugh kết thúc bằng chữ h. Cần sửa thế nào? | Hậu tố là /t/ vì laugh kết thúc bằng âm /f/ | Hậu tố là /ɪd/ vì có hai phụ âm cuối | Hậu tố là /z/ | Hậu tố không được phát âm | 1 | Việc lựa chọn allomorph phụ thuộc vào âm cuối chứ không phải chữ cái cuối.`
 
-## **2. Morphologically Conditioned Allomorphs**
+## 2. Morphologically Conditioned Allomorphs
 
-Quy tắc phát âm ở phần trước không giải thích được mọi trường hợp.
+Quy tắc phát âm không giải thích hết mọi trường hợp.
 
 Ví dụ:
 
-SingularPluralbookbooksoxoxenfootfeetsheepsheep
+| Singular | Plural |
+| --- | --- |
+| book | books |
+| ox | oxen |
+| foot | feet |
+| sheep | sheep |
 
-Không thể chỉ dựa vào âm cuối để dự đoán *oxen*, *feet* hoặc *sheep*.
+Ta không thể chỉ dựa vào âm cuối để dự đoán *oxen*, *feet* hay *sheep*.
 
-**Morphologically Conditioned Allomorphs** là những biến thể được quyết định bởi hình vị cụ thể, thay vì chỉ dựa vào môi trường âm thanh.
+**Morphologically conditioned allomorphs** là các biến thể do hình vị cụ thể quyết định, thay vì môi trường âm thanh.
 
-Có ba nhóm chính.
+Nhóm này gồm ba loại chính.
 
 ```mermaid
 flowchart TD
@@ -121,15 +148,19 @@ flowchart TD
     D --> D1["foot → feet"]
 ```
 
-### **2.1. Zero Allomorph – Biến thể rỗng**
+### 2.1. Zero Allomorph – Biến thể rỗng
 
-**Zero Allomorph** biểu thị một nghĩa hoặc chức năng ngữ pháp mà không có âm thanh bổ sung.
+**Zero allomorph** biểu thị nghĩa hoặc chức năng ngữ pháp mà không thêm âm thanh nào.
 
 Ký hiệu: Ø (NIL).
 
-#### **Danh từ số nhiều**
+#### Danh từ số nhiều
 
-SingularPluralAllomorphsheepsheepØdeerdeerØfishfishØ
+| Singular | Plural | Allomorph |
+| --- | --- | --- |
+| sheep | sheep | Ø |
+| deer | deer | Ø |
+| fish | fish | Ø |
 
 *Sheep* /ʃiːp/ + Ø → *sheep* /ʃiːp/.
 
@@ -138,64 +169,77 @@ So sánh:
 - One sheep → Một con cừu.
 - Three sheep → Ba con cừu.
 
-Số lượng thay đổi nhưng hình thức âm thanh không thay đổi.
+Số lượng thay đổi nhưng hình thức âm thanh giữ nguyên.
 
-#### **Động từ quá khứ**
+#### Động từ quá khứ
 
-PresentPastAllomorphputputØhithitØcutcutØ
+| Present | Past | Allomorph |
+| --- | --- | --- |
+| put | put | Ø |
+| hit | hit | Ø |
+| cut | cut | Ø |
 
 Ví dụ:
 
 - I cut vegetables every day.
 - I cut vegetables yesterday.
 
-Trong câu thứ hai, *cut* biểu thị quá khứ dù không có hậu tố được phát âm.
+Trong câu thứ hai, *cut* biểu thị quá khứ dù không thêm hậu tố phát âm.
 
 **Dấu hiệu:** Chức năng ngữ pháp thay đổi nhưng hình thức từ giữ nguyên.
 
-### **2.2. Additive Allomorph – Biến thể bổ sung**
+### 2.2. Additive Allomorph – Biến thể bổ sung
 
-**Additive Allomorph** bổ sung một thành phần âm thanh bất quy tắc vào Base.
+**Additive allomorph** thêm một thành phần âm thanh bất quy tắc vào base.
 
-SingularPluralAdditive allomorphox /ɒks/oxen /ˈɒksən//ən/child /tʃaɪld/children /ˈtʃɪldrən//rən/
+| Singular | Plural | Additive allomorph |
+| --- | --- | --- |
+| ox /ɒks/ | oxen /ˈɒksən/ | /ən/ |
+| child /tʃaɪld/ | children /ˈtʃɪldrən/ | /rən/ |
 
 ```mermaid
 flowchart LR
     A["ox /ɒks/"] -->|"+ /ən/"| B["oxen /ˈɒksən/"]
 ```
 
-Không thể áp dụng hậu tố /ən/ cho mọi danh từ có âm cuối giống *ox*.
+Ta không thể áp dụng hậu tố /ən/ cho mọi danh từ có âm cuối giống *ox*.
 
-Riêng *children* vừa bổ sung /rən/, vừa thay đổi nguyên âm /aɪ/ thành /ɪ/.
+Riêng *children* vừa thêm /rən/, vừa đổi nguyên âm /aɪ/ thành /ɪ/.
 
-**Dấu hiệu:** Có thành phần âm thanh bất quy tắc được bổ sung.
+**Dấu hiệu:** Từ nhận thêm thành phần âm thanh bất quy tắc.
 
-### **2.3. Replacive Allomorph – Biến thể thay thế**
+### 2.3. Replacive Allomorph – Biến thể thay thế
 
-**Replacive Allomorph** biểu thị sự thay đổi bằng cách thay thế một âm bên trong Base.
+**Replacive allomorph** thay thế một âm bên trong base để biểu thị biến đổi.
 
-#### **A. Change of vowel – Thay đổi nguyên âm**
+#### A. Change of vowel – Thay đổi nguyên âm
 
-SingularPluralReplacementfoot /fʊt/feet /fiːt//iː ← ʊ/man /mæn/men /men//e ← æ/tooth /tuːθ/teeth /tiːθ//iː ← uː/
+| Singular | Plural | Replacement |
+| --- | --- | --- |
+| foot /fʊt/ | feet /fiːt/ | /iː ← ʊ/ |
+| man /mæn/ | men /men/ | /e ← æ/ |
+| tooth /tuːθ/ | teeth /tiːθ/ | /iː ← uː/ |
 
 ```mermaid
 flowchart LR
     A["foot /fʊt/"] -->|"/ʊ/ → /iː/"| B["feet /fiːt/"]
 ```
 
-Số nhiều được biểu thị bằng sự thay đổi nguyên âm thay vì thêm hậu tố số nhiều thông thường.
+Từ biểu thị số nhiều bằng cách đổi nguyên âm thay vì thêm hậu tố thông thường.
 
-#### **B. Change of consonant – Thay đổi phụ âm**
+#### B. Change of consonant – Thay đổi phụ âm
 
-NounVerbReplacementteeth /tiːθ/teethe /tiːð//ð ← θ/
+| Noun | Verb | Replacement |
+| --- | --- | --- |
+| teeth /tiːθ/ | teethe /tiːð/ | /ð ← θ/ |
 
-Trong ví dụ này, phụ âm vô thanh /θ/ được thay bằng phụ âm hữu thanh /ð/ để tạo động từ.
+Ở đây, phụ âm hữu thanh /ð/ thay thế phụ âm vô thanh /θ/ để tạo động từ.
 
-Đây là sự thay đổi mang tính phái sinh, không phải biến tố số nhiều.
+Đây là biến đổi phái sinh, không phải biến tố số nhiều.
 
-**Dấu hiệu:** Một âm bên trong Base được thay thế bằng âm khác.
+**Dấu hiệu:** Một âm bên trong base đổi sang âm khác.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -203,15 +247,15 @@ quiz-deck
 S11-P2-02 | single_choice | Sự chuyển đổi từ tooth /tuːθ/ sang teeth /tiːθ/ thuộc loại nào? | Replacive allomorph | Zero allomorph | Additive allomorph | Linking | 1 | Nguyên âm /uː/ được thay bằng /iː/ để biểu thị số nhiều.
 S11-P2-03 | single_choice | Một sinh viên cho rằng oxen được tạo bằng quy tắc phát âm hậu tố số nhiều thông thường. Cần sửa thế nào? | Oxen chứa zero allomorph | Oxen chứa hậu tố /s/ | Oxen không phải danh từ số nhiều | Oxen chứa additive allomorph phụ thuộc vào hình vị ox | 4 | Hậu tố bất quy tắc /ən/ được quyết định bởi danh từ ox.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-- *Cat → cats:* Phonologically Conditioned Allomorph /s/.
-- *Foot → feet:* Morphologically Conditioned Replacive Allomorph.
-- *Sheep → sheep:* Morphologically Conditioned Zero Allomorph.
+- *Cat → cats:* Phonologically conditioned allomorph /s/.
+- *Foot → feet:* Morphologically conditioned replacive allomorph.
+- *Sheep → sheep:* Morphologically conditioned zero allomorph.
 
-**Dấu hiệu tự kiểm tra:** Trước tiên, xác định chức năng ngữ pháp. Sau đó, kiểm tra biến thể được quyết định bởi môi trường âm thanh hay bởi từ cụ thể.
+**Dấu hiệu tự kiểm tra:** Trước tiên, xác định chức năng ngữ pháp. Sau đó, kiểm tra xem môi trường âm thanh hay từ cụ thể quyết định biến thể đó.
 
-## **Tổng hợp kiến thức**
+## Tổng hợp kiến thức
 
 ```mermaid
 flowchart TD
@@ -224,11 +268,17 @@ flowchart TD
     C --> C3["Replacive: feet"]
 ```
 
-TypeDấu hiệu nhận biếtExamplePhonologically conditionedPhụ thuộc môi trường âm thanhcats, dogsMorphologically conditionedPhụ thuộc hình vị cụ thểoxen, feetZeroKhông bổ sung âm thanhsheep → sheepAdditiveBổ sung âm thanh bất quy tắcox → oxenReplaciveThay thế âmman → men
+| Type | Dấu hiệu nhận biết | Example |
+| --- | --- | --- |
+| Phonologically conditioned | Phụ thuộc môi trường âm thanh | cats, dogs |
+| Morphologically conditioned | Phụ thuộc hình vị cụ thể | oxen, feet |
+| Zero | Không bổ sung âm thanh | sheep → sheep |
+| Additive | Bổ sung âm thanh bất quy tắc | ox → oxen |
+| Replacive | Thay thế âm | man → men |
 
-**Lưu ý:** Công thức hậu tố quá khứ trong tài liệu có lỗi /ə/; bài học đã sửa thành /ɪd/. Các quy tắc phát âm được bổ sung để giải thích cơ chế lựa chọn Allomorph. Ký hiệu ∞ và cách phân loại Zero, Additive, Replacive được giữ theo hệ thống của môn học.
+**Lưu ý:** Tài liệu gốc ghi nhầm công thức hậu tố quá khứ là /ə/; bài học sửa thành /ɪd/ và bổ sung quy tắc phát âm để giải thích cơ chế chọn allomorph. Bài giữ nguyên ký hiệu ∞ cùng cách phân loại Zero, Additive, Replacive theo hệ thống môn học.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -245,6 +295,6 @@ S11-R10 | single_choice | Có thể dự đoán mọi allomorph số nhiều ch�
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Allomorph, Phonological Conditioning, Morphological Conditioning, Zero, Additive và Replacive Allomorphs.
+- **Hiểu gì:** Allomorph, phonological conditioning, morphological conditioning, zero, additive và replacive allomorphs.
 - **Làm được gì:** Xác định biến thể hình vị, giải thích cách phát âm *-s*, *-ed* và phân tích các dạng bất quy tắc.
 - **Áp dụng ở đâu:** Phân tích hình thái học, luyện phát âm và ôn thi English Phonology and Morphology.

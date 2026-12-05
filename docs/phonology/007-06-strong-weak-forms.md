@@ -1,32 +1,35 @@
-# **06 – Strong & Weak Forms**
+# 06 – Strong & Weak Forms
 
-## **TL;DR**
+## TL;DR
 
 - **Strong & Weak Forms:** Một số từ chức năng có hai cách phát âm, tùy vị trí và mức độ nhấn mạnh.
 - **Stress:** Trọng âm tạo sự nổi bật cho âm tiết, phụ thuộc vào cấu trúc âm tiết, từ loại và cấu tạo từ.
 - **Ứng dụng:** Nhận diện dạng phát âm mạnh, yếu và xác định trọng âm của từ trong ngữ cảnh.
 
-## **1. Strong and Weak Forms – Dạng mạnh và dạng yếu**
+## 1. Strong and Weak Forms – Dạng mạnh và dạng yếu
 
-Hãy đọc hai câu sau:
+Đọc hai câu sau:
 
 - I **can** swim. /aɪ kən ˈswɪm/
 - Yes, I **can**. /jes aɪ ˈkæn/
 
-Cùng một từ *can*, nhưng câu đầu sử dụng /kən/, câu sau sử dụng /kæn/.
+Cùng một từ *can*, câu đầu dùng /kən/, câu sau dùng /kæn/.
 
-**Câu hỏi:** Tại sao cùng một từ lại có hai cách phát âm? Khi nào cần sử dụng mỗi dạng?
+**Câu hỏi:** Tại sao cùng một từ lại có hai cách phát âm? Khi nào dùng mỗi dạng?
 
-### **1.1. Content Words and Function Words**
+### 1.1. Content Words and Function Words
 
 Tiếng Anh phân biệt hai nhóm từ:
 
-NhómChức năngVí dụContent wordsMang nội dung chínhbook, beautiful, work, carefullyFunction wordsThể hiện quan hệ ngữ phápcan, to, the, and, of
+| Nhóm | Chức năng | Ví dụ |
+| --- | --- | --- |
+| Content words | Mang nội dung chính | book, beautiful, work, carefully |
+| Function words | Thể hiện quan hệ ngữ pháp | can, to, the, and, of |
 
-Một số Function Words có hai dạng phát âm:
+Một số function words có hai dạng phát âm:
 
 - **Strong form:** Dạng phát âm đầy đủ.
-- **Weak form:** Dạng phát âm giảm nhẹ khi không được nhấn mạnh.
+- **Weak form:** Dạng phát âm giảm nhẹ khi không mang nhấn mạnh.
 
 ```mermaid
 flowchart TD
@@ -36,17 +39,22 @@ flowchart TD
   C --> C1["I can SWIM"]
 ```
 
-Weak Forms giúp người nói tập trung vào thông tin quan trọng và duy trì nhịp điệu tự nhiên.
+Weak forms giúp người nói tập trung vào thông tin quan trọng và giữ nhịp điệu tự nhiên.
 
-Content Words không có hệ thống Strong/Weak Forms theo nghĩa đang học, nhưng vẫn có thể chứa nguyên âm yếu.
+Content words không có hệ thống strong/weak forms, nhưng vẫn chứa được nguyên âm yếu.
 
 Ví dụ: *carefully* /ˈkeəfəli/ chứa /ə/.
 
-### **1.2. Rules of Using Strong Forms**
+### 1.2. Rules of Using Strong Forms
 
-Có bốn trường hợp chính sử dụng Strong Forms.
+Có bốn trường hợp chính dùng strong forms:
 
-Trường hợpVí dụStrong formFinal position – cuối câuChips are what I’m fond **of**./ɒv/Contrast – tương phảnThe letter’s **from** him, not **to** him./frɒm/, /tuː/Emphasis – nhấn mạnhYou **must** give me more money./mʌst/Citation – trích dẫnYou shouldn’t put “**and**” at the end of a sentence./ænd/
+| Trường hợp | Ví dụ | Strong form |
+| --- | --- | --- |
+| Final position – cuối câu | Chips are what I’m fond **of**. | /ɒv/ |
+| Contrast – tương phản | The letter’s **from** him, not **to** him. | /frɒm/, /tuː/ |
+| Emphasis – nhấn mạnh | You **must** give me more money. | /mʌst/ |
+| Citation – trích dẫn | You shouldn’t put “**and**” at the end of a sentence. | /ænd/ |
 
 ```mermaid
 flowchart TD
@@ -55,15 +63,23 @@ flowchart TD
   B -- "No" --> D["Usually weak form"]
 ```
 
-Đây là quy tắc định hướng, không phải quy tắc tuyệt đối cho mọi Function Word.
+Đây là quy tắc định hướng, không phải quy tắc tuyệt đối cho mọi function word.
 
-### **1.3. Common Weak Forms – Các dạng yếu phổ biến**
+### 1.3. Common Weak Forms – Các dạng yếu phổ biến
 
-Các bảng dưới đây sử dụng mô hình phát âm Anh–Anh truyền thống, non-rhotic.
+Các bảng dưới đây dùng mô hình phát âm Anh–Anh truyền thống, non-rhotic.
 
 **Articles and Conjunctions**
 
-WordStrong formWeak formthe/ðiː//ðə/, /ði/a/eɪ//ə/an/æn//ən/and/ænd//ən/, /n̩/but/bʌt//bət/that/ðæt//ðət/than/ðæn//ðən/
+| Word | Strong form | Weak form |
+| --- | --- | --- |
+| the | /ðiː/ | /ðə/, /ði/ |
+| a | /eɪ/ | /ə/ |
+| an | /æn/ | /ən/ |
+| and | /ænd/ | /ən/, /n̩/ |
+| but | /bʌt/ | /bət/ |
+| that | /ðæt/ | /ðət/ |
+| than | /ðæn/ | /ðən/ |
 
 Ví dụ:
 
@@ -74,29 +90,69 @@ Ví dụ:
 
 **Pronouns**
 
-WordStrong formWeak formhis/hɪz//ɪz/her/hɜː//hə/, /ə/, /ər/she/ʃiː//ʃi/he/hiː//hi/, /i/we/wiː//wi/you/juː//ju/him/hɪm//ɪm/them/ðem//ðəm/us/ʌs//əs/
+| Word | Strong form | Weak form |
+| --- | --- | --- |
+| his | /hɪz/ | /ɪz/ |
+| her | /hɜː/ | /hə/, /ə/, /ər/ |
+| she | /ʃiː/ | /ʃi/ |
+| he | /hiː/ | /hi/, /i/ |
+| we | /wiː/ | /wi/ |
+| you | /juː/ | /ju/ |
+| him | /hɪm/ | /ɪm/ |
+| them | /ðem/ | /ðəm/ |
+| us | /ʌs/ | /əs/ |
 
-Phụ âm /h/ thường được giữ lại ở đầu câu nhưng có thể bị lược bỏ trong lời nói liên tục.
+Người nói giữ lại /h/ ở đầu câu nhưng có thể lược bỏ âm này trong lời nói liên tục.
 
 **Prepositions and Other Function Words**
 
-WordStrong formWeak format/æt//ət/for/fɔː//fə/, /fər/from/frɒm//frəm/of/ɒv//əv/to/tuː//tə/, /tu/as/æz//əz/some/sʌm//səm/there/ðeə//ðə/, /ðər/
+| Word | Strong form | Weak form |
+| --- | --- | --- |
+| at | /æt/ | /ət/ |
+| for | /fɔː/ | /fə/, /fər/ |
+| from | /frɒm/ | /frəm/ |
+| of | /ɒv/ | /əv/ |
+| to | /tuː/ | /tə/, /tu/ |
+| as | /æz/ | /əz/ |
+| some | /sʌm/ | /səm/ |
+| there | /ðeə/ | /ðə/, /ðər/ |
 
-Trong mô hình non-rhotic, /r/ trong *for*, *her*, *there*, *are* và *were* có thể xuất hiện khi âm tiếp theo là nguyên âm.
+Trong mô hình non-rhotic, /r/ trong *for*, *her*, *there*, *are* và *were* xuất hiện khi âm tiếp theo là nguyên âm.
 
 **Auxiliary Verbs**
 
-WordStrong formWeak formcan/kæn//kən/could/kʊd//kəd/have/hæv//həv/, /əv/has/hæz//həz/, /əz/had/hæd//həd/, /əd/shall/ʃæl//ʃəl/, /ʃl̩/should/ʃʊd//ʃəd/must/mʌst//məs/, /məst/do/duː//də/, /du/does/dʌz//dəz/am/æm//əm/are/ɑː//ə/, /ər/was/wɒz//wəz/were/wɜː//wə/, /wər/
+| Word | Strong form | Weak form |
+| --- | --- | --- |
+| can | /kæn/ | /kən/ |
+| could | /kʊd/ | /kəd/ |
+| have | /hæv/ | /həv/, /əv/ |
+| has | /hæz/ | /həz/, /əz/ |
+| had | /hæd/ | /həd/, /əd/ |
+| shall | /ʃæl/ | /ʃəl/, /ʃl̩/ |
+| should | /ʃʊd/ | /ʃəd/ |
+| must | /mʌst/ | /məs/, /məst/ |
+| do | /duː/ | /də/, /du/ |
+| does | /dʌz/ | /dəz/ |
+| am | /æm/ | /əm/ |
+| are | /ɑː/ | /ə/, /ər/ |
+| was | /wɒz/ | /wəz/ |
+| were | /wɜː/ | /wə/, /wər/ |
 
-### **1.4. Special Cases – Các trường hợp đặc biệt**
+### 1.4. Special Cases – Các trường hợp đặc biệt
 
-Một số từ thay đổi dạng phát âm theo chức năng ngữ pháp hoặc ý nghĩa.
+Một số từ đổi dạng phát âm theo chức năng ngữ pháp hoặc ý nghĩa:
 
-WordWeak formStrong formthatLiên từ: I know **that** he works.Chỉ định: **That** book.someSố lượng không xác định: **some** water.Cá nhân không xác định: **some** guy.thereTồn tại: **There** is a book.Chỉ vị trí: Put it **there**.hisTính từ sở hữu: **his** book.Đại từ sở hữu: It was **his**.mustNghĩa vụ thông thường: You **must** go.Nhấn mạnh hoặc suy luận: He **must** be tired.
+| Word | Weak form | Strong form |
+| --- | --- | --- |
+| that | Liên từ: I know **that** he works. | Chỉ định: **That** book. |
+| some | Số lượng không xác định: **some** water. | Cá nhân không xác định: **some** guy. |
+| there | Tồn tại: **There** is a book. | Chỉ vị trí: Put it **there**. |
+| his | Tính từ sở hữu: **his** book. | Đại từ sở hữu: It was **his**. |
+| must | Nghĩa vụ thông thường: You **must** go. | Nhấn mạnh hoặc suy luận: He **must** be tired. |
 
-Không thể chỉ nhìn chữ viết để chọn dạng phát âm. Cần xét cả chức năng và ngữ cảnh.
+Không thể chỉ nhìn chữ viết để chọn dạng phát âm; cần xét cả chức năng và ngữ cảnh.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -104,17 +160,20 @@ quiz-deck
 S06-P1-02 | single_choice | Dạng phát âm nào phù hợp với from trong Where are you from? | /frəm/ | /fəm/ | /frɒm/ | /fræm/ | 3 | From thường sử dụng strong form khi đứng cuối câu.
 S06-P1-03 | single_choice | Một sinh viên phát âm that trong That book là /ðət/. Cần sửa thế nào? | Dùng /ðæt/ vì that mang chức năng chỉ định | Giữ /ðət/ vì mọi function word đều yếu | Dùng /ðə/ vì đứng trước phụ âm | Dùng /ði/ vì đứng trước danh từ | 1 | That mang nghĩa chỉ định sử dụng strong form.`
 
-## **2. Stress – Trọng âm**
+## 2. Stress – Trọng âm
 
 Xét hai cách phát âm của từ *record*:
 
-Word classIPAMeaningNoun/ˈrekɔːd/Bản ghiVerb/rɪˈkɔːd/Ghi lại
+| Word class | IPA | Meaning |
+| --- | --- | --- |
+| Noun | /ˈrekɔːd/ | Bản ghi |
+| Verb | /rɪˈkɔːd/ | Ghi lại |
 
 Chữ viết giống nhau, nhưng vị trí trọng âm và chất lượng nguyên âm khác nhau.
 
-### **2.1. The Nature of Stress – Bản chất trọng âm**
+### 2.1. The Nature of Stress – Bản chất trọng âm
 
-**Stress** là sự nổi bật (Prominence) của một âm tiết so với các âm tiết xung quanh.
+**Stress** là sự nổi bật (prominence) của một âm tiết so với các âm tiết xung quanh.
 
 ```mermaid
 flowchart TD
@@ -124,13 +183,22 @@ flowchart TD
   A --> E["Quality"]
 ```
 
-FactorÝ nghĩaLoudnessĐộ lớn của âmLengthĐộ dài của âmPitchCao độQualityChất lượng nguyên âm
+| Factor | Ý nghĩa |
+| --- | --- |
+| Loudness | Độ lớn của âm |
+| Length | Độ dài của âm |
+| Pitch | Cao độ |
+| Quality | Chất lượng nguyên âm |
 
 Trọng âm không đơn thuần là phát âm to hơn.
 
-### **2.2. Levels of Stress – Các cấp độ trọng âm**
+### 2.2. Levels of Stress – Các cấp độ trọng âm
 
-LevelSymbolÝ nghĩaPrimary stressˈTrọng âm chínhSecondary stressˌTrọng âm phụTertiary stress˳Trọng âm cấp ba, hiếm khi được ghi
+| Level | Symbol | Ý nghĩa |
+| --- | --- | --- |
+| Primary stress | ˈ | Trọng âm chính |
+| Secondary stress | ˌ | Trọng âm phụ |
+| Tertiary stress | ˳ | Trọng âm cấp ba, hiếm khi ghi |
 
 Ví dụ: *photographic* /ˌfəʊtəˈɡræfɪk/.
 
@@ -139,38 +207,58 @@ flowchart LR
   A["photographic"] --> B["ˌfəʊtəˈɡræfɪk"]
 ```
 
-Dấu trọng âm được đặt trước âm tiết mang trọng âm.
+Đặt dấu trọng âm trước âm tiết mang trọng âm.
 
-### **2.3. Stress in Simple Words – Trọng âm từ đơn**
+### 2.3. Stress in Simple Words – Trọng âm từ đơn
 
 Vị trí trọng âm phụ thuộc vào từ loại, số âm tiết và cấu trúc âm tiết.
 
-Chỉ Strong Syllables mới có thể mang trọng âm. Weak Syllables luôn không mang trọng âm.
+Chỉ strong syllables mới có thể mang trọng âm; weak syllables luôn không mang trọng âm.
 
-#### **Two-syllable words**
+#### Two-syllable words
 
-Word classĐiều kiệnStressExamplesVerbÂm tiết cuối mạnh2apply, attractVerbÂm tiết cuối yếu1enter, openVerbÂm tiết cuối chứa /əʊ/1follow, borrowAdjectiveThường tương tự Verb1 hoặc 2lovely, divineNounÂm tiết cuối chứa nguyên âm ngắnThường 1product, larynxNounÂm tiết cuối chứa nguyên âm dài hoặc đôiThường 2balloon, design
+| Word class | Điều kiện | Stress | Examples |
+| --- | --- | --- | --- |
+| Verb | Âm tiết cuối mạnh | 2 | apply, attract |
+| Verb | Âm tiết cuối yếu | 1 | enter, open |
+| Verb | Âm tiết cuối chứa /əʊ/ | 1 | follow, borrow |
+| Adjective | Tương tự verb | 1 hoặc 2 | lovely, divine |
+| Noun | Âm tiết cuối chứa nguyên âm ngắn | 1 | product, larynx |
+| Noun | Âm tiết cuối chứa nguyên âm dài hoặc đôi | 2 | balloon, design |
 
 Ví dụ:
 
-WordIPAapply/əˈplaɪ/enter/ˈentə/follow/ˈfɒləʊ/correct/kəˈrekt/product/ˈprɒdʌkt/balloon/bəˈluːn/
+| Word | IPA |
+| --- | --- |
+| apply | /əˈplaɪ/ |
+| enter | /ˈentə/ |
+| follow | /ˈfɒləʊ/ |
+| correct | /kəˈrekt/ |
+| product | /ˈprɒdʌkt/ |
+| balloon | /bəˈluːn/ |
 
 Ngoại lệ: *honest* /ˈɒnɪst/, *perfect* /ˈpɜːfɪkt/.
 
-#### **Three-syllable words**
+#### Three-syllable words
 
-Word classĐiều kiệnStressExamplesVerbÂm tiết cuối mạnh3entertain, resurrectVerbÂm tiết cuối yếu, âm tiết giữa mạnh2encounter, determineVerbHai âm tiết cuối yếu1parodyNounÂm tiết cuối yếu hoặc chứa /əʊ/, âm tiết giữa mạnh2disaster, potatoNounHai âm tiết cuối yếu1quantity, cinema
+| Word class | Điều kiện | Stress | Examples |
+| --- | --- | --- | --- |
+| Verb | Âm tiết cuối mạnh | 3 | entertain, resurrect |
+| Verb | Âm tiết cuối yếu, âm tiết giữa mạnh | 2 | encounter, determine |
+| Verb | Hai âm tiết cuối yếu | 1 | parody |
+| Noun | Âm tiết cuối yếu hoặc chứa /əʊ/, âm tiết giữa mạnh | 2 | disaster, potato |
+| Noun | Hai âm tiết cuối yếu | 1 | quantity, cinema |
 
-Adjectives ba âm tiết có thể theo các xu hướng tương tự danh từ.
+Adjectives ba âm tiết theo xu hướng tương tự danh từ:
 
 - opportune /ˈɒpəˌtjuːn/
 - anthropoid /ˈænθrəˌpɔɪd/
 
 Các quy tắc trên là xu hướng phổ biến, không dự đoán chính xác mọi từ tiếng Anh.
 
-### **2.4. Stress in Complex Words – Trọng âm từ phức**
+### 2.4. Stress in Complex Words – Trọng âm từ phức
 
-Complex Words gồm hai nhóm chính:
+Complex words gồm hai nhóm chính:
 
 ```mermaid
 flowchart TD
@@ -180,25 +268,57 @@ flowchart TD
   C --> C1["tea + cup"]
 ```
 
-Khi thêm Affix (phụ tố), trọng âm có thể thay đổi theo ba cách.
+Khi thêm **affix** (phụ tố), trọng âm thay đổi theo ba cách.
 
-#### **Nhóm 1: Affix receives primary stress**
+#### Nhóm 1: Affix receives primary stress
 
 Bản thân hậu tố nhận trọng âm chính.
 
-SuffixExampleIPA-eerefugee/ˌrefjʊˈdʒiː/-eervolunteer/ˌvɒlənˈtɪə/-esePortuguese/ˌpɔːtʃəˈɡiːz/-ettecigarette/ˌsɪɡəˈret/-esquepicturesque/ˌpɪktʃəˈresk/
+| Suffix | Example | IPA |
+| --- | --- | --- |
+| -ee | refugee | /ˌrefjʊˈdʒiː/ |
+| -eer | volunteer | /ˌvɒlənˈtɪə/ |
+| -ese | Portuguese | /ˌpɔːtʃəˈɡiːz/ |
+| -ette | cigarette | /ˌsɪɡəˈret/ |
+| -esque | picturesque | /ˌpɪktʃəˈresk/ |
 
-#### **Nhóm 2: Affix does not affect stress**
+#### Nhóm 2: Affix does not affect stress
 
-Trọng âm của từ gốc được giữ nguyên.
+Từ phái sinh giữ nguyên trọng âm của từ gốc.
 
-SuffixExample-ableˈcomfort → ˈcomfortable-ageˈanchor → ˈanchorage-alreˈfuse → reˈfusal-enˈwide → ˈwiden-fulˈwonder → ˈwonderful-ingaˈmaze → aˈmazing-ishˈdevil → ˈdevilish-likeˈbird → ˈbirdlike-lessˈpower → ˈpowerless-lyˈhurried → ˈhurriedly-mentˈpunish → ˈpunishment-nessˈyellow → ˈyellowness-ousˈpoison → ˈpoisonous-fyˈglory → ˈglorify-wiseˈother → ˈotherwise-yˈfun → ˈfunny
+| Suffix | Example |
+| --- | --- |
+| -able | ˈcomfort → ˈcomfortable |
+| -age | ˈanchor → ˈanchorage |
+| -al | reˈfuse → reˈfusal |
+| -en | ˈwide → ˈwiden |
+| -ful | ˈwonder → ˈwonderful |
+| -ing | aˈmaze → aˈmazing |
+| -ish | ˈdevil → ˈdevilish |
+| -like | ˈbird → ˈbirdlike |
+| -less | ˈpower → ˈpowerless |
+| -ly | ˈhurried → ˈhurriedly |
+| -ment | ˈpunish → ˈpunishment |
+| -ness | ˈyellow → ˈyellowness |
+| -ous | ˈpoison → ˈpoisonous |
+| -fy | ˈglory → ˈglorify |
+| -wise | ˈother → ˈotherwise |
+| -y | ˈfun → ˈfunny |
 
-#### **Nhóm 3: Affix influences stress in the stem**
+#### Nhóm 3: Affix influences stress in the stem
 
 Trọng âm dịch chuyển sang một âm tiết khác trong phần gốc.
 
-SuffixOriginalDerived word-eousadˈvantageadvanˈtageous-graphyˈphotophoˈtography-ialˈproverbproˈverbial-icˈclimatecliˈmatic-ionˈperfectperˈfection-iousˈinjureinˈjurious-ityˈtranquiltranˈquillity-iveˈreflexreˈflexive
+| Suffix | Original | Derived word |
+| --- | --- | --- |
+| -eous | adˈvantage | advanˈtageous |
+| -graphy | ˈphoto | phoˈtography |
+| -ial | ˈproverb | proˈverbial |
+| -ic | ˈclimate | cliˈmatic |
+| -ion | ˈperfect | perˈfection |
+| -ious | ˈinjure | inˈjurious |
+| -ity | ˈtranquil | tranˈquillity |
+| -ive | ˈreflex | reˈflexive |
 
 ```mermaid
 flowchart TD
@@ -210,52 +330,87 @@ flowchart TD
   D --> D1["ˈphoto → phoˈtography"]
 ```
 
-Ba nhóm này giúp dự đoán trọng âm khi hình thành từ mới, nhưng một số hậu tố vẫn có ngoại lệ.
+Ba nhóm này giúp dự đoán trọng âm khi cấu tạo từ mới, nhưng một số hậu tố vẫn có ngoại lệ.
 
-### **2.5. Stress in Compound Words – Trọng âm từ ghép**
+### 2.5. Stress in Compound Words – Trọng âm từ ghép
 
-Compound Words được hình thành từ hai hoặc nhiều từ độc lập.
+**Compound words** (từ ghép) hình thành từ hai hoặc nhiều từ độc lập.
 
-**First-element stress:** Từ ghép gồm hai danh từ thường nhấn thành phần đầu.
+**First-element stress:** Từ ghép gồm hai danh từ nhấn thành phần đầu.
 
-CompoundStresstypewriterˈtypewritersuitcaseˈsuitcasecar-ferryˈcar-ferrytea-cupˈtea-cupsunriseˈsunrise
+| Compound | Stress |
+| --- | --- |
+| typewriter | ˈtypewriter |
+| suitcase | ˈsuitcase |
+| car-ferry | ˈcar-ferry |
+| tea-cup | ˈtea-cup |
+| sunrise | ˈsunrise |
 
-**Second-element stress:** Một số nhóm từ ghép thường nhấn thành phần sau.
+**Second-element stress:** Một số nhóm từ ghép nhấn thành phần sau.
 
-StructureExamplesAdjectival compounds ending in -edbad-ˈtempered, heavy-ˈhandedNumber + Nounthree-ˈwheeler, second-ˈclassCompound adverbshead-ˈfirst, downˈstreamAdverbial + Verbdown-ˈgrade, ill-ˈtreat
+| Structure | Examples |
+| --- | --- |
+| Adjectival compounds ending in -ed | bad-ˈtempered, heavy-ˈhanded |
+| Number + Noun | three-ˈwheeler, second-ˈclass |
+| Compound adverbs | head-ˈfirst, downˈstream |
+| Adverbial + Verb | down-ˈgrade, ill-ˈtreat |
 
-### **2.6. Variable Stress – Trọng âm biến đổi**
+### 2.6. Variable Stress – Trọng âm biến đổi
 
-Trọng âm của từ ghép có thể dịch chuyển khi từ tiếp theo bắt đầu bằng một âm tiết được nhấn mạnh.
+Trọng âm của từ ghép dịch chuyển khi từ tiếp theo bắt đầu bằng một âm tiết mang trọng âm.
 
 ```mermaid
 flowchart LR
   A["bad-ˈtempered"] -- "Before stressed ˈteacher" --> B["ˈbad-tempered ˈteacher"]
 ```
 
-Hiện tượng này gọi là **Stress Shift**, giúp tránh hai trọng âm mạnh đứng quá gần nhau.
+Hiện tượng này là **stress shift**, giúp tránh hai trọng âm mạnh đứng quá gần nhau.
 
-Ngoài ra, người nói có thể sử dụng các biến thể trọng âm khác nhau.
+Ngoài ra, người nói có thể dùng các biến thể trọng âm khác nhau:
 
-WordVariant 1Variant 2controversyˈcontroversyconˈtroversyice-creamˈice-creamˌice-ˈcreamkilometreˈkilometrekiˈlometreformidableˈformidableforˈmidable
+| Word | Variant 1 | Variant 2 |
+| --- | --- | --- |
+| controversy | ˈcontroversy | conˈtroversy |
+| ice-cream | ˈice-cream | ˌice-ˈcream |
+| kilometre | ˈkilometre | kiˈlometre |
+| formidable | ˈformidable | forˈmidable |
 
-### **2.7. Word-class Pairs – Cặp từ khác từ loại**
+### 2.7. Word-class Pairs – Cặp từ khác từ loại
 
-Một số từ hai âm tiết thay đổi trọng âm theo từ loại:
+Một số từ hai âm tiết đổi trọng âm theo từ loại:
 
-- Noun/Adjective: thường nhấn âm tiết đầu.
-- Verb: thường nhấn âm tiết thứ hai.
+- Noun/Adjective: nhấn âm tiết đầu.
+- Verb: nhấn âm tiết thứ hai.
 
-WordNoun / AdjectiveVerbabstract/ˈæbstrækt//æbˈstrækt/conduct/ˈkɒndʌkt//kənˈdʌkt/contract/ˈkɒntrækt//kənˈtrækt/contrast/ˈkɒntrɑːst//kənˈtrɑːst/desert/ˈdezət//dɪˈzɜːt/escort/ˈeskɔːt//ɪsˈkɔːt/export/ˈekspɔːt//ɪkˈspɔːt/import/ˈɪmpɔːt//ɪmˈpɔːt/insult/ˈɪnsʌlt//ɪnˈsʌlt/object/ˈɒbdʒɪkt//əbˈdʒekt/perfect/ˈpɜːfɪkt//pəˈfekt/permit/ˈpɜːmɪt//pəˈmɪt/present/ˈprezənt//prɪˈzent/produce/ˈprɒdjuːs//prəˈdjuːs/protest/ˈprəʊtest//prəˈtest/rebel/ˈrebl̩//rɪˈbel/record/ˈrekɔːd//rɪˈkɔːd/subject/ˈsʌbdʒɪkt//səbˈdʒekt/
+| Word | Noun / Adjective | Verb |
+| --- | --- | --- |
+| abstract | /ˈæbstrækt/ | /æbˈstrækt/ |
+| conduct | /ˈkɒndʌkt/ | /kənˈdʌkt/ |
+| contract | /ˈkɒntrækt/ | /kənˈtrækt/ |
+| contrast | /ˈkɒntrɑːst/ | /kənˈtrɑːst/ |
+| desert | /ˈdezət/ | /dɪˈzɜːt/ |
+| escort | /ˈeskɔːt/ | /ɪsˈkɔːt/ |
+| export | /ˈekspɔːt/ | /ɪkˈspɔːt/ |
+| import | /ˈɪmpɔːt/ | /ɪmˈpɔːt/ |
+| insult | /ˈɪnsʌlt/ | /ɪnˈsʌlt/ |
+| object | /ˈɒbdʒɪkt/ | /əbˈdʒekt/ |
+| perfect | /ˈpɜːfɪkt/ | /pəˈfekt/ |
+| permit | /ˈpɜːmɪt/ | /pəˈmɪt/ |
+| present | /ˈprezənt/ | /prɪˈzent/ |
+| produce | /ˈprɒdjuːs/ | /prəˈdjuːs/ |
+| protest | /ˈprəʊtest/ | /prəˈtest/ |
+| rebel | /ˈrebl̩/ | /rɪˈbel/ |
+| record | /ˈrekɔːd/ | /rɪˈkɔːd/ |
+| subject | /ˈsʌbdʒɪkt/ | /səbˈdʒekt/ |
 
 Ví dụ:
 
 - This is my **ˈrecord**. → Đây là bản ghi của tôi.
 - Please **reˈcord** the meeting. → Hãy ghi lại cuộc họp.
 
-Không phải mọi cặp danh từ và động từ đều tuân theo quy tắc này.
+Không phải mọi cặp danh từ và động từ đều theo quy tắc này.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -263,13 +418,13 @@ quiz-deck
 S06-P2-02 | single_choice | Khi thêm hậu tố -eer vào từ mountain để tạo mountaineer, trọng âm chính nằm ở đâu? | Âm tiết đầu | Hậu tố -eer | Âm tiết giữa | Không có trọng âm | 2 | Hậu tố -eer thường nhận trọng âm chính.
 S06-P2-03 | single_choice | Một sinh viên đọc permit trong They permit smoking với trọng âm đầu. Cần sửa thế nào? | Bỏ toàn bộ trọng âm | Giữ nguyên vì permit là danh từ | Nhấn cả hai âm tiết như nhau | Dùng /pəˈmɪt/ vì permit là động từ | 4 | Permit với chức năng động từ mang trọng âm chính ở âm tiết thứ hai.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Can* trong *I can swim* được phát âm /kən/ vì không mang thông tin trọng tâm. Trong *Yes, I can*, từ này đứng cuối câu và thường sử dụng Strong Form /kæn/.
+Trong *I can swim*, người nói phát âm *can* là /kən/ vì từ này không mang thông tin trọng tâm. Trong *Yes, I can*, *can* đứng cuối câu nên dùng strong form /kæn/.
 
-**Dấu hiệu tự kiểm tra:** Với Function Words, xét ngữ cảnh. Với Word Stress, xét từ loại, cấu trúc âm tiết và phụ tố.
+**Dấu hiệu tự kiểm tra:** Với function words, xét ngữ cảnh. Với word stress, xét từ loại, cấu trúc âm tiết và phụ tố.
 
-## **Mental Model**
+## Mental Model
 
 ```mermaid
 flowchart TD
@@ -285,13 +440,24 @@ flowchart TD
   C --> C4["Word-class pairs"]
 ```
 
-## **Tổng hợp kiến thức**
+## Tổng hợp kiến thức
 
-ConceptDấu hiệu nhận biếtExampleStrong formPhát âm đầy đủcan /kæn/Weak formPhát âm giảm nhẹcan /kən/Primary stressDấu ˈ/əˈplaɪ/Secondary stressDấu ˌ/ˌfəʊtəˈɡræfɪk/Stress-bearing suffixHậu tố nhận trọng âmrefuˈgeeStress-neutral suffixGiữ nguyên trọng âmˈwonderfulStress-shifting suffixDịch chuyển trọng âmphoˈtographyCompound stressPhụ thuộc cấu tạo từ ghépˈsuitcaseStress shiftThay đổi theo âm xung quanhˈbad-tempered ˈteacherWord-class pairsTrọng âm thay đổi theo từ loạiˈrecord – reˈcord
+| Concept | Dấu hiệu nhận biết | Example |
+| --- | --- | --- |
+| Strong form | Phát âm đầy đủ | can /kæn/ |
+| Weak form | Phát âm giảm nhẹ | can /kən/ |
+| Primary stress | Dấu ˈ | /əˈplaɪ/ |
+| Secondary stress | Dấu ˌ | /ˌfəʊtəˈɡræfɪk/ |
+| Stress-bearing suffix | Hậu tố nhận trọng âm | refuˈgee |
+| Stress-neutral suffix | Giữ nguyên trọng âm | ˈwonderful |
+| Stress-shifting suffix | Dịch chuyển trọng âm | phoˈtography |
+| Compound stress | Phụ thuộc cấu tạo từ ghép | ˈsuitcase |
+| Stress shift | Thay đổi theo âm xung quanh | ˈbad-tempered ˈteacher |
+| Word-class pairs | Trọng âm đổi theo từ loại | ˈrecord – reˈcord |
 
-*Lưu ý:* Bài học chuẩn hóa ký hiệu IPA, sử dụng cách phát âm Anh–Anh truyền thống và trình bày các quy tắc trọng âm dưới dạng xu hướng thay vì quy tắc tuyệt đối. Ảnh slide gốc chưa được cung cấp để đối chiếu.
+*Lưu ý:* Bài học chuẩn hóa ký hiệu IPA, dùng cách phát âm Anh–Anh truyền thống và trình bày các quy tắc trọng âm dưới dạng xu hướng thay vì quy tắc tuyệt đối. Ảnh slide gốc chưa có để đối chiếu.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -308,6 +474,6 @@ S06-R10 | single_choice | Có thể áp dụng quy tắc danh từ nhấn đầu
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Strong Forms, Weak Forms, Prominence, Word Stress và Stress Shift.
+- **Hiểu gì:** Strong forms, weak forms, prominence, word stress và stress shift.
 - **Làm được gì:** Chọn dạng phát âm theo ngữ cảnh, xác định trọng âm của từ đơn, từ phức và từ ghép.
 - **Áp dụng ở đâu:** Phân tích IPA, luyện nghe, phát âm tự nhiên và làm bài tập English Phonology.

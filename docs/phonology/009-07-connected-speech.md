@@ -1,46 +1,41 @@
-# **07 – Connected Speech (Lời nói liên tục)**
+# 07 – Connected Speech (Lời nói liên tục)
 
-## **TL;DR**
+## TL;DR
 
-- **Rhythm:** Tiếng Anh có xu hướng tổ chức nhịp điệu dựa trên các âm tiết mang trọng âm.
-- **Assimilation, Elision, Linking:** Khi nói liên tục, âm có thể biến đổi, bị lược bỏ hoặc nối với âm tiếp theo.
-- **Ứng dụng:** Phân tích sự thay đổi âm thanh trong câu và hiểu tiếng Anh tự nhiên dễ hơn.
+- **Rhythm:** Tiếng Anh tổ chức nhịp điệu dựa trên các âm tiết mang trọng âm.
+- **Assimilation, Elision, Linking:** Khi nói liên tục, âm có thể biến đổi, biến mất hoặc nối với âm tiếp theo.
+- **Ứng dụng:** Phân tích biến đổi âm thanh trong câu và nghe hiểu tiếng Anh tự nhiên dễ hơn.
 
-## **1. Rhythm and Assimilation – Nhịp điệu và đồng hóa âm**
+## 1. Rhythm and Assimilation – Nhịp điệu và đồng hóa âm
 
-Hãy tưởng tượng bạn nghe một người Anh nói *Good morning*.
-
-Bạn mong đợi [ɡʊd mɔːnɪŋ], nhưng lại nghe gần giống [ɡʊb mɔːnɪŋ].
+Nghe một người Anh nói *Good morning*, bạn mong đợi [ɡʊd mɔːnɪŋ], nhưng lại nghe gần giống [ɡʊb mɔːnɪŋ].
 
 Tại sao [d] biến thành [b]? Người nói có phát âm sai không?
 
-Để trả lời, trước tiên cần hiểu cách các âm phối hợp trong lời nói liên tục, gọi là **Connected Speech**.
+Câu trả lời nằm ở cách các âm phối hợp trong lời nói liên tục (**connected speech**).
 
-### **1.1. Rhythm – Nhịp điệu**
+### 1.1. Rhythm – Nhịp điệu
 
 Khi nói, chúng ta không phát âm mọi âm tiết với cùng độ dài và mức độ nhấn mạnh.
 
 Có hai mô hình nhịp điệu chính:
 
-TypeĐặc điểmSyllable-timed rhythmCác âm tiết có xu hướng cách nhau những khoảng thời gian tương đối đều.Stress-timed rhythmCác âm tiết mang trọng âm có xu hướng cách nhau những khoảng thời gian tương đối đều.
+| Type | Đặc điểm |
+| --- | --- |
+| Syllable-timed rhythm | Các âm tiết cách nhau những khoảng thời gian đều đặn. |
+| Stress-timed rhythm | Các âm tiết mang trọng âm cách nhau những khoảng thời gian đều đặn. |
 
-Tiếng Anh thường được mô tả là ngôn ngữ có **Stress-timed Rhythm**.
+Tiếng Anh là ngôn ngữ có **stress-timed rhythm**.
 
-Ví dụ minh họa:
+Hai mô hình trên minh họa xu hướng nhịp điệu, không phải phép đo thời gian thực tế.
 
-Syllable-timed rhythm
-
-Stress-timed rhythm
-
-Minh họa xu hướng nhịp điệu, không phải phép đo thời gian thực tế.
-
-Các âm tiết không mang trọng âm thường được phát âm nhanh và nhẹ hơn giữa những âm tiết mang trọng âm.
+Người nói lướt nhanh và nhẹ qua các âm tiết không mang trọng âm giữa những âm tiết mang trọng âm.
 
 Đây là xu hướng, không phải quy luật thời gian tuyệt đối.
 
-### **1.2. Assimilation – Đồng hóa âm**
+### 1.2. Assimilation – Đồng hóa âm
 
-Khi phát âm *good morning*, miệng chuẩn bị tạo âm hai môi /m/ ngay sau âm lợi /d/. Vì vậy, /d/ có thể được phát âm thành [b].
+Khi phát âm *good morning*, miệng chuẩn bị tạo âm hai môi /m/ ngay sau âm lợi /d/, khiến /d/ biến thành [b].
 
 ```mermaid
 flowchart LR
@@ -49,11 +44,14 @@ flowchart LR
   C --> D["[ɡʊb mɔːnɪŋ]"]
 ```
 
-**Assimilation** là hiện tượng một âm thay đổi cách phát âm dưới ảnh hưởng của âm xung quanh.
+**Assimilation** là hiện tượng một âm đổi cách phát âm dưới ảnh hưởng của âm xung quanh.
 
-#### **Phân loại theo hướng thay đổi**
+#### Phân loại theo hướng thay đổi
 
-TypeCơ chếExampleRegressive assimilationÂm sau ảnh hưởng âm trướclight blue → [laɪb bluː]Progressive assimilationÂm trước ảnh hưởng âm sauin the → [ɪn nə]
+| Type | Cơ chế | Example |
+| --- | --- | --- |
+| Regressive assimilation | Âm sau ảnh hưởng âm trước | light blue → [laɪb bluː] |
+| Progressive assimilation | Âm trước ảnh hưởng âm sau | in the → [ɪn nə] |
 
 ```mermaid
 flowchart TD
@@ -65,15 +63,25 @@ flowchart TD
   C1 --> C2["in the"]
 ```
 
-Regressive Assimilation phổ biến hơn trong các ví dụ đang học.
+Regressive assimilation phổ biến hơn trong các ví dụ đang học.
 
-#### **Phân loại theo đặc điểm bị thay đổi**
+#### Phân loại theo đặc điểm bị thay đổi
 
 **A. Assimilation of Place – Đồng hóa vị trí cấu âm**
 
-Âm thay đổi vị trí cấu âm để gần với âm tiếp theo.
+Âm đổi vị trí cấu âm để gần với âm tiếp theo.
 
-OriginalBecomesExample/t/[p]that person → [ðæp pɜːsn̩]/d/[b]good morning → [ɡʊb mɔːnɪŋ]/n/[m]brown paper → [braʊm peɪpə]/t/[k]that case → [ðæk keɪs]/d/[ɡ]good cook → [ɡʊɡ kʊk]/n/[ŋ]tin can → [tɪŋ kæn]/t/[t̪]that thing → [ðæt̪ θɪŋ]/d/[d̪]good things → [ɡʊd̪ θɪŋz]/n/[n̪]one thousand → [wʌn̪ θaʊzn̩d]
+| Original | Becomes | Example |
+| --- | --- | --- |
+| /t/ | [p] | that person → [ðæp pɜːsn̩] |
+| /d/ | [b] | good morning → [ɡʊb mɔːnɪŋ] |
+| /n/ | [m] | brown paper → [braʊm peɪpə] |
+| /t/ | [k] | that case → [ðæk keɪs] |
+| /d/ | [ɡ] | good cook → [ɡʊɡ kʊk] |
+| /n/ | [ŋ] | tin can → [tɪŋ kæn] |
+| /t/ | [t̪] | that thing → [ðæt̪ θɪŋ] |
+| /d/ | [d̪] | good things → [ɡʊd̪ θɪŋz] |
+| /n/ | [n̪] | one thousand → [wʌn̪ θaʊzn̩d] |
 
 ```mermaid
 flowchart TD
@@ -85,27 +93,30 @@ flowchart TD
   D --> D1["[t̪, d̪, n̪]"]
 ```
 
-Hãy quan sát âm đứng sau để dự đoán vị trí cấu âm mới.
+Quan sát âm đứng sau để dự đoán vị trí cấu âm mới.
 
 **B. Assimilation of Manner – Đồng hóa phương thức cấu âm**
 
-Âm thay đổi cách cản luồng hơi.
+Âm đổi cách cản luồng hơi.
 
-ChangeExamplePlosive → Fricativethat side → [ðæs saɪd]Plosive → Nasalgood night → [ɡʊn naɪt]
+| Change | Example |
+| --- | --- |
+| Plosive → Fricative | that side → [ðæs saɪd] |
+| Plosive → Nasal | good night → [ɡʊn naɪt] |
 
-Trong *good night*, âm tắc /d/ có thể chuyển thành âm mũi [n] dưới ảnh hưởng của /n/.
+Trong *good night*, âm tắc /d/ chuyển thành âm mũi [n] dưới ảnh hưởng của /n/.
 
 **C. Assimilation of Voicing – Đồng hóa tính hữu thanh**
 
-Âm hữu thanh có thể mất một phần hoặc toàn bộ tính hữu thanh dưới ảnh hưởng của âm vô thanh tiếp theo.
+Âm hữu thanh mất một phần hoặc toàn bộ tính hữu thanh dưới ảnh hưởng của âm vô thanh tiếp theo.
 
 Ví dụ:
 
 *news* /njuːz/ → *newspaper* /ˈnjuːspeɪpə/.
 
-Âm /z/ chuyển thành /s/ trước /p/ trong từ ghép này. Qua ranh giới từ, đồng hóa hữu thanh trong tiếng Anh có phạm vi hạn chế hơn đồng hóa vị trí.
+Âm /z/ chuyển thành /s/ trước /p/ trong từ ghép này. Qua ranh giới từ, đồng hóa hữu thanh trong tiếng Anh có phạm vi hẹp hơn đồng hóa vị trí.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -113,32 +124,40 @@ quiz-deck
 S07-P1-02 | single_choice | Trong ten boys được phát âm [tem bɔɪz], hiện tượng nào xảy ra? | Progressive assimilation of manner | Assimilation of voicing | Regressive assimilation of place | Vowel elision | 3 | Âm /n/ chuyển thành [m] dưới ảnh hưởng của âm hai môi /b/ đứng sau.
 S07-P1-03 | single_choice | Một sinh viên cho rằng good night thành [ɡʊn naɪt] chỉ thay đổi vị trí cấu âm. Cần sửa thế nào? | Đây là assimilation of manner vì âm tắc chuyển thành âm mũi | Đây là vowel elision | Đây là assimilation of voicing | Không có sự thay đổi âm | 1 | /d/ và /n/ đều là âm lợi nhưng khác phương thức cấu âm.`
 
-## **2. Elision and Linking – Lược âm và nối âm**
+## 2. Elision and Linking – Lược âm và nối âm
 
-Assimilation giúp các âm dễ phối hợp hơn. Tuy nhiên, người nói còn có thể bỏ một âm hoặc nối các âm liền nhau.
+Assimilation giúp các âm dễ phối hợp hơn. Ngoài ra, người nói còn bỏ bớt âm hoặc nối các âm liền nhau.
 
-### **2.1. Elision – Lược âm**
+### 2.1. Elision – Lược âm
 
-Khi nói nhanh, *tonight* /təˈnaɪt/ có thể được phát âm thành [tˈnaɪt].
+Khi nói nhanh, *tonight* /təˈnaɪt/ rút gọn thành [tˈnaɪt].
 
 ```mermaid
 flowchart LR
   A["/təˈnaɪt/"] -- "/ə/ → ∅" --> B["[tˈnaɪt]"]
 ```
 
-**Elision** là hiện tượng một âm bị lược bỏ trong lời nói liên tục, đặc biệt khi nói nhanh hoặc thân mật.
+**Elision** là hiện tượng lược bỏ một âm trong lời nói liên tục, nhất là khi nói nhanh hoặc thân mật.
 
-TypeOriginalAfter elisionVowel elisiontonight /təˈnaɪt/[tˈnaɪt]Consonant elisioneight tins /eɪt tɪnz/[eɪ tɪnz]
+| Type | Original | After elision |
+| --- | --- | --- |
+| Vowel elision | tonight /təˈnaɪt/ | [tˈnaɪt] |
+| Consonant elision | eight tins /eɪt tɪnz/ | [eɪ tɪnz] |
 
-Các trường hợp thường gặp, với ví dụ minh họa bổ sung:
+Các trường hợp hay gặp:
 
-RuleExampleLược nguyên âm yếutonight → [tˈnaɪt]Lược nguyên âm trước phụ âm tạo âm tiếtbottle → [ˈbɒtl̩]Đơn giản hóa cụm phụ âm phức tạpnext day → [neks deɪ]Lược /v/ trong *of* trước phụ âmlots of money → [lɒts ə mʌni]
+| Rule | Example |
+| --- | --- |
+| Lược nguyên âm yếu | tonight → [tˈnaɪt] |
+| Lược nguyên âm trước phụ âm tạo âm tiết | bottle → [ˈbɒtl̩] |
+| Đơn giản hóa cụm phụ âm phức tạp | next day → [neks deɪ] |
+| Lược /v/ trong *of* trước phụ âm | lots of money → [lɒts ə mʌni] |
 
-Elision không bắt buộc. Người nói vẫn có thể giữ nguyên các âm khi phát âm cẩn thận.
+Elision không bắt buộc. Người nói vẫn giữ nguyên các âm khi phát âm cẩn thận.
 
-### **2.2. Linking – Nối âm**
+### 2.2. Linking – Nối âm
 
-Hãy đọc *pick it up* mà không dừng giữa các từ.
+Đọc *pick it up* mà không dừng giữa các từ.
 
 ```mermaid
 flowchart LR
@@ -146,43 +165,54 @@ flowchart LR
   B --> C["up /ʌp/"]
 ```
 
-Phụ âm cuối của mỗi từ được nối liền với nguyên âm đầu của từ tiếp theo.
+Người nói nối liền phụ âm cuối của mỗi từ với nguyên âm đầu của từ tiếp theo.
 
 **Linking** là hiện tượng kết nối các âm hoặc từ để lời nói diễn ra liền mạch.
 
-#### **Năm quy tắc nối âm**
+#### Năm quy tắc nối âm
 
-RuleExampleCơ chếConsonant + Vowelpick‿itNối phụ âm cuối với nguyên âm đầu.Identical Consonantsbig‿gameHai phụ âm giống nhau có thể dùng chung một lần đóng cơ quan cấu âm.Linking /r/far‿away/r/ xuất hiện trước nguyên âm tiếp theo.Intrusive /r/law‿and order[r] có thể xuất hiện dù không có chữ r.Vowel + Vowelsee‿it, go‿outCó thể xuất hiện âm chuyển tiếp giống [j] hoặc [w].
+| Rule | Example | Cơ chế |
+| --- | --- | --- |
+| Consonant + Vowel | pick‿it | Nối phụ âm cuối với nguyên âm đầu. |
+| Identical Consonants | big‿game | Hai phụ âm giống nhau dùng chung một lần đóng cơ quan cấu âm. |
+| Linking /r/ | far‿away | /r/ xuất hiện trước nguyên âm tiếp theo. |
+| Intrusive /r/ | law‿and order | [r] xuất hiện dù không có chữ r. |
+| Vowel + Vowel | see‿it, go‿out | Xuất hiện âm chuyển tiếp giống [j] hoặc [w]. |
 
-**Linking /r/ và Intrusive /r/** thường được phân tích trong các accent non-rhotic, như mô hình Anh–Anh truyền thống.
+Ta phân tích **linking /r/ và intrusive /r/** trong các accent non-rhotic, như mô hình Anh–Anh truyền thống.
 
-TypeExamplePronunciationLinking /r/far away[fɑːr əweɪ]Intrusive /r/law and order[lɔːr ən ɔːdə]Linking [j]see it[siːj ɪt]Linking [w]go out[ɡəʊw aʊt]
+| Type | Example | Pronunciation |
+| --- | --- | --- |
+| Linking /r/ | far away | [fɑːr əweɪ] |
+| Intrusive /r/ | law and order | [lɔːr ən ɔːdə] |
+| Linking [j] | see it | [siːj ɪt] |
+| Linking [w] | go out | [ɡəʊw aʊt] |
 
-Các âm chuyển tiếp [j], [w] không nhất thiết là những phụ âm độc lập được thêm vào.
+Các âm chuyển tiếp [j], [w] không nhất thiết là phụ âm độc lập thêm vào.
 
-### **2.3. Phân biệt Assimilation, Elision và Linking**
+### 2.3. Phân biệt Assimilation, Elision và Linking
 
 **Assimilation**
 
-Âm bị biến đổi
+Âm biến đổi
 
 brown paper → [braʊm peɪpə]
 
 **Elision**
 
-Âm bị lược bỏ
+Âm biến mất
 
 tonight → [tˈnaɪt]
 
 **Linking**
 
-Các âm được nối liền
+Các âm nối liền
 
 pick‿it → [pɪkɪt]
 
-Một cụm từ có thể chứa nhiều hiện tượng cùng lúc. Ví dụ, *want to* → [wɒnə] có thể liên quan đến cả giảm âm và lược âm, không chỉ Assimilation.
+Một cụm từ có thể chứa nhiều hiện tượng cùng lúc. Ví dụ, *want to* → [wɒnə] liên quan đến cả giảm âm và lược âm, không chỉ assimilation.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -190,13 +220,13 @@ quiz-deck
 S07-P2-02 | single_choice | Trong mô hình non-rhotic, far away có thể chứa hiện tượng nào? | Linking /r/ | Intrusive /r/ | Vowel elision | Assimilation of manner | 1 | Âm /r/ xuất hiện khi far đứng trước từ bắt đầu bằng nguyên âm.
 S07-P2-03 | single_choice | Một sinh viên phân tích turn off thành assimilation vì hai từ được đọc liền nhau. Cần sửa thế nào? | Đây là vowel elision | Đây là progressive assimilation | Đây là consonant-to-vowel linking | Đây là assimilation of voicing | 3 | Phụ âm cuối /n/ được nối với nguyên âm đầu của off mà không cần đổi đặc điểm cấu âm.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Good morning* có thể được phát âm [ɡʊb mɔːnɪŋ] vì /d/ chịu ảnh hưởng của /m/. Đây là **Regressive Assimilation of Place**, không nhất thiết là lỗi phát âm.
+Người nói phát âm *good morning* thành [ɡʊb mɔːnɪŋ] vì /d/ chịu ảnh hưởng của /m/. Đây là **regressive assimilation of place**, không phải lỗi phát âm.
 
-Khi phân tích Connected Speech, hãy so sánh cách phát âm riêng lẻ với cách phát âm trong câu.
+Khi phân tích connected speech, hãy so sánh cách phát âm riêng lẻ với cách phát âm trong câu.
 
-## **Mental Model**
+## Mental Model
 
 ```mermaid
 flowchart TD
@@ -218,9 +248,9 @@ flowchart TD
   E --> E1["Connecting sounds"]
 ```
 
-*Lưu ý:* Bài học chuẩn hóa IPA và sửa lỗi diễn đạt về đồng hóa hữu thanh. Một số quy tắc Elision và Linking bị thiếu trong Markdown nguồn nên được bổ sung theo kiến thức ngữ âm học thông dụng. Chưa có ảnh gốc để xác nhận cách phân nhóm chính xác của giảng viên.
+*Lưu ý:* Bài học chuẩn hóa IPA và sửa lỗi diễn đạt về đồng hóa hữu thanh. Một số quy tắc elision và linking thiếu trong Markdown nguồn nên đã bổ sung theo ngữ âm học thông dụng. Chưa có ảnh gốc để xác nhận cách phân nhóm chính xác của giảng viên.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -237,6 +267,6 @@ S07-R10 | single_choice | Có phải mọi người nói tiếng Anh đều bắ
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Rhythm, Assimilation, Elision và Linking.
-- **Làm được gì:** Nhận diện, phân loại và giải thích sự thay đổi âm trong lời nói liên tục.
+- **Hiểu gì:** Rhythm, assimilation, elision và linking.
+- **Làm được gì:** Nhận diện, phân loại và giải thích biến đổi âm trong lời nói liên tục.
 - **Áp dụng ở đâu:** Phân tích IPA, luyện nghe, phát âm và ôn thi English Phonology.

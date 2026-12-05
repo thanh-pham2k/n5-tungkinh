@@ -1,26 +1,31 @@
-# **13 – English Words and Their Classification**
+# 13 – English Words and Their Classification
 
-## **TL;DR**
+## TL;DR
 
-- **Word:** Đơn vị ngôn ngữ có thể đứng độc lập, được cấu tạo từ một hoặc nhiều Morphemes.
+- **Word:** Đơn vị ngôn ngữ đứng độc lập, gồm một hoặc nhiều morphemes.
 - **Word Classification:** Gồm bốn nhóm: Simple, Complex, Compound và Compound-complex.
 - **Dấu hiệu nhận biết:** Xác định số lượng hình vị, loại hình vị và cách chúng kết hợp.
 
-## **1. What is a Word? – Từ là gì?**
+## 1. What is a Word? – Từ là gì?
 
-Hãy quan sát bốn từ tiếng Anh:
+Quan sát bốn từ tiếng Anh:
 
-WordStructureMeaningbookbookQuyển sácherasererase + -erCục tẩygreenhousegreen + houseNhà kínhfolkloristfolk + lore + -istNhà nghiên cứu văn hóa dân gian
+| Word | Structure | Meaning |
+| --- | --- | --- |
+| book | book | Quyển sách |
+| eraser | erase + -er | Cục tẩy |
+| greenhouse | green + house | Nhà kính |
+| folklorist | folk + lore + -ist | Nhà nghiên cứu văn hóa dân gian |
 
 Cả bốn đều là từ, nhưng có cấu trúc hình thái khác nhau.
 
-**Câu hỏi:** Tại sao *greenhouse* là một Compound Word, còn *folklorist* là một Compound-complex Word?
+**Câu hỏi:** Tại sao *greenhouse* là compound word, còn *folklorist* là compound-complex word?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
-**Word** là đơn vị lời nói nhỏ nhất có khả năng được sử dụng độc lập.
+**Word** là đơn vị lời nói nhỏ nhất có thể đứng độc lập.
 
-Một từ được cấu tạo từ một hoặc nhiều Morphemes.
+Mỗi từ gồm một hoặc nhiều morphemes.
 
 ```mermaid
 flowchart TD
@@ -30,13 +35,18 @@ flowchart TD
     C --> C1["servant, impossible"]
 ```
 
-Morpheme là đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp, nhưng không nhất thiết đứng độc lập được.
+Morpheme là đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp, nhưng không nhất thiết đứng độc lập.
 
-FeatureWordMorphemeMang nghĩa hoặc chức năng ngữ phápCóCóCó thể đứng độc lậpCó, theo định nghĩa đang họcKhông nhất thiếtCó thể chứa nhiều MorphemesCóKhôngExampleimpossibleim-, possible
+| Feature | Word | Morpheme |
+| --- | --- | --- |
+| Mang nghĩa hoặc chức năng ngữ pháp | Có | Có |
+| Có thể đứng độc lập | Có, theo định nghĩa đang học | Không nhất thiết |
+| Có thể chứa nhiều morphemes | Có | Không |
+| Example | impossible | im-, possible |
 
-### **1.2. Classification of Words**
+### 1.2. Classification of Words
 
-Dựa trên cấu trúc hình thái, từ tiếng Anh được chia thành bốn nhóm.
+Dựa trên cấu trúc hình thái, từ tiếng Anh gồm bốn nhóm.
 
 ```mermaid
 flowchart TD
@@ -50,22 +60,33 @@ flowchart TD
     E --> E1["folklorist"]
 ```
 
-#### **A. Simple Words – Từ đơn**
+#### A. Simple Words – Từ đơn
 
-Simple Words chỉ chứa một Free Morpheme.
+Simple words chỉ chứa một free morpheme.
 
-WordNumber of morphemesstay1flee1long1spirit1
+| Word | Number of morphemes |
+| --- | --- |
+| stay | 1 |
+| flee | 1 |
+| long | 1 |
+| spirit | 1 |
 
-Lưu ý: *spirit* có hai âm tiết nhưng chỉ chứa một Morpheme. Không được nhầm số âm tiết với số hình vị.
+Lưu ý: *spirit* có hai âm tiết nhưng chỉ chứa một morpheme. Đừng nhầm số âm tiết với số hình vị.
 
-#### **B. Complex Words – Từ phức**
+#### B. Complex Words – Từ phức
 
-Complex Words chứa các thành tố trực tiếp gồm:
+Complex words chứa các thành tố trực tiếp gồm:
 
-- Một Bound Form và một Free Form.
-- Hai Bound Forms.
+- Một bound form và một free form.
+- Hai bound forms.
 
-WordStructureThành phầnerasererase + -erFree + Boundimpossibleim- + possibleBound + Freematricidematri- + -cideBound + Boundtelevisetele- + -viseBound + Boundtelephonetele- + phoneBound + Free
+| Word | Structure | Thành phần |
+| --- | --- | --- |
+| eraser | erase + -er | Free + Bound |
+| impossible | im- + possible | Bound + Free |
+| matricide | matri- + -cide | Bound + Bound |
+| televise | tele- + -vise | Bound + Bound |
+| telephone | tele- + phone | Bound + Free |
 
 Ví dụ:
 
@@ -75,23 +96,34 @@ flowchart TD
     A --> C["-er — Bound"]
 ```
 
-*Erase* có thể đứng độc lập, còn *-er* phải kết hợp với Base.
+*Erase* có thể đứng độc lập, còn *-er* phải kết hợp với base.
 
-#### **C. Compound Words – Từ ghép**
+#### C. Compound Words – Từ ghép
 
-Compound Words được tạo bằng cách kết hợp hai hoặc nhiều Free Forms.
+Compound words kết hợp hai hoặc nhiều free forms.
 
-WordStructuregreenhousegreen + housewell-knownwell + knownattorney generalattorney + generalhousewifehouse + wifehappy-go-luckyhappy + go + luckyspic-and-spanspic + and + span
+| Word | Structure |
+| --- | --- |
+| greenhouse | green + house |
+| well-known | well + known |
+| attorney general | attorney + general |
+| housewife | house + wife |
+| happy-go-lucky | happy + go + lucky |
+| spic-and-span | spic + and + span |
 
-Compound Words có ba hình thức viết phổ biến:
+Compound words có ba hình thức viết phổ biến:
 
-FormExampleClosed compound – Viết liềngreenhouseHyphenated compound – Có gạch nốiwell-knownOpen compound – Viết cáchattorney general
+| Form | Example |
+| --- | --- |
+| Closed compound – Viết liền | greenhouse |
+| Hyphenated compound – Có gạch nối | well-known |
+| Open compound – Viết cách | attorney general |
 
-Khoảng trắng hoặc dấu gạch nối không đủ để quyết định một cấu trúc có phải Compound Word hay không.
+Khoảng trắng hoặc dấu gạch nối không quyết định một cấu trúc có phải compound word hay không.
 
-#### **D. Compound-complex Words – Từ ghép phức**
+#### D. Compound-complex Words – Từ ghép phức
 
-Compound-complex Words kết hợp cả Compounding và Affixation.
+Compound-complex words kết hợp compounding và affixation.
 
 Ví dụ: *folklorist*.
 
@@ -103,13 +135,18 @@ flowchart TD
     B --> E["lore"]
 ```
 
-*Folk* và *lore* kết hợp thành Compound Word *folklore*. Sau đó, hậu tố *-ist* tạo danh từ chỉ người nghiên cứu lĩnh vực này.
+*Folk* và *lore* kết hợp thành compound word *folklore*. Sau đó, hậu tố *-ist* tạo danh từ chỉ người nghiên cứu lĩnh vực này.
 
-### **So sánh bốn nhóm**
+### So sánh bốn nhóm
 
-TypeCấu trúc điển hìnhExampleSimpleMột Free MorphemebookComplexBase + Affix hoặc các Bound FormskindnessCompoundFree Form + Free FormhousewifeCompound-complexCompound + Affixfolklorist
+| Type | Cấu trúc điển hình | Example |
+| --- | --- | --- |
+| Simple | Một free morpheme | book |
+| Complex | Base + affix hoặc các bound forms | kindness |
+| Compound | Free form + free form | housewife |
+| Compound-complex | Compound + affix | folklorist |
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -117,22 +154,33 @@ quiz-deck
 S13-P1-02 | single_choice | Từ blackbird được tạo từ black và bird thuộc nhóm nào? | Simple | Complex | Compound | Compound-complex | 3 | Black và bird đều là free forms kết hợp thành từ ghép.
 S13-P1-03 | single_choice | Một sinh viên phân loại folklorist là compound word thuần túy. Cần sửa thế nào? | Folklorist là simple word | Folklorist là compound-complex word vì có folklore và -ist | Folklorist không chứa morpheme | Folklorist chỉ chứa hai bound forms | 2 | Folklorist kết hợp cấu trúc từ ghép với hậu tố phái sinh.`
 
-## **2. Compound Words – Cấu trúc và dấu hiệu nhận biết**
+## 2. Compound Words – Cấu trúc và dấu hiệu nhận biết
 
-### **2.1. Implied Grammatical Structures**
+### 2.1. Implied Grammatical Structures
 
 Quan sát từ *earthquake*:
 
 - Earthquake: Động đất.
 - The earth quakes: Trái đất rung chuyển.
 
-Compound Word có thể hàm chứa một quan hệ ngữ pháp mà không cần diễn đạt thành một câu hoàn chỉnh.
+Compound word có thể hàm chứa một quan hệ ngữ pháp mà không cần thành câu hoàn chỉnh.
 
-Implied structureCompoundQuan hệ ngữ phápSubject + Verbearthquake, crybabyEarth quakes, baby criesVerb + ObjectkilljoyKills joyVerb + Adverbialstopover, downpourStops over, pours downVerb + Adverbialstay-at-home, underestimateStays at home, estimates too lowSubject + Be + Adjectivalhigh chairChair is highSubject + Be + NominalgirlfriendFriend is a girlSubject + Be + AdverbialingroupGroup is inPrepositional phraseextrasensoryBeyond the sensesQuan hệ với Prepositional phrasetreetopTop of the treeCoordinationgive-and-takeGive and take
+| Implied structure | Compound | Quan hệ ngữ pháp |
+| --- | --- | --- |
+| Subject + Verb | earthquake, crybaby | Earth quakes, baby cries |
+| Verb + Object | killjoy | Kills joy |
+| Verb + Adverbial | stopover, downpour | Stops over, pours down |
+| Verb + Adverbial | stay-at-home, underestimate | Stays at home, estimates too low |
+| Subject + Be + Adjectival | high chair | Chair is high |
+| Subject + Be + Nominal | girlfriend | Friend is a girl |
+| Subject + Be + Adverbial | ingroup | Group is in |
+| Prepositional phrase | extrasensory | Beyond the senses |
+| Quan hệ với Prepositional phrase | treetop | Top of the tree |
+| Coordination | give-and-take | Give and take |
 
-Những cấu trúc này giúp giải thích quan hệ về nghĩa giữa các thành phần.
+Những cấu trúc này giải thích quan hệ nghĩa giữa các thành phần.
 
-### **2.2. Compound Words vs. Grammatical Structures**
+### 2.2. Compound Words vs. Grammatical Structures
 
 So sánh hai câu:
 
@@ -148,25 +196,32 @@ flowchart TD
     C --> E["heart — Head"]
 ```
 
-Có ba dấu hiệu chính để phân biệt Compound Words và Grammatical Structures.
+Có ba dấu hiệu chính phân biệt compound words và grammatical structures.
 
-#### **Dấu hiệu 1: Separability – Khả năng tách**
+#### Dấu hiệu 1: Separability – Khả năng tách
 
-Các thành phần trong Compound Word không thể tùy ý chèn thêm từ mà vẫn giữ nguyên cấu trúc và nghĩa ban đầu.
+Ta không thể tùy ý chèn thêm từ vào giữa compound word mà vẫn giữ nguyên cấu trúc và nghĩa ban đầu.
 
-CompoundGrammatical structuresweetheartsweet heartKhông thể tùy ý chèn kind vào giữasweet, kind heart
+| Compound | Grammatical structure |
+| --- | --- |
+| sweetheart | sweet heart |
+| Không thể tùy ý chèn *kind* vào giữa | sweet, kind heart |
 
-#### **Dấu hiệu 2: Modification – Khả năng bổ nghĩa**
+#### Dấu hiệu 2: Modification – Khả năng bổ nghĩa
 
-Trong Grammatical Structure, một thành phần có thể được bổ nghĩa độc lập.
+Trong grammatical structure, người nói có thể bổ nghĩa riêng cho một thành phần.
 
-SentenceKết quảIt was a softball.ĐúngIt was a very softball.SaiIt was a very soft ball.Đúng
+| Sentence | Kết quả |
+| --- | --- |
+| It was a softball. | Đúng |
+| It was a very softball. | Sai |
+| It was a very soft ball. | Đúng |
 
-*Softball* là một đơn vị từ vựng. Trong *soft ball*, trạng từ *very* có thể bổ nghĩa riêng cho tính từ *soft*.
+*Softball* là một đơn vị từ vựng. Trong *soft ball*, trạng từ *very* bổ nghĩa riêng cho tính từ *soft*.
 
-#### **Dấu hiệu 3: Stress Pattern – Trọng âm**
+#### Dấu hiệu 3: Stress Pattern – Trọng âm
 
-Nhiều Compound Nouns có trọng âm chính ở thành phần đầu, trong khi cụm tính từ và danh từ thường có trọng âm chính ở danh từ khi phát âm trung tính.
+Nhiều compound nouns nhấn trọng âm chính ở thành phần đầu, trong khi cụm tính từ và danh từ thường nhấn trọng âm chính ở danh từ khi phát âm trung tính.
 
 Compound word
 
@@ -180,11 +235,16 @@ Grammatical structure
 
 Một con chim màu xanh.
 
-FeatureCompound WordGrammatical StructureSeparabilityKhó tách hoặc chèn từCó thể chèn từ phù hợpModificationThành phần khó được bổ nghĩa riêngCó thể bổ nghĩa riêngStressThường nhấn thành phần đầu với Compound NounsThường nhấn danh từ trong cụm Adj + NMeaningMột đơn vị từ vựngNghĩa được kết hợp theo ngữ pháp
+| Feature | Compound word | Grammatical structure |
+| --- | --- | --- |
+| Separability | Khó tách hoặc chèn từ | Có thể chèn từ phù hợp |
+| Modification | Khó bổ nghĩa riêng từng thành phần | Có thể bổ nghĩa riêng |
+| Stress | Thường nhấn thành phần đầu (compound nouns) | Thường nhấn danh từ (cụm Adj + N) |
+| Meaning | Một đơn vị từ vựng | Nghĩa kết hợp theo ngữ pháp |
 
-Trọng âm chỉ là dấu hiệu hỗ trợ, không phải quy tắc tuyệt đối cho mọi Compound Word.
+Trọng âm chỉ là dấu hiệu hỗ trợ, không phải quy tắc tuyệt đối cho mọi compound word.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -192,13 +252,13 @@ quiz-deck
 S13-P2-02 | single_choice | Cấu trúc nào cho phép very bổ nghĩa trực tiếp cho soft? | A very soft ball | A very softball | A softball | A softballs | 1 | Soft là tính từ độc lập trong grammatical structure soft ball.
 S13-P2-03 | single_choice | Một sinh viên cho rằng attorney general không phải compound word vì được viết cách. Sai ở đâu? | Compound words luôn viết liền | Compound words có thể được viết cách | Attorney general chỉ có một morpheme | Compound words luôn chứa suffix | 2 | Open compounds có thể chứa khoảng trắng giữa các thành phần.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Greenhouse* là Compound Word vì được tạo từ hai Free Forms. *Folklorist* là Compound-complex Word vì được tạo từ Compound Word *folklore* và hậu tố *-ist*.
+*Greenhouse* là compound word vì gồm hai free forms. *Folklorist* là compound-complex word vì kết hợp compound word *folklore* với hậu tố *-ist*.
 
 **Dấu hiệu tự kiểm tra:** Xác định cấu trúc bên trong từ thay vì chỉ nhìn cách viết.
 
-## **Mental Model – Quy trình phân loại từ**
+## Mental Model – Quy trình phân loại từ
 
 ```mermaid
 flowchart TD
@@ -213,9 +273,9 @@ flowchart TD
 
 Áp dụng IC Division đã học ở buổi 12 để xác định cấu trúc trước khi phân loại từ.
 
-**Lưu ý:** Bài học sửa hai điểm chưa chính xác trong tài liệu: Compound Words thường gồm hai Free Forms, không phải bắt buộc ba; *treetop* hàm chứa quan hệ *top of the tree*, trong đó *top* là danh từ, không phải tính từ. Một số ví dụ như *extrasensory* được giữ để minh họa quan hệ về nghĩa, dù có thể được phân loại là Complex Word theo cấu trúc hình thái.
+**Lưu ý:** Bài học sửa hai điểm chưa chính xác trong tài liệu: compound words thường gồm hai free forms, không bắt buộc ba; *treetop* hàm chứa quan hệ *top of the tree*, trong đó *top* là danh từ, không phải tính từ. Bài giữ một số ví dụ như *extrasensory* để minh họa quan hệ nghĩa, dù cấu trúc hình thái xếp chúng vào complex word.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 

@@ -1,32 +1,36 @@
-# **08 – Introduction to Morphology (Nhập môn hình thái học)**
+# 08 – Introduction to Morphology (Nhập môn hình thái học)
 
-## **TL;DR**
+## TL;DR
 
 - **Morpheme:** Đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp.
-- **Free & Bound Morphemes:** Hình vị có thể đứng độc lập hoặc phải kết hợp với hình vị khác.
+- **Free & Bound Morphemes:** Hình vị đứng độc lập hoặc kết hợp với hình vị khác.
 - **Base & Affix:** Phân tích thành phần mang nghĩa chính và các phụ tố để hiểu cách cấu tạo từ.
 
-## **1. Morphemes – Hình vị**
+## 1. Morphemes – Hình vị
 
-Hãy quan sát ba từ: *play*, *played* và *preview*.
+Quan sát ba từ: *play*, *played* và *preview*.
 
-WordThành phầnÝ nghĩaplayplayChơiplayedplay + edĐã chơipreviewpre + viewXem trước
+| Word | Thành phần | Ý nghĩa |
+| --- | --- | --- |
+| play | play | Chơi |
+| played | play + ed | Đã chơi |
+| preview | pre + view | Xem trước |
 
 Trong *played*, phần *play* mang nghĩa hành động, còn *-ed* biểu thị thời quá khứ.
 
 **Câu hỏi:** Từ *friendliness* chứa bao nhiêu đơn vị mang nghĩa? Làm thế nào để xác định?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
 **Morphology** (hình thái học) nghiên cứu cấu trúc bên trong của từ và cách hình thành từ.
 
 **Morpheme** (hình vị) là đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp.
 
-Một Morpheme đáp ứng ba tiêu chí:
+Một morpheme đáp ứng ba tiêu chí:
 
 - Có nghĩa hoặc chức năng ngữ pháp.
 - Không thể chia nhỏ hơn thành các đơn vị có nghĩa tương ứng.
-- Có thể xuất hiện trong những môi trường khác nhau với nghĩa tương đối ổn định.
+- Xuất hiện trong những môi trường khác nhau với nghĩa ổn định.
 
 Ví dụ: *re-* mang nghĩa «lại» trong *rewrite*, *rebuild* và *reconsider*.
 
@@ -37,23 +41,27 @@ flowchart TD
   A --> D["reconsider"]
 ```
 
-Dù kết hợp với các từ khác nhau, *re-* vẫn giữ nghĩa tương đối ổn định.
+Dù kết hợp với các từ khác nhau, *re-* vẫn giữ nghĩa ổn định.
 
-### **1.2. Morpheme vs. Syllable vs. Phoneme**
+### 1.2. Morpheme vs. Syllable vs. Phoneme
 
-Không nên xác định số Morphemes dựa trên số âm tiết hoặc số âm vị.
+Không xác định số morphemes dựa trên số âm tiết hoặc số âm vị.
 
-ConceptĐơn vị phân tíchExamplePhonemeÂm vị phân biệt nghĩa/k/, /æ/, /t/SyllableÂm tiếtcatMorphemeĐơn vị mang nghĩacat, -s
+| Concept | Đơn vị phân tích | Example |
+| --- | --- | --- |
+| Phoneme | Âm vị phân biệt nghĩa | /k/, /æ/, /t/ |
+| Syllable | Âm tiết | cat |
+| Morpheme | Đơn vị mang nghĩa | cat, -s |
 
 Ví dụ, *cats* /kæts/ có:
 
-- 4 Phonemes: /k/, /æ/, /t/, /s/.
-- 1 Syllable: /kæts/.
-- 2 Morphemes: *cat* + *-s*.
+- 4 phonemes: /k/, /æ/, /t/, /s/.
+- 1 syllable: /kæts/.
+- 2 morphemes: *cat* + *-s*.
 
-### **1.3. Free and Bound Morphemes**
+### 1.3. Free and Bound Morphemes
 
-Morphemes được chia thành hai nhóm dựa trên khả năng đứng độc lập.
+Ta chia morphemes thành hai nhóm dựa trên khả năng đứng độc lập.
 
 ```mermaid
 flowchart TD
@@ -63,20 +71,27 @@ flowchart TD
   C --> C1["pre-, re-, -ed, -ness"]
 ```
 
-TypeĐặc điểmVí dụFree morphemeCó thể đứng độc lập với nghĩaplay, view, friendBound morphemePhải kết hợp với thành phần khácpre-, -ed, -ness
+| Type | Đặc điểm | Ví dụ |
+| --- | --- | --- |
+| Free morpheme | Đứng độc lập với nghĩa riêng | play, view, friend |
+| Bound morpheme | Phải kết hợp với thành phần khác | pre-, -ed, -ness |
 
 Phân tích các ví dụ:
 
-WordFree morphemeBound morphemepreviewviewpre-playedplay-edconsent∅con-, -sent
+| Word | Free morpheme | Bound morpheme |
+| --- | --- | --- |
+| preview | view | pre- |
+| played | play | -ed |
+| consent | ∅ | con-, -sent |
 
-Trong cách phân tích hình thái có nguồn gốc Latin của *consent*, cả *con-* và *-sent* đều là Bound Morphemes. Thành phần *-sent* ở đây không phải từ *sent* mang nghĩa «đã gửi».
+Trong cách phân tích hình thái có nguồn gốc Latin của *consent*, cả *con-* và *-sent* đều là bound morphemes. Thành phần *-sent* ở đây không phải từ *sent* mang nghĩa «đã gửi».
 
-Ký hiệu dấu gạch ngang cho biết vị trí kết hợp:
+Dấu gạch ngang cho biết vị trí kết hợp:
 
 - *pre-* đứng trước thành phần khác.
 - *-ed* đứng sau thành phần khác.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -84,29 +99,37 @@ quiz-deck
 S08-P1-02 | single_choice | Từ unhappy gồm những loại morpheme nào? | Hai free morphemes | Hai bound morphemes | Một morpheme duy nhất | Một bound morpheme và một free morpheme | 4 | Un- không đứng độc lập còn happy có thể đứng độc lập.
 S08-P1-03 | single_choice | Một sinh viên cho rằng dogs chỉ có một morpheme vì có một âm tiết. Cần sửa thế nào? | Dogs có hai morphemes là dog và -s | Dogs có bốn morphemes | Dogs không có morpheme | Mỗi âm vị là một morpheme | 1 | Số morphemes được xác định theo nghĩa và chức năng ngữ pháp.`
 
-## **2. Bases and Affixes – Cơ sở từ và phụ tố**
+## 2. Bases and Affixes – Cơ sở từ và phụ tố
 
-Biết số lượng Morphemes chưa đủ. Ta còn cần hiểu vai trò của từng thành phần trong quá trình hình thành từ.
+Biết số lượng morphemes chưa đủ; ta cần hiểu vai trò của từng thành phần khi cấu tạo từ.
 
-### **2.1. Base – Cơ sở từ**
+### 2.1. Base – Cơ sở từ
 
 Quan sát:
 
-WordBaseThành phần bổ sungreactactre-activeact-ivefertilizefertile-ize
+| Word | Base | Thành phần bổ sung |
+| --- | --- | --- |
+| react | act | re- |
+| active | act | -ive |
+| fertilize | fertile | -ize |
 
-**Base** là thành phần mà phụ tố được gắn vào để hình thành từ. Nó thường mang nghĩa chính của cấu trúc đang phân tích.
+**Base** là thành phần tiếp nhận phụ tố để tạo từ mới, mang nghĩa chính của cấu trúc đang xét.
 
-Một Base có thể là Free Morpheme hoặc Bound Morpheme.
+Một base có thể là free morpheme hoặc bound morpheme.
 
-#### **Ba cách nhận diện Base**
+#### Ba cách nhận diện Base
 
-Dấu hiệuExampleKết hợp trực tiếp với Prefix hoặc Suffixreact, active, fertilizeLà biến thể của một hình vị có dạng tự dodepth – deep, wolves – wolfCó nguồn gốc từ một ngôn ngữ khácbiometrics, microcosm, phraseology
+| Dấu hiệu | Example |
+| --- | --- |
+| Kết hợp trực tiếp với prefix hoặc suffix | react, active, fertilize |
+| Là biến thể của một hình vị có dạng tự do | depth – deep, wolves – wolf |
+| Có nguồn gốc từ một ngôn ngữ khác | biometrics, microcosm, phraseology |
 
-Trong *wolves*, phần *wolv-* là biến thể của *wolf*. Những biến thể hình thức của cùng một Morpheme được gọi là **Allomorphs**.
+Trong *wolves*, phần *wolv-* là biến thể của *wolf*. Những biến thể hình thức của cùng một morpheme là **allomorphs**.
 
-### **2.2. Affix – Phụ tố**
+### 2.2. Affix – Phụ tố
 
-**Affix** là Bound Morpheme được gắn vào Base để bổ sung nghĩa hoặc chức năng ngữ pháp.
+**Affix** là bound morpheme gắn vào base để bổ sung nghĩa hoặc chức năng ngữ pháp.
 
 ```mermaid
 flowchart TD
@@ -118,29 +141,45 @@ flowchart TD
   D --> D1["After base"]
 ```
 
-TypeVị tríVí dụPrefixTrước Basere-considerInfixBên trong BaseKhông phổ biến trong tiếng AnhSuffixSau Basenoise + -y → noisy
+| Type | Vị trí | Ví dụ |
+| --- | --- | --- |
+| Prefix | Trước base | re-consider |
+| Infix | Bên trong base | Không phổ biến trong tiếng Anh |
+| Suffix | Sau base | noise + -y → noisy |
 
-#### **Prefix – Tiền tố**
+#### Prefix – Tiền tố
 
-Tiếng Anh có khoảng 75 Prefixes theo cách thống kê của khóa học. Chúng thường bổ sung ý nghĩa tương tự giới từ hoặc trạng từ.
+Tiếng Anh có khoảng 75 prefixes theo thống kê của khóa học, bổ sung ý nghĩa tương tự giới từ hoặc trạng từ.
 
-PrefixMeaningExampleim-Vào trong, hướng vàoimportre-Lại, trở lạireconsiderpre-Trướcpreviewun-Không, phủ địnhunhappy
+| Prefix | Meaning | Example |
+| --- | --- | --- |
+| im- | Vào trong, hướng vào | import |
+| re- | Lại, trở lại | reconsider |
+| pre- | Trước | preview |
+| un- | Không, phủ định | unhappy |
 
-#### **Infix – Trung tố**
+#### Infix – Trung tố
 
-Infix được chèn vào bên trong một từ hoặc Base.
+Infix chèn vào bên trong một từ hoặc base.
 
-Tiếng Anh nhìn chung không có hệ thống Infix thông thường và có tính sản sinh như Prefix và Suffix.
+Tiếng Anh không có hệ thống infix sản sinh như prefix và suffix.
 
-#### **Suffix – Hậu tố**
+#### Suffix – Hậu tố
 
-Suffix đứng sau Base, có thể bổ sung nghĩa hoặc chức năng ngữ pháp.
+Suffix đứng sau base, bổ sung nghĩa hoặc chức năng ngữ pháp.
 
-WordBaseSuffixshrinkageshrink-agefailurefail-urenoisynoise-yrealizereal-izenailsnail-sdreameddream-ed
+| Word | Base | Suffix |
+| --- | --- | --- |
+| shrinkage | shrink | -age |
+| failure | fail | -ure |
+| noisy | noise | -y |
+| realize | real | -ize |
+| nails | nail | -s |
+| dreamed | dream | -ed |
 
-### **2.3. Multiple Affixes – Nhiều phụ tố**
+### 2.3. Multiple Affixes – Nhiều phụ tố
 
-Một từ có thể chứa nhiều Affixes. Suffixes có thể kết hợp liên tiếp, đôi khi đến ba hoặc bốn hậu tố.
+Một từ có thể chứa nhiều affixes. Suffixes kết hợp liên tiếp, đôi khi đến ba hoặc bốn hậu tố.
 
 Xét từ *friendliness*:
 
@@ -154,11 +193,15 @@ flowchart TD
 
 Quá trình hình thành:
 
-StepFormationMeaning1friendNgười bạn2friend + -lyThân thiện3friendly + -nessSự thân thiện
+| Step | Formation | Meaning |
+| --- | --- | --- |
+| 1 | friend | Người bạn |
+| 2 | friend + -ly | Thân thiện |
+| 3 | friendly + -ness | Sự thân thiện |
 
 Lưu ý: *y* chuyển thành *i* khi thêm *-ness* trong trường hợp này.
 
-Base của *-ly* là *friend*, nhưng Base của *-ness* là *friendly*. Như vậy, Base không nhất thiết chỉ gồm một Morpheme.
+Base của *-ly* là *friend*, nhưng base của *-ness* là *friendly*. Như vậy, base không nhất thiết chỉ gồm một morpheme.
 
 Tương tự, *unreliable* chứa nhiều phụ tố:
 
@@ -170,9 +213,9 @@ flowchart TD
   C --> C2["-able"]
 ```
 
-Tài liệu liệt kê *un-* và *re-* là hai Prefixes trong *unreliable*. Tuy nhiên, khi phân tích cấu tạo từ tiếng Anh hiện đại, nên xem *rely* là Base và không tự động tách *re-* nếu không chứng minh được nghĩa của thành phần còn lại.
+Tài liệu liệt kê *un-* và *re-* là hai prefixes trong *unreliable*. Tuy nhiên, khi phân tích cấu tạo từ tiếng Anh hiện đại, nên xem *rely* là base và không tự động tách *re-* nếu không chứng minh được nghĩa của thành phần còn lại.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -180,19 +223,29 @@ quiz-deck
 S08-P2-02 | single_choice | Base trực tiếp của hậu tố -ness trong kindness là gì? | kind | kin | -ness | kindness | 1 | Hậu tố -ness được gắn vào kind để tạo kindness.
 S08-P2-03 | single_choice | Một sinh viên cho rằng base của -ness trong friendliness là friend. Cần sửa thế nào? | Base là -ly | Base trực tiếp là friendly | Base là -ness | Friendliness không có base | 2 | Friend kết hợp với -ly trước rồi friendly kết hợp với -ness.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*Friendliness* chứa ba Morphemes: *friend*, *-ly* và *-ness*. Trong đó, *friend* là Free Morpheme; hai thành phần còn lại là Bound Morphemes.
+*Friendliness* chứa ba morphemes: *friend*, *-ly* và *-ness*. Trong đó, *friend* là free morpheme; hai thành phần còn lại là bound morphemes.
 
-**Dấu hiệu tự kiểm tra:** Khi tách một từ, hãy kiểm tra nghĩa, khả năng đứng độc lập và thứ tự kết hợp của từng thành phần.
+**Dấu hiệu tự kiểm tra:** Khi tách một từ, kiểm tra nghĩa, khả năng đứng độc lập và thứ tự kết hợp của từng thành phần.
 
-Không phải mọi chuỗi chữ giống Prefix hoặc Suffix đều thực sự là Affix. Ví dụ, không thể tách *uncle* thành *un-* và *cle* theo nghĩa phủ định.
+Không phải mọi chuỗi chữ giống prefix hoặc suffix đều là affix. Ví dụ, không thể tách *uncle* thành *un-* và *cle* theo nghĩa phủ định.
 
-## **Tổng hợp kiến thức**
+## Tổng hợp kiến thức
 
-ConceptCâu hỏi nhận diệnExampleMorphemeĐơn vị nhỏ nhất mang nghĩa là gì?play, -edFree morphemeCó thể đứng độc lập không?friendBound morphemeCó phải kết hợp với thành phần khác không?-nessBasePhụ tố được gắn vào đâu?friendlyAffixThành phần nào bổ sung nghĩa hoặc chức năng?-nessPrefixCó đứng trước Base không?re-InfixCó nằm bên trong Base không?Hiếm trong tiếng AnhSuffixCó đứng sau Base không?-edAllomorphCó phải biến thể của cùng một hình vị không?wolf – wolv-
+| Concept | Câu hỏi nhận diện | Example |
+| --- | --- | --- |
+| Morpheme | Đơn vị nhỏ nhất mang nghĩa là gì? | play, -ed |
+| Free morpheme | Có thể đứng độc lập không? | friend |
+| Bound morpheme | Có phải kết hợp với thành phần khác không? | -ness |
+| Base | Phụ tố gắn vào đâu? | friendly |
+| Affix | Thành phần nào bổ sung nghĩa hoặc chức năng? | -ness |
+| Prefix | Có đứng trước base không? | re- |
+| Infix | Có nằm bên trong base không? | Hiếm trong tiếng Anh |
+| Suffix | Có đứng sau base không? | -ed |
+| Allomorph | Có phải biến thể của cùng một hình vị không? | wolf – wolv- |
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -209,6 +262,6 @@ S08-R10 | single_choice | Có thể xác định số morphemes của mọi từ
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Morpheme, Free Morpheme, Bound Morpheme, Base, Affix và Allomorph.
+- **Hiểu gì:** Morpheme, free morpheme, bound morpheme, base, affix và allomorph.
 - **Làm được gì:** Đếm hình vị, xác định phụ tố và phân tích thứ tự cấu tạo từ.
 - **Áp dụng ở đâu:** Phân tích hình thái học, học từ vựng và ôn thi English Morphology.

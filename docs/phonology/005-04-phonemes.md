@@ -1,12 +1,12 @@
-# **04 – Phonemes (Âm vị)**
+# 04 – Phonemes (Âm vị)
 
-## **TL;DR**
+## TL;DR
 
-- **Phoneme:** Đơn vị âm thanh nhỏ nhất có chức năng phân biệt nghĩa; **Allophone:** Biến thể phát âm của cùng một âm vị.
+- **Phoneme:** Đơn vị âm thanh nhỏ nhất phân biệt nghĩa; **Allophone:** Biến thể phát âm của cùng một âm vị.
 - **Minimal pair:** Hai từ khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
-- **Segmental và Suprasegmental:** Phân biệt từng âm riêng lẻ với các đặc điểm như trọng âm, ngữ điệu và nhịp điệu.
+- **Segmental và Suprasegmental:** Phân biệt từng âm riêng lẻ với trọng âm, ngữ điệu và nhịp điệu.
 
-## **1. Phonemes, Allophones and Minimal Pairs**
+## 1. Phonemes, Allophones and Minimal Pairs
 
 Hãy quan sát bốn từ sau:
 
@@ -17,11 +17,11 @@ Hãy quan sát bốn từ sau:
 | pen  | /pen/  | Bút       |
 | spy  | /spaɪ/ | Gián điệp |
 
-Khi thay /p/ trong *pan* bằng /b/, ta được một từ khác nghĩa. Tuy nhiên, /p/ trong *pen* và *spy* cũng được phát âm khác nhau mà vẫn thuộc cùng một âm vị.
+Khi thay /p/ trong *pan* bằng /b/, bạn tạo ra một từ khác nghĩa. Ngược lại, người nói phát âm /p/ trong *pen* và *spy* khác nhau nhưng chúng vẫn thuộc cùng một âm vị.
 
-**Câu hỏi:** Khi nào hai âm thanh khác nhau được xem là hai âm vị riêng biệt? Khi nào chúng chỉ là biến thể của cùng một âm vị?
+**Câu hỏi:** Khi nào hai âm thanh khác nhau là hai âm vị riêng biệt? Khi nào chúng chỉ là biến thể của cùng một âm vị?
 
-### **1.1. Phoneme – Âm vị**
+### 1.1. Phoneme – Âm vị
 
 So sánh:
 
@@ -49,9 +49,9 @@ flowchart TD
   C --> C2["Diphthongs — 8"]
 ```
 
-### **Phoneme không phải Letter**
+### Phoneme không phải Letter
 
-Một âm vị có thể được biểu diễn bằng nhiều cách viết.
+Nhiều cách viết khác nhau có thể biểu diễn cùng một âm vị.
 
 | Word  | Spelling | Phoneme |
 | ----- | -------- | ------- |
@@ -63,7 +63,7 @@ Ngược lại, một chữ cái cũng có thể biểu diễn các âm vị kh�
 
 Vì vậy, khi phân tích phonemes, hãy dựa vào **âm thanh và IPA**, không đếm chữ cái.
 
-### **1.2. Allophone – Biến thể âm vị**
+### 1.2. Allophone – Biến thể âm vị
 
 Thử đặt tay trước miệng khi phát âm *time* và *stick*.
 
@@ -74,7 +74,7 @@ Thử đặt tay trước miệng khi phát âm *time* và *stick*.
 
 Hai âm có đặc điểm vật lý khác nhau nhưng cùng thuộc phoneme /t/.
 
-**Allophone** là một biến thể phát âm của phoneme, thường được quyết định bởi môi trường ngữ âm.
+**Allophone** là biến thể phát âm của phoneme, do môi trường ngữ âm quy định.
 
 ```mermaid
 flowchart TD
@@ -82,9 +82,9 @@ flowchart TD
   A --> C["Unaspirated [t]"] --> C1["stick"]
 ```
 
-Việc thay thế các allophones của cùng một phoneme có thể khiến cách phát âm thiếu tự nhiên, nhưng không tạo ra sự đối lập nghĩa.
+Thay thế các allophones của cùng một phoneme có thể làm giọng nói thiếu tự nhiên, nhưng không phân biệt nghĩa.
 
-### **Bốn Allophones của /l/**
+### Bốn Allophones của /l/
 
 ```mermaid
 flowchart TD
@@ -96,14 +96,14 @@ flowchart TD
 
 | Allophone      | Đặc điểm                                 | Example          |
 | -------------- | ---------------------------------------- | ---------------- |
-| Clear [l]      | Thường xuất hiện trước nguyên âm         | light [laɪt]     |
+| Clear [l]      | Xuất hiện trước nguyên âm                | light [laɪt]     |
 | Dark [ɫ]       | Lưng lưỡi nâng về phía vòm mềm           | bell [beɫ]       |
 | Voiceless [l̥] | Mất một phần hoặc toàn bộ tính hữu thanh | plan [pl̥æn]     |
 | Syllabic [l̩]  | Đóng vai trò nucleus của âm tiết         | table [ˈtʰeɪbl̩] |
 
 Các biến thể này có thể chồng lấp đặc điểm và thay đổi tùy accent.
 
-### **Phoneme vs. Allophone**
+### Phoneme vs. Allophone
 
 | Tiêu chí        | Phoneme      | Allophone        |
 | --------------- | ------------ | ---------------- |
@@ -113,33 +113,33 @@ Các biến thể này có thể chồng lấp đặc điểm và thay đổi t�
 | Lĩnh vực        | Phonology    | Phonetics        |
 | Ví dụ           | /t/, /d/     | [tʰ], [t]        |
 
-### **1.3. Minimal Pair – Cặp tối thiểu**
+### 1.3. Minimal Pair – Cặp tối thiểu
 
 Làm thế nào để chứng minh /ɪ/ và /iː/ là hai phonemes khác nhau?
 
 So sánh *bit* và *beat*.
 
-## **bit**
+## bit
 
-# **b**
+# b
 
-# **ɪ**
+# ɪ
 
-# **t**
+# t
 
-## **beat**
+## beat
 
-# **b**
+# b
 
-# **iː**
+# iː
 
-# **t**
+# t
 
 Cùng 3 âm vị · Khác âm vị ở giữa · Khác nghĩa
 
 **Minimal pair** là cặp từ khác nghĩa và chỉ khác nhau một phoneme tại cùng vị trí.
 
-### **Bốn điều kiện của Minimal Pair**
+### Bốn điều kiện của Minimal Pair
 
 1. Có cùng số lượng âm vị.
 2. Chỉ khác nhau một âm vị.
@@ -159,7 +159,7 @@ flowchart TD
   E -- "No" --> G
 ```
 
-### **Examples**
+### Examples
 
 | Minimal pair | IPA              | Phonemes khác nhau | Vị trí |
 | ------------ | ---------------- | ------------------ | ------ |
@@ -178,7 +178,7 @@ flowchart TD
 | sad – sat    | /sæd/ – /sæt/    | /d/ – /t/          | Cuối   |
 | thin – thing | /θɪn/ – /θɪŋ/    | /n/ – /ŋ/          | Cuối   |
 
-### **Common mistakes**
+### Common mistakes
 
 | Word pair    | Minimal pair? | Lý do                |
 | ------------ | ------------- | -------------------- |
@@ -190,7 +190,7 @@ flowchart TD
 
 Minimal pair giúp chứng minh hai âm có chức năng phân biệt nghĩa và thuộc hai phonemes khác nhau.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 ```
 S04-P1-01 | single_choice | Đặc điểm nào giúp phân biệt phoneme và allophone? | Số lượng chữ cái | Vị trí trong từ | Khả năng tạo sự đối lập về nghĩa | Độ dài của từ | 3 | Phonemes có chức năng phân biệt nghĩa còn allophones là biến thể của cùng âm vị.
@@ -198,11 +198,11 @@ S04-P1-02 | single_choice | Cặp từ nào là minimal pair? | book và books |
 S04-P1-03 | single_choice | Một sinh viên cho rằng phone có năm phonemes vì có năm chữ cái. Cần sửa thế nào? | Mỗi chữ cái luôn là một phoneme | Phải đếm số âm tiết | Phone không chứa phoneme | Phải phân tích /fəʊn/ gồm ba phonemes | 4 | Số phonemes được xác định bằng âm thanh chứ không phải chữ viết.
 ```
 
-## **2. Segmental and Suprasegmental Features**
+## 2. Segmental and Suprasegmental Features
 
 Khi nghe một người nói, bạn không chỉ nghe từng nguyên âm và phụ âm. Bạn còn nghe cách họ nhấn giọng, lên giọng hoặc xuống giọng.
 
-So sánh hai cách nói sau (ví dụ minh họa):
+So sánh hai cách nói sau:
 
 - You finished. ↘
 - You finished? ↗
@@ -220,27 +220,27 @@ flowchart TD
   C --> C3["Rhythm"]
 ```
 
-### **2.1. Segmental Phonemes – Âm vị đoạn tính**
+### 2.1. Segmental Phonemes – Âm vị đoạn tính
 
 Quan sát từ *beak* /biːk/.
 
-## **beak /biːk/**
+## beak /biːk/
 
-# **/b/**
+# /b/
 
 Consonant
 
-# **/iː/**
+# /iː/
 
 Vowel
 
-# **/k/**
+# /k/
 
 Consonant
 
 3 segmental phonemes
 
-**Segmental phonemes** là các âm vị riêng lẻ có thể được phân đoạn trong chuỗi lời nói, gồm vowels và consonants.
+**Segmental phonemes** là các âm vị riêng lẻ tách được trong chuỗi lời nói, gồm vowels và consonants.
 
 | Word | IPA    | Segments       | Số lượng |
 | ---- | ------ | -------------- | -------- |
@@ -250,13 +250,13 @@ Consonant
 | time | /taɪm/ | /t/, /aɪ/, /m/ | 3        |
 | fish | /fɪʃ/  | /f/, /ɪ/, /ʃ/  | 3        |
 
-**Lưu ý:** /tʃ/, /aɪ/ và /iː/ đều được tính là một phoneme trong hệ thống đang học, dù được viết bằng nhiều ký hiệu IPA.
+**Lưu ý:** Hệ thống đang học tính mỗi âm /tʃ/, /aɪ/ và /iː/ là một phoneme, dù viết bằng hai ký hiệu IPA.
 
-### **2.2. Suprasegmental Features – Đặc điểm siêu đoạn tính**
+### 2.2. Suprasegmental Features – Đặc điểm siêu đoạn tính
 
 Đây là những đặc điểm vượt ra ngoài từng nguyên âm hoặc phụ âm riêng lẻ.
 
-#### **Stress – Trọng âm**
+#### Stress – Trọng âm
 
 So sánh từ *record* khi làm danh từ và động từ.
 
@@ -270,9 +270,9 @@ Verb – Ghi lại
 
 Stress là sự nổi bật tương đối của một âm tiết so với các âm tiết khác. Nó có thể liên quan đến độ dài, cao độ, cường độ và chất lượng nguyên âm.
 
-Dấu /ˈ/ được đặt trước âm tiết mang trọng âm chính.
+Dấu /ˈ/ đứng trước âm tiết mang trọng âm chính.
 
-#### **Intonation – Ngữ điệu**
+#### Intonation – Ngữ điệu
 
 Falling intonation – Ngữ điệu xuống
 
@@ -284,15 +284,15 @@ Ví dụ: Câu hỏi xác nhận.
 
 Intonation là sự thay đổi cao độ trong lời nói, giúp biểu đạt thái độ và mục đích giao tiếp.
 
-#### **Rhythm – Nhịp điệu**
+#### Rhythm – Nhịp điệu
 
-Rhythm là cách các âm tiết nổi bật và không nổi bật được tổ chức trong lời nói.
+Rhythm là cách tổ chức các âm tiết nổi bật và không nổi bật trong lời nói.
 
 Ví dụ: I **WANT** to **BUY** a **BOOK**.
 
-Các âm tiết được nhấn tạo thành những điểm nổi bật trong nhịp điệu của câu.
+Các âm tiết nhấn tạo thành điểm nổi bật trong nhịp điệu câu.
 
-### **Segmental vs. Suprasegmental**
+### Segmental vs. Suprasegmental
 
 | Tiêu chí       | Segmental          | Suprasegmental                           |
 | -------------- | ------------------ | ---------------------------------------- |
@@ -301,7 +301,7 @@ Các âm tiết được nhấn tạo thành những điểm nổi bật trong n
 | Ví dụ          | /b/, /iː/, /k/     | Trọng âm, lên giọng, xuống giọng         |
 | Cách phân tích | Phân đoạn từng âm  | Quan sát sự nổi bật, cao độ và nhịp điệu |
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 ```
 S04-P2-01 | single_choice | Đặc điểm nào thuộc suprasegmental features? | Phụ âm /p/ | Nguyên âm /æ/ | Phụ âm /ŋ/ | Intonation | 4 | Intonation là sự thay đổi cao độ vượt ra ngoài từng âm riêng lẻ.
@@ -309,9 +309,9 @@ S04-P2-02 | single_choice | Từ chair /tʃeə/ có bao nhiêu segmental phoneme
 S04-P2-03 | single_choice | Một sinh viên đếm /tʃɪp/ thành bốn phonemes vì t và ʃ là hai ký hiệu. Cách sửa nào đúng? | /ɪ/ không phải phoneme | /tʃ/ là một affricate phoneme nên từ có ba phonemes | /p/ không được tính | Mọi phụ âm đều có hai phonemes | 2 | /tʃ/ là một âm vị phụ âm dù được biểu diễn bằng hai ký hiệu IPA.
 ```
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-/p/ và /b/ là hai phonemes vì sự thay thế chúng có thể làm thay đổi nghĩa của từ. [pʰ] và [p] là allophones của /p/ vì chúng chỉ khác nhau về cách hiện thực hóa âm vị.
+/p/ và /b/ là hai phonemes vì thay thế chúng làm đổi nghĩa từ. [pʰ] và [p] là allophones của /p/ vì chúng chỉ khác nhau về cách phát âm.
 
 **Dấu hiệu tự kiểm tra:**
 
@@ -324,9 +324,9 @@ flowchart TD
 
 **Giới hạn:** Không tìm được minimal pair không đủ để kết luận hai âm là allophones. Cần xem xét thêm môi trường phân bố của chúng.
 
-*Lưu ý:* Bài học sử dụng hệ thống phát âm Anh truyền thống, chuẩn hóa ký hiệu bật hơi [ʰ] và dấu phiên âm / /, [ ]. Stress, intonation và rhythm được gọi chính xác hơn là suprasegmental features, không nhất thiết là các phonemes riêng biệt. Các ảnh gốc chưa được cung cấp để đối chiếu.
+*Lưu ý:* Bài học dùng hệ thống phát âm Anh truyền thống, chuẩn hóa ký hiệu bật hơi [ʰ] và dấu phiên âm / /, [ ]. Stress, intonation và rhythm là suprasegmental features, không phải phonemes riêng biệt. Hiện chưa có ảnh gốc để đối chiếu.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 ```
 S04-R01 | single_choice | Hai từ sip /sɪp/ và zip /zɪp/ chứng minh điều gì? | /s/ và /z/ là allophones | /s/ và /z/ là hai phonemes khác nhau | /ɪ/ và /p/ là nguyên âm | Hai từ có cùng nghĩa | 2 | Thay /s/ bằng /z/ tại cùng vị trí làm thay đổi nghĩa của từ.

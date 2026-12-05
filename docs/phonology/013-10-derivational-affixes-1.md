@@ -1,30 +1,40 @@
-# **10 – Derivational Affixes (1) – Phụ tố phái sinh**
+# 10 – Derivational Affixes (1) – Phụ tố phái sinh
 
-## **TL;DR**
+## TL;DR
 
-- **Derivation:** Tạo từ vựng mới bằng cách thêm phụ tố vào Base.
-- **Derivational Affixes:** Thay đổi nghĩa hoặc từ loại của Base, gồm Prefixes và Suffixes.
-- **Inflection vs. Derivation:** Biến tố thay đổi hình thức ngữ pháp; phái sinh tạo từ vựng mới.
+- **Derivation:** Tạo từ mới bằng cách gắn phụ tố vào base.
+- **Derivational affixes:** Thay đổi nghĩa hoặc từ loại của base, gồm prefixes và suffixes.
+- **Inflection vs. Derivation:** Biến tố đổi hình thức ngữ pháp; phái sinh tạo từ mới.
 
-## **1. Derivation – Phái sinh**
+## 1. Derivation – Phái sinh
 
-Hãy tưởng tượng bạn đang viết một đoạn văn về công việc giảng dạy và cần sử dụng các từ sau:
+Giả sử bạn viết đoạn văn về công việc giảng dạy và cần dùng các từ sau:
 
-WordWord classMeaningteachVerbDạyteacherNounGiáo viênteachersNounCác giáo viênteachingVerb/NounĐang dạy/việc giảng dạy
+| Word | Word class | Meaning |
+| --- | --- | --- |
+| teach | Verb | Dạy |
+| teacher | Noun | Giáo viên |
+| teachers | Noun | Các giáo viên |
+| teaching | Verb/Noun | Đang dạy/việc giảng dạy |
 
-Từ một Base là *teach*, bạn có thể tạo nhiều dạng từ bằng cách thêm phụ tố.
+Từ một base là *teach*, bạn có thể tạo nhiều từ bằng cách gắn phụ tố.
 
 **Câu hỏi:** Tại sao *-er* trong *teacher* và *-s* trong *teachers* đều là hậu tố nhưng thuộc hai nhóm khác nhau?
 
-### **1.1. Definition – Định nghĩa**
+### 1.1. Definition – Định nghĩa
 
-**Derivation** (phái sinh) là quá trình tạo từ vựng mới bằng cách thêm một hoặc nhiều Affixes vào Base.
+**Derivation** (phái sinh) là quá trình tạo từ mới bằng cách gắn một hoặc nhiều affixes vào base.
 
 **Derivation = Base + Affix(es)**
 
 Ví dụ:
 
-BaseAffixDerived wordsanein-, -ityinsanityjoyen-enjoyhope-fulhopefultrustdis-, -fuldistrustful
+| Base | Affix | Derived word |
+| --- | --- | --- |
+| sane | in-, -ity | insanity |
+| joy | en- | enjoy |
+| hope | -ful | hopeful |
+| trust | dis-, -ful | distrustful |
 
 ```mermaid
 flowchart LR
@@ -32,19 +42,27 @@ flowchart LR
     B -->|"-ity"| C["insanity (N)"]
 ```
 
-Tiền tố *in-* thay đổi nghĩa của *sane*. Hậu tố *-ity* chuyển tính từ *insane* thành danh từ *insanity*.
+Tiền tố *in-* đổi nghĩa của *sane*. Hậu tố *-ity* chuyển tính từ *insane* thành danh từ *insanity*.
 
 Derivation có thể thay đổi nghĩa, từ loại hoặc cả hai.
 
-### **1.2. Derivational Prefixes – Tiền tố phái sinh**
+### 1.2. Derivational Prefixes – Tiền tố phái sinh
 
-Derivational Prefixes đứng trước Base, thường thay đổi nghĩa và đôi khi thay đổi từ loại.
+Derivational prefixes đứng trước base, thường đổi nghĩa và đôi khi đổi từ loại.
 
-#### **Prefixes mang nghĩa phủ định hoặc sai lệch**
+#### Prefixes mang nghĩa phủ định hoặc sai lệch
 
-PrefixMeaningExampledis-Không, trái ngượcdisagree, dislikein-Khônginactiveim-Khôngimpossibleir-Khôngirregularil-Khôngillegalnon-Khôngnonprofit, nonstopmis-Sai, không đúngmisunderstand, misbehave
+| Prefix | Meaning | Example |
+| --- | --- | --- |
+| dis- | Không, trái ngược | disagree, dislike |
+| in- | Không | inactive |
+| im- | Không | impossible |
+| ir- | Không | irregular |
+| il- | Không | illegal |
+| non- | Không | nonprofit, nonstop |
+| mis- | Sai, không đúng | misunderstand, misbehave |
 
-*In-*, *im-*, *ir-* và *il-* trong nhóm phủ định là các Allomorphs của cùng một Morpheme.
+*In-*, *im-*, *ir-* và *il-* trong nhóm phủ định là các allomorphs của cùng một morpheme.
 
 ```mermaid
 flowchart TD
@@ -56,15 +74,20 @@ flowchart TD
 
 Các hình thức khác nhau nhưng đều biểu thị nghĩa phủ định.
 
-#### **Prefixes tạo động từ**
+#### Prefixes tạo động từ
 
-PrefixBaseDerived verbem-power (N)empower (V)em-bark (N)embark (V)en-able (Adj)enable (V)en-courage (N)encourage (V)
+| Prefix | Base | Derived verb |
+| --- | --- | --- |
+| em- | power (N) | empower (V) |
+| em- | bark (N) | embark (V) |
+| en- | able (Adj) | enable (V) |
+| en- | courage (N) | encourage (V) |
 
 Ví dụ: *able* (có khả năng) → *enable* (cho phép, tạo điều kiện).
 
-### **1.3. Derivational Suffixes – Hậu tố phái sinh**
+### 1.3. Derivational Suffixes – Hậu tố phái sinh
 
-Derivational Suffixes được chia thành bốn nhóm chính dựa trên từ loại được tạo ra.
+Derivational suffixes chia thành bốn nhóm chính theo từ loại đầu ra.
 
 ```mermaid
 flowchart TD
@@ -78,47 +101,108 @@ flowchart TD
     E --> E1["-ly, -wise"]
 ```
 
-#### **A. Nominal Suffixes – Tạo danh từ**
+#### A. Nominal Suffixes – Tạo danh từ
 
 **Verb → Noun**
 
-SuffixExample-mentdevelop → development-alrefuse → refusal-tcomplain → complaint-anceperform → performance-encediffer → difference-urefail → failure-siondecide → decision-ssionadmit → admission-ydiscover → discovery-eryrob → robbery-tioninvent → invention-ationinform → information-itioncompete → competition-ificationclassify → classification-actionsatisfy → satisfaction
+| Suffix | Example |
+| --- | --- |
+| -ment | develop → development |
+| -al | refuse → refusal |
+| -t | complain → complaint |
+| -ance | perform → performance |
+| -ence | differ → difference |
+| -ure | fail → failure |
+| -sion | decide → decision |
+| -ssion | admit → admission |
+| -y | discover → discovery |
+| -ery | rob → robbery |
+| -tion | invent → invention |
+| -ation | inform → information |
+| -ition | compete → competition |
+| -ification | classify → classification |
+| -action | satisfy → satisfaction |
 
 **Verb → Agent Noun (danh từ chỉ người tham gia hành động)**
 
-SuffixExample-erteach → teacher-oredit → editor-antassist → assistant-entcorrespond → correspondent-eeemploy → employee
+| Suffix | Example |
+| --- | --- |
+| -er | teach → teacher |
+| -or | edit → editor |
+| -ant | assist → assistant |
+| -ent | correspond → correspondent |
+| -ee | employ → employee |
 
 Lưu ý: *-ee* thường chỉ người tiếp nhận hoặc chịu tác động của hành động, không nhất thiết là người thực hiện.
 
 **Adjective → Noun**
 
-Suffix/ChangeExample-nesskind → kindness-ityactive → activity-t → -cepatient → patience
+| Suffix/Change | Example |
+| --- | --- |
+| -ness | kind → kindness |
+| -ity | active → activity |
+| -t → -ce | patient → patience |
 
-#### **B. Adjectival Suffixes – Tạo tính từ**
+#### B. Adjectival Suffixes – Tạo tính từ
 
 **Nationality – Quốc tịch**
 
-SuffixExample-(i)anCanada → Canadian-ishEngland → English-eseVietnam → Vietnamese-icIceland → Icelandic-iIraq → IraqiIrregular formFrance → French
+| Suffix | Example |
+| --- | --- |
+| -(i)an | Canada → Canadian |
+| -ish | England → English |
+| -ese | Vietnam → Vietnamese |
+| -ic | Iceland → Icelandic |
+| -i | Iraq → Iraqi |
+| Irregular form | France → French |
 
 **Noun → Adjective**
 
-SuffixExample-alnation → national-ialcommerce → commercial-ichero → heroic-icalhistory → historical-yrain → rainy-aryrevolution → revolutionary-lyfriend → friendly-arcircle → circular-fulhope → hopeful-lesshope → hopeless-ousdanger → dangerous-ishchild → childish
+| Suffix | Example |
+| --- | --- |
+| -al | nation → national |
+| -ial | commerce → commercial |
+| -ic | hero → heroic |
+| -ical | history → historical |
+| -y | rain → rainy |
+| -ary | revolution → revolutionary |
+| -ly | friend → friendly |
+| -ar | circle → circular |
+| -ful | hope → hopeful |
+| -less | hope → hopeless |
+| -ous | danger → dangerous |
+| -ish | child → childish |
 
 **Verb → Adjective**
 
-SuffixExample-iveattract → attractive-ableread → readable-ibleaccess → accessible-antresist → resistant-entdepend → dependent
+| Suffix | Example |
+| --- | --- |
+| -ive | attract → attractive |
+| -able | read → readable |
+| -ible | access → accessible |
+| -ant | resist → resistant |
+| -ent | depend → dependent |
 
-#### **C. Verbal Suffixes – Tạo động từ**
+#### C. Verbal Suffixes – Tạo động từ
 
-SuffixTransformationExample-enAdj → Vwide → widen-izeN → Vsymbol → symbolize-ateN → Vorigin → originate-ifyN → Vbeauty → beautify
+| Suffix | Transformation | Example |
+| --- | --- | --- |
+| -en | Adj → V | wide → widen |
+| -ize | N → V | symbol → symbolize |
+| -ate | N → V | origin → originate |
+| -ify | N → V | beauty → beautify |
 
-#### **D. Adverbial Suffixes – Tạo trạng từ**
+#### D. Adverbial Suffixes – Tạo trạng từ
 
-SuffixExample-lyquick → quickly-ward(s)home → homewards-wiseclock → clockwise
+| Suffix | Example |
+| --- | --- |
+| -ly | quick → quickly |
+| -ward(s) | home → homewards |
+| -wise | clock → clockwise |
 
-Các nhóm trên thể hiện những cách cấu tạo phổ biến, không phải quy tắc tuyệt đối cho mọi từ.
+Các nhóm trên phản ánh những quy tắc cấu tạo phổ biến, không bao quát mọi từ.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 quiz-deck
 
@@ -126,9 +210,9 @@ quiz-deck
 S10-P1-02 | single_choice | Muốn tạo động từ mang nghĩa làm cho rộng hơn từ wide cần dùng hậu tố nào? | -ness | -ly | -ful | -en | 4 | Wide kết hợp với -en tạo động từ widen.
 S10-P1-03 | single_choice | Một sinh viên cho rằng mọi derivational prefix đều chỉ thay đổi nghĩa mà không đổi từ loại. Ví dụ nào bác bỏ nhận định này? | able → enable | like → dislike | active → inactive | regular → irregular | 1 | En- chuyển tính từ able thành động từ enable.`
 
-## **2. Inflectional vs. Derivational Suffixes**
+## 2. Inflectional vs. Derivational Suffixes
 
-### **2.1. Khác biệt về chức năng**
+### 2.1. Khác biệt về chức năng
 
 So sánh hai quá trình:
 
@@ -138,25 +222,37 @@ flowchart LR
     B -->|"Inflection: -s"| C["teachers (N)"]
 ```
 
-*-er* tạo danh từ mới. *-s* chỉ bổ sung thông tin số nhiều cho danh từ đó.
+*-er* tạo danh từ mới; *-s* bổ sung thông tin số nhiều cho danh từ đó.
 
-FeatureInflectionalDerivationalChức năngThay đổi hình thức ngữ phápTạo từ vựng mớiTừ loạiKhông thay đổiCó thể thay đổiNghĩaBổ sung thông tin ngữ phápThay đổi nghĩa từ vựngDistributionPhạm vi kết hợp rộngPhạm vi kết hợp chọn lọcVị tríThường ngoài cùngThường trước biến tốKhả năng chồng phụ tốHạn chếCó thể nhiều lớpExamplecar → carsbeauty → beautiful
+| Feature | Inflectional | Derivational |
+| --- | --- | --- |
+| Chức năng | Thay đổi hình thức ngữ pháp | Tạo từ mới |
+| Từ loại | Không thay đổi | Có thể thay đổi |
+| Nghĩa | Bổ sung thông tin ngữ pháp | Thay đổi nghĩa từ vựng |
+| Distribution | Phạm vi kết hợp rộng | Phạm vi kết hợp chọn lọc |
+| Vị trí | Thường ngoài cùng | Thường trước biến tố |
+| Khả năng chồng phụ tố | Hạn chế | Có thể nhiều lớp |
+| Example | car → cars | beauty → beautiful |
 
-### **2.2. Distribution – Phạm vi kết hợp**
+### 2.2. Distribution – Phạm vi kết hợp
 
-Inflectional Suffixes có tính hệ thống cao.
+Inflectional suffixes có tính hệ thống cao.
 
-Ví dụ, hậu tố số nhiều *-s* kết hợp với nhiều danh từ: *cats, boys, babies*.
+Ví dụ, hậu tố số nhiều *-s* kết hợp với phần lớn danh từ: *cats, boys, babies*.
 
-Ngược lại, Derivational Suffixes có tính chọn lọc:
+Ngược lại, derivational suffixes mang tính chọn lọc:
 
-BaseCorrect formationIncorrect formationteachteacherteachorediteditoreditee (với nghĩa người biên tập)employemployeeemployar
+| Base | Correct formation | Incorrect formation |
+| --- | --- | --- |
+| teach | teacher | teachor |
+| edit | editor | editee (với nghĩa người biên tập) |
+| employ | employee | employar |
 
-Không thể tùy ý thay thế các hậu tố phái sinh cho nhau.
+Ta không thể tùy ý thay thế các hậu tố phái sinh cho nhau.
 
-### **2.3. Order of Affixes – Thứ tự phụ tố**
+### 2.3. Order of Affixes – Thứ tự phụ tố
 
-Derivational Affixes có thể kết hợp nhiều lớp. Inflectional Affixes thường đứng ngoài cùng.
+Derivational affixes có thể xếp chồng nhiều lớp. Inflectional affixes thường đứng ngoài cùng.
 
 Ví dụ: *actresses*.
 
@@ -167,15 +263,15 @@ flowchart LR
     C -->|"-es"| D["actresses (N)"]
 ```
 
-Trong cách phân tích này:
+Trong phân tích này:
 
-- *-or*: Derivational Suffix.
-- *-ess*: Derivational Suffix, kèm biến đổi hình thức của Base.
-- *-es*: Inflectional Suffix.
+- *-or*: derivational suffix.
+- *-ess*: derivational suffix, kèm biến đổi hình thức của base.
+- *-es*: inflectional suffix.
 
-Quy tắc vị trí ngoài cùng có ngoại lệ hoặc trường hợp cần phân tích riêng, chẳng hạn *children’s* biểu thị cả số nhiều bất quy tắc và sở hữu.
+Quy tắc vị trí ngoài cùng vẫn có ngoại lệ, chẳng hạn *children’s* biểu thị cả số nhiều bất quy tắc lẫn sở hữu.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 quiz-deck
 
@@ -183,19 +279,27 @@ quiz-deck
 S10-P2-02 | single_choice | Thứ tự cấu tạo phù hợp của developments là gì? | develop → development → developments | develop → develops → developments | -ment → develop → -s | develop → -s → -ment | 1 | Hậu tố phái sinh -ment được thêm trước biến tố số nhiều -s.
 S10-P2-03 | single_choice | Một sinh viên cho rằng un- trong unhappy không phải derivational affix vì không đổi từ loại. Cần sửa thế nào? | Un- là inflectional suffix | Unhappy là danh từ | Derivation luôn tạo động từ | Derivation có thể chỉ thay đổi nghĩa mà không đổi từ loại | 4 | Un- tạo từ mới mang nghĩa phủ định dù happy và unhappy đều là tính từ.`
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-*-er* trong *teacher* là Derivational Suffix vì tạo danh từ mới từ động từ *teach*. *-s* trong *teachers* là Inflectional Suffix vì chỉ biểu thị số nhiều.
+*-er* trong *teacher* là derivational suffix vì nó tạo danh từ mới từ động từ *teach*. *-s* trong *teachers* là inflectional suffix vì nó chỉ biểu thị số nhiều.
 
-**Dấu hiệu tự kiểm tra:** Phụ tố đang tạo từ vựng mới hay chỉ thay đổi hình thức ngữ pháp của từ đã có?
+**Dấu hiệu tự kiểm tra:** Phụ tố tạo từ mới hay chỉ đổi hình thức ngữ pháp của từ sẵn có?
 
-## **Tổng hợp kiến thức**
+## Tổng hợp kiến thức
 
-ConceptFunctionExampleDerivationTạo từ vựng mớihope → hopefulDerivational prefixThay đổi nghĩa hoặc từ loạiable → enableNominal suffixTạo danh từkind → kindnessAdjectival suffixTạo tính từdanger → dangerousVerbal suffixTạo động từwide → widenAdverbial suffixTạo trạng từquick → quicklyInflectional suffixThay đổi hình thức ngữ phápteacher → teachers
+| Concept | Function | Example |
+| --- | --- | --- |
+| Derivation | Tạo từ mới | hope → hopeful |
+| Derivational prefix | Thay đổi nghĩa hoặc từ loại | able → enable |
+| Nominal suffix | Tạo danh từ | kind → kindness |
+| Adjectival suffix | Tạo tính từ | danger → dangerous |
+| Verbal suffix | Tạo động từ | wide → widen |
+| Adverbial suffix | Tạo trạng từ | quick → quickly |
+| Inflectional suffix | Thay đổi hình thức ngữ pháp | teacher → teachers |
 
-**Lưu ý:** Ví dụ *include* trong nhóm tiền tố phủ định của tài liệu không phù hợp vì *in-* ở đây không mang nghĩa phủ định; bài học thay bằng *inactive*. Các nhóm hậu tố được giữ theo cách phân loại của môn học, dù một số trường hợp có thể được phân tích khác trong hình thái học hiện đại. Những hình ảnh slide không có nội dung Markdown chưa được đối chiếu.
+**Lưu ý:** Ví dụ *include* trong nhóm tiền tố phủ định ở tài liệu gốc không phù hợp vì *in-* tại đây không mang nghĩa phủ định; bài học thay bằng *inactive*. Các nhóm hậu tố tuân theo cách phân loại của môn học, dù hình thái học hiện đại có thể phân tích khác ở một vài trường hợp.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 quiz-deck
 
@@ -212,6 +316,6 @@ S10-R10 | single_choice | Có phải mọi derivational affix đều thay đổi
 
 **Sau bài này tôi**
 
-- **Hiểu gì:** Derivation, Derivational Prefixes, bốn nhóm Derivational Suffixes và sự khác biệt với Inflection.
-- **Làm được gì:** Xác định phụ tố, từ loại được tạo ra và thứ tự cấu tạo từ.
+- **Hiểu gì:** Derivation, derivational prefixes, bốn nhóm derivational suffixes và sự khác biệt với inflection.
+- **Làm được gì:** Xác định phụ tố, từ loại đầu ra và thứ tự cấu tạo từ.
 - **Áp dụng ở đâu:** Phân tích hình thái học, học Word Formation và ôn thi English Morphology.

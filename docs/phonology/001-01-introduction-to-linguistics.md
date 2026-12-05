@@ -1,14 +1,14 @@
-# **01 – Introduction to Linguistics**
+# 01 – Introduction to Linguistics
 
-## **TL;DR**
+## TL;DR
 
 - **Vấn đề:** Phonetics nghiên cứu đặc điểm vật lý của âm thanh; Phonology nghiên cứu chức năng của âm thanh trong ngôn ngữ.
-- **Dấu hiệu nhận biết:** Phonetics dùng `[ ]`, Phonology dùng `/ /`. Accent chỉ liên quan đến phát âm, Dialect còn bao gồm từ vựng và ngữ pháp.
+- **Dấu hiệu nhận biết:** Phonetics dùng `[ ]`, Phonology dùng `/ /`. Accent chỉ xét cách phát âm; dialect bao gồm cả từ vựng và ngữ pháp.
 - **Mục tiêu:** Phân biệt âm vị, biến thể âm vị và nhận diện sự khác biệt giữa các giọng tiếng Anh.
 
-## **1. Phonetics and Phonology**
+## 1. Phonetics and Phonology
 
-Bạn đang luyện phát âm tiếng Anh cùng một người bạn. Hãy thử đọc ba từ sau (ví dụ minh họa):
+Bạn đang luyện phát âm tiếng Anh cùng một người bạn. Hãy thử đọc ba từ sau:
 
 | Word | Phonemic transcription | Phonetic transcription |
 | ---- | ---------------------- | ---------------------- |
@@ -16,13 +16,13 @@ Bạn đang luyện phát âm tiếng Anh cùng một người bạn. Hãy thử
 | spin | /spɪn/                 | [spɪn]                 |
 | bin  | /bɪn/                  | [bɪn]                  |
 
-Đặt bàn tay trước miệng khi đọc *pin* và *spin*. Bạn sẽ nhận thấy âm /p/ trong *pin* thường bật hơi mạnh hơn.
+Đặt bàn tay trước miệng khi đọc *pin* và *spin*. Bạn sẽ thấy âm /p/ trong *pin* bật hơi mạnh hơn.
 
 **Câu hỏi:** Tại sao [pʰ] và [p] phát âm khác nhau nhưng thuộc cùng một âm vị, trong khi /p/ và /b/ lại là hai âm vị khác nhau?
 
-### **Linguistics – Ngôn ngữ học**
+### Linguistics – Ngôn ngữ học
 
-Linguistics là ngành nghiên cứu ngôn ngữ một cách khoa học. Mỗi nhánh tập trung vào một khía cạnh của ngôn ngữ.
+Linguistics nghiên cứu ngôn ngữ có hệ thống. Mỗi nhánh tập trung vào một khía cạnh riêng.
 
 ```mermaid
 flowchart TD
@@ -38,7 +38,7 @@ flowchart TD
 
 Phonetics và Phonology cùng nghiên cứu âm thanh, nhưng từ hai góc nhìn khác nhau.
 
-### **Phonetics – Ngữ âm học**
+### Phonetics – Ngữ âm học
 
 Khi bạn nói *pin*, hai môi khép lại rồi mở ra. Không khí thoát ra, tạo thành sóng âm. Tai và não của người nghe tiếp nhận âm thanh đó.
 
@@ -62,15 +62,15 @@ Ba nhánh của Phonetics tương ứng với ba giai đoạn giao tiếp bằng
 
 Phonetics giúp người học hiểu cách tạo âm, phát hiện lỗi phát âm và phân biệt âm tiếng Anh với âm trong tiếng mẹ đẻ.
 
-### **Phonology – Âm vị học**
+### Phonology – Âm vị học
 
 Quay lại *pin*, *spin* và *bin*.
 
-Âm [pʰ] trong *pin* và [p] trong *spin* khác nhau về mức độ bật hơi. Tuy nhiên, sự khác biệt này không tạo ra sự đối lập về nghĩa trong tiếng Anh.
+Âm [pʰ] trong *pin* và [p] trong *spin* khác nhau về mức độ bật hơi, nhưng không phân biệt nghĩa trong tiếng Anh.
 
 Ngược lại, thay /p/ bằng /b/ trong *pin* tạo thành *bin*, một từ có nghĩa khác.
 
-**Phonology** nghiên cứu hệ thống âm thanh và cách các âm thực hiện chức năng trong một ngôn ngữ.
+**Phonology** nghiên cứu hệ thống âm thanh và chức năng của chúng trong ngôn ngữ.
 
 ```mermaid
 flowchart TD
@@ -83,28 +83,28 @@ flowchart TD
 
 Hãy nhìn vào nhánh /p/: một âm vị có thể có nhiều cách phát âm khác nhau.
 
-- **Phoneme (âm vị):** Đơn vị âm thanh nhỏ nhất có khả năng phân biệt nghĩa.
-- **Allophone (biến thể âm vị):** Cách phát âm khác nhau của cùng một phoneme, không tạo ra sự đối lập về nghĩa.
+- **Phoneme (âm vị):** Đơn vị âm thanh nhỏ nhất phân biệt nghĩa.
+- **Allophone (biến thể âm vị):** Cách phát âm khác nhau của cùng một phoneme, không phân biệt nghĩa.
 
-### **Phonetics vs. Phonology**
+### Phonetics vs. Phonology
 
-| Đặc điểm         | Phonetics               | Phonology                    |
-| ---------------- | ----------------------- | ---------------------------- |
-| Tiếng Việt       | Ngữ âm học              | Âm vị học                    |
-| Trọng tâm        | Đặc điểm vật lý         | Chức năng của âm             |
-| Câu hỏi          | Âm được tạo ra thế nào? | Âm có phân biệt nghĩa không? |
-| Phiên âm         | Phonetic transcription  | Phonemic transcription       |
-| Ký hiệu          | `[ ]`                   | `/ /`                        |
-| Ví dụ            | [kʰæn]                  | /kæn/                        |
-| Đơn vị trọng tâm | Âm thực tế              | Phoneme                      |
+| Đặc điểm         | Phonetics                       | Phonology                    |
+| ---------------- | ------------------------------- | ---------------------------- |
+| Tiếng Việt       | Ngữ âm học                      | Âm vị học                    |
+| Trọng tâm        | Đặc điểm vật lý                 | Chức năng của âm             |
+| Câu hỏi          | Cơ quan phát âm tạo âm thế nào? | Âm có phân biệt nghĩa không? |
+| Phiên âm         | Phonetic transcription          | Phonemic transcription       |
+| Ký hiệu          | `[ ]`                           | `/ /`                        |
+| Ví dụ            | [kʰæn]                          | /kæn/                        |
+| Đơn vị trọng tâm | Âm thực tế                      | Phoneme                      |
 
-### **IPA – International Phonetic Alphabet**
+### IPA – International Phonetic Alphabet
 
-IPA là hệ thống ký hiệu quốc tế dùng để biểu diễn âm thanh trong các ngôn ngữ.
+IPA là hệ thống ký hiệu quốc tế biểu diễn âm thanh trong các ngôn ngữ.
 
 Tiếng Anh có những từ viết khác nhau nhưng phát âm giống nhau.
 
-Ví dụ minh họa:
+Ví dụ:
 
 | Word | IPA   |
 | ---- | ----- |
@@ -113,9 +113,9 @@ Ví dụ minh họa:
 
 IPA giúp biểu diễn cách phát âm thay vì cách viết.
 
-### **Classification of English Sounds**
+### Classification of English Sounds
 
-Thử phát âm [p] và [ɑː]. Với [p], hai môi chặn luồng hơi. Với [ɑː], luồng hơi đi qua tương đối tự do.
+Thử phát âm [p] và [ɑː]. Với [p], hai môi chặn luồng hơi. Với [ɑː], luồng hơi đi qua tự do.
 
 ```mermaid
 flowchart TD
@@ -125,15 +125,15 @@ flowchart TD
   C --> C1["Luồng hơi tương đối tự do"] --> C2["/ɪ/, /e/, /æ/, /ɑː/"]
 ```
 
-Dấu hiệu phân biệt là mức độ cản trở luồng hơi bởi các cơ quan phát âm như môi, lưỡi, răng và vòm miệng.
+Tiêu chí phân biệt là mức độ các cơ quan phát âm (môi, lưỡi, răng, vòm miệng) cản trở luồng hơi.
 
 | Đặc điểm       | Consonants                      | Vowels                                |
 | -------------- | ------------------------------- | ------------------------------------- |
 | Tiếng Việt     | Phụ âm                          | Nguyên âm                             |
 | Luồng hơi      | Bị chặn hoàn toàn hoặc một phần | Không bị cản trở đáng kể              |
-| Số lượng âm vị | Thường là 24                    | Phụ thuộc vào giọng và cách phân tích |
+| Số lượng âm vị | 24                              | Phụ thuộc vào giọng và cách phân tích |
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 ```
 S01-P1-01 | single_choice | Một nhà nghiên cứu đo tần số của sóng âm khi người học phát âm. Đây là lĩnh vực nào? | Articulatory phonetics | Acoustic phonetics | Auditory phonetics | Phonology | 2 | Acoustic phonetics nghiên cứu đặc điểm vật lý của sóng âm.
@@ -141,13 +141,13 @@ S01-P1-02 | single_choice | Thay /t/ trong /tæn/ bằng /m/ tạo thành /mæn/
 S01-P1-03 | single_choice | Một sinh viên viết /pʰ/ để biểu diễn chi tiết bật hơi của âm /p/ trong tiếng Anh. Cần sửa thế nào? | Viết [pʰ] | Viết [b] | Viết /b/ | Giữ nguyên vì mọi phiên âm đều dùng dấu gạch chéo | 1 | Chi tiết phát âm của allophone được biểu diễn bằng dấu ngoặc vuông.
 ```
 
-## **2. Accents vs. Dialects**
+## 2. Accents vs. Dialects
 
 Tiếp tục buổi luyện tiếng Anh, bạn nghe một người Anh và một người Mỹ nói chuyện.
 
-Bạn nhận thấy họ không chỉ phát âm khác nhau mà đôi khi còn sử dụng từ vựng và cấu trúc ngữ pháp khác nhau.
+Họ không chỉ phát âm khác nhau mà đôi khi còn dùng từ vựng và cấu trúc ngữ pháp khác nhau.
 
-Ví dụ minh họa:
+Ví dụ:
 
 | Đặc điểm | British English     | American English |
 | -------- | ------------------- | ---------------- |
@@ -158,11 +158,11 @@ Ví dụ minh họa:
 
 Đây là những xu hướng sử dụng, không phải quy tắc bắt buộc. Phiên âm *car* minh họa giọng Anh non-rhotic và giọng Mỹ rhotic.
 
-### **Accent và Dialect**
+### Accent và Dialect
 
-Nếu hai người chỉ khác cách phát âm, sự khác biệt đó thuộc phạm vi **Accent**.
+Nếu hai người chỉ khác cách phát âm, đó là khác biệt về **accent**.
 
-Nếu sự khác biệt còn liên quan đến từ vựng hoặc ngữ pháp, khái niệm **Dialect** bao quát hơn.
+Nếu họ khác cả từ vựng hoặc ngữ pháp, đó là khác biệt về **dialect**.
 
 ```mermaid
 flowchart TD
@@ -173,7 +173,7 @@ flowchart TD
   B --> B1["Pronunciation"]
 ```
 
-Hãy nhìn vào phạm vi của Dialect. Accent là khía cạnh phát âm của một biến thể ngôn ngữ.
+Accent là phần phát âm nằm trong phạm vi của dialect.
 
 | Đặc điểm      | Accent | Dialect    |
 | ------------- | ------ | ---------- |
@@ -185,23 +185,23 @@ Hãy nhìn vào phạm vi của Dialect. Accent là khía cạnh phát âm của
 
 Sự đa dạng về giọng và phương ngữ chịu ảnh hưởng của địa lý, tầng lớp xã hội, độ tuổi và giáo dục.
 
-### **Các giọng tiếng Anh**
+### Các giọng tiếng Anh
 
 | Thuật ngữ                   | Giải thích                                                                |
 | --------------------------- | ------------------------------------------------------------------------- |
-| Received Pronunciation (RP) | Giọng Anh truyền thống, từng được sử dụng rộng rãi trong giảng dạy.       |
-| BBC Pronunciation           | Mô hình phát âm được chọn làm tham chiếu trong môn học.                   |
+| Received Pronunciation (RP) | Giọng Anh truyền thống, từng phổ biến trong giảng dạy.                    |
+| BBC Pronunciation           | Mô hình phát âm làm tham chiếu trong môn học.                             |
 | Regional Accents            | Các giọng mang đặc điểm của từng khu vực địa lý.                          |
 | Estuary English             | Thuật ngữ chỉ nhóm đặc điểm phát âm liên quan đến London và vùng lân cận. |
 
 Cần lưu ý:
 
-- **RP:** Mang tính truyền thống; tên gọi này có thể được xem là lỗi thời.
-- **BBC Pronunciation:** BBC không bắt buộc mọi phát thanh viên sử dụng một giọng chính thức duy nhất.
+- **RP:** Mang tính truyền thống; tên gọi này nay đã cũ.
+- **BBC Pronunciation:** BBC không bắt buộc mọi phát thanh viên dùng một giọng chính thức duy nhất.
 - **Regional Accents:** Tiếng Anh có nhiều giọng tại miền Bắc và miền Nam nước Anh, Scotland, Wales, Bắc Ireland và các quốc gia khác.
 - **Estuary English:** Không nên xem đây là một giọng đồng nhất, có ranh giới rõ ràng.
 
-### **Người học nên chọn giọng nào?**
+### Người học nên chọn giọng nào?
 
 ```mermaid
 flowchart TD
@@ -212,7 +212,7 @@ Chọn một giọng tham chiếu giúp người mới học duy trì sự nhấ
 
 Không có nghĩa BBC Pronunciation vượt trội hơn các giọng khác. Người bản ngữ cũng không cần thay đổi giọng chỉ vì nó khác mô hình tham chiếu.
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 ```
 S01-P2-01 | single_choice | Hai người sử dụng cùng từ vựng và ngữ pháp nhưng phát âm nguyên âm khác nhau. Khác biệt quan sát được thuộc phạm vi nào? | Accent | Syntax | Morphology | Semantics | 1 | Accent chỉ liên quan đến cách phát âm.
@@ -220,9 +220,9 @@ S01-P2-02 | single_choice | Hai cộng đồng sử dụng các cấu trúc ng�
 S01-P2-03 | single_choice | Một sinh viên cho rằng mọi phát thanh viên BBC phải sử dụng cùng một giọng chính thức. Nhận định nào sửa lỗi này? | BBC chỉ cho phép RP truyền thống | BBC không áp đặt một giọng chính thức duy nhất | BBC không sử dụng tiếng Anh Anh | Mọi giọng khác BBC đều sai | 2 | BBC không bắt buộc mọi phát thanh viên sử dụng một giọng đồng nhất.
 ```
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
-[pʰ] và [p] là hai allophone của /p/ vì sự khác biệt bật hơi không tạo ra sự đối lập về nghĩa trong tiếng Anh. Ngược lại, /p/ và /b/ là hai phoneme vì chúng có khả năng phân biệt nghĩa, như trong *pin* và *bin*.
+[pʰ] và [p] là hai allophone của /p/ vì mức độ bật hơi không phân biệt nghĩa trong tiếng Anh. Ngược lại, /p/ và /b/ là hai phoneme vì chúng phân biệt nghĩa, như trong *pin* và *bin*.
 
 ```mermaid
 flowchart TD
@@ -235,9 +235,9 @@ flowchart TD
 
 **Giới hạn:** Không tìm thấy sự khác biệt về nghĩa chưa đủ để khẳng định hai âm là allophone. Cần kiểm tra thêm quy luật phân bố. Quan hệ giữa phoneme và allophone cũng có thể khác nhau giữa các ngôn ngữ.
 
-*Lưu ý:* Ký hiệu bật hơi được chuẩn hóa thành [pʰ] và [kʰ]. Các phiên âm chi tiết bị lỗi định dạng và bảng IPA dạng ảnh chưa được đối chiếu với ảnh gốc.
+*Lưu ý:* Bài học chuẩn hóa ký hiệu bật hơi thành [pʰ] và [kʰ]. Các phiên âm chi tiết bị lỗi định dạng và bảng IPA dạng ảnh chưa đối chiếu với ảnh gốc.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 ```
 S01-R01 | single_choice | Khi phát âm [m], một sinh viên quan sát vị trí hai môi và đường thoát của luồng hơi qua mũi. Đây là lĩnh vực nào? | Acoustic phonetics | Auditory phonetics | Articulatory phonetics | Semantics | 3 | Articulatory phonetics nghiên cứu cách các cơ quan phát âm tạo ra âm thanh.
@@ -252,7 +252,7 @@ S01-R09 | single_choice | Một người học cho rằng giọng Scotland sai v
 S01-R10 | single_choice | Hai âm được xác định là allophone của cùng một phoneme trong tiếng Anh. Có thể áp dụng kết luận này cho mọi ngôn ngữ không? | Không vì chức năng của âm phụ thuộc vào hệ thống từng ngôn ngữ | Có vì mọi ngôn ngữ sử dụng IPA | Có nếu hai âm nghe gần giống nhau | Không vì allophone chỉ tồn tại trong tiếng Anh | 1 | Quan hệ giữa phoneme và allophone phụ thuộc vào hệ thống âm thanh của từng ngôn ngữ.
 ```
 
-## **Sau bài này tôi**
+## Sau bài này tôi
 
 - **Hiểu gì:** Phonetics, Phonology, Phoneme, Allophone, IPA, Accent và Dialect.
 - **Làm được gì:** Phân biệt âm vị với biến thể âm vị, phân loại âm và nhận diện khác biệt ngôn ngữ.

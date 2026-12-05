@@ -1,16 +1,16 @@
-# **02 – Vowel Description**
+# 02 – Vowel Description
 
-## **TL;DR**
+## TL;DR
 
-- **Vấn đề:** Nguyên âm được phân loại dựa trên độ dài, độ cao của lưỡi, vị trí lưỡi và hình dạng môi.
-- **Dấu hiệu nhận biết:** Monophthong giữ chất lượng âm tương đối ổn định; Diphthong chuyển giữa hai vị trí nguyên âm; Triphthong chuyển qua ba vị trí.
+- **Vấn đề:** Ta phân loại nguyên âm dựa trên độ dài, độ cao lưỡi, vị trí lưỡi và hình dạng môi.
+- **Dấu hiệu nhận biết:** Monophthong giữ chất lượng âm ổn định; diphthong chuyển giữa hai vị trí nguyên âm; triphthong chuyển qua ba vị trí.
 - **Mục tiêu:** Mô tả 12 nguyên âm đơn, phân loại nguyên âm đôi và nhận diện nguyên âm ba.
 
-## **1. Vowels and Monophthongs – Nguyên âm và nguyên âm đơn**
+## 1. Vowels and Monophthongs – Nguyên âm và nguyên âm đơn
 
-Bạn đang luyện phát âm nhưng thường nhầm lẫn giữa *ship* và *sheep*.
+Bạn đang luyện phát âm nhưng hay nhầm giữa *ship* và *sheep*.
 
-Hãy quan sát các từ sau (ví dụ minh họa):
+Hãy quan sát các từ sau:
 
 | Word  | IPA    | Meaning  |
 | ----- | ------ | -------- |
@@ -20,13 +20,13 @@ Hãy quan sát các từ sau (ví dụ minh họa):
 
 **Câu hỏi:** Tại sao ba từ có cùng phụ âm đầu và cuối nhưng lại có cách phát âm và ý nghĩa khác nhau? Cần thay đổi vị trí lưỡi và môi như thế nào?
 
-### **Vowel là gì?**
+### Vowel là gì?
 
 Khi phát âm [p], hai môi chặn luồng hơi. Khi phát âm [iː], luồng hơi đi qua miệng mà không bị cản trở đáng kể.
 
-**Vowel (nguyên âm)** là âm được tạo ra khi luồng hơi từ phổi đi qua miệng hoặc họng mà không gặp sự cản trở đáng kể. Dây thanh thường rung khi phát âm.
+**Vowel (nguyên âm)** là âm mà luồng hơi từ phổi đi qua miệng hoặc họng không gặp cản trở đáng kể. Dây thanh rung khi phát âm.
 
-Nguyên âm thường đóng vai trò trung tâm của âm tiết, gọi là **Nucleus (hạt nhân)**.
+Nguyên âm đóng vai trò trung tâm của âm tiết, gọi là **nucleus (hạt nhân)**.
 
 Ví dụ: *cat* /kæt/.
 
@@ -39,7 +39,7 @@ flowchart TD
 
 /æ/ là trung tâm của âm tiết. Thay đổi nguyên âm này có thể tạo thành một từ khác, chẳng hạn *cut* /kʌt/.
 
-### **Bốn tiêu chí mô tả nguyên âm**
+### Bốn tiêu chí mô tả nguyên âm
 
 Vì nguyên âm không có sự chặn luồng hơi như phụ âm, ta cần những tiêu chí khác để phân loại chúng.
 
@@ -54,9 +54,9 @@ Bạn sẽ nhận thấy lưỡi, độ mở miệng và hình dạng môi thay 
 | Hình dạng môi   | Lip rounding    | Rounded, Unrounded   |
 | Độ dài          | Length          | Short, Long          |
 
-### **Tongue position – Vị trí lưỡi**
+### Tongue position – Vị trí lưỡi
 
-Tiêu chí này xác định phần lưỡi được nâng lên khi phát âm.
+Tiêu chí này xác định phần lưỡi nâng lên khi phát âm.
 
 ```mermaid
 flowchart TD
@@ -68,11 +68,11 @@ flowchart TD
   D --> D1["/uː/ /ʊ/ /ɔː/ /ɒ/ /ɑː/"]
 ```
 
-Khi chuyển từ /iː/ sang /uː/, phần lưỡi được nâng chuyển từ phía trước về phía sau.
+Khi chuyển từ /iː/ sang /uː/, phần lưỡi nâng chuyển từ trước ra sau.
 
-### **Tongue height – Độ cao của lưỡi**
+### Tongue height – Độ cao của lưỡi
 
-Tiêu chí này xác định lưỡi được nâng cao hay hạ thấp trong khoang miệng.
+Tiêu chí này xác định mức độ nâng hoặc hạ lưỡi trong khoang miệng.
 
 ```mermaid
 flowchart TD
@@ -84,7 +84,7 @@ flowchart TD
 
 Khi chuyển từ /iː/ sang /e/ rồi /æ/, lưỡi hạ thấp dần và miệng mở rộng hơn.
 
-### **Lip rounding – Hình dạng môi**
+### Lip rounding – Hình dạng môi
 
 | Lip shape | Đặc điểm                    | Nguyên âm            |
 | --------- | --------------------------- | -------------------- |
@@ -92,11 +92,11 @@ Khi chuyển từ /iː/ sang /e/ rồi /æ/, lưỡi hạ thấp dần và miệ
 | Neutral   | Môi ở trạng thái trung tính | /ɜː/, /ə/, /ʌ/       |
 | Spread    | Môi có xu hướng mở ngang    | /iː/, /ɪ/, /e/, /æ/  |
 
-Neutral và Spread đều thuộc nhóm Unrounded (không tròn môi). /ɑː/ cũng là nguyên âm Unrounded.
+Neutral và spread đều thuộc nhóm unrounded (không tròn môi). /ɑː/ cũng là nguyên âm unrounded.
 
-Thử phát âm /iː/ rồi /uː/. Bạn sẽ nhận thấy môi chuyển từ không tròn sang tròn.
+Thử phát âm /iː/ rồi /uː/. Bạn sẽ thấy môi chuyển từ không tròn sang tròn.
 
-### **Length – Độ dài nguyên âm**
+### Length – Độ dài nguyên âm
 
 | Short vowels | Long vowels |
 | ------------ | ----------- |
@@ -112,13 +112,13 @@ Dấu /ː/ biểu thị độ dài trong IPA.
 
 Tuy nhiên, nguyên âm ngắn và dài không chỉ khác nhau về thời lượng. Ví dụ, /ɪ/ và /iː/ còn khác nhau về chất lượng âm và vị trí lưỡi.
 
-### **Monophthongs – Nguyên âm đơn**
+### Monophthongs – Nguyên âm đơn
 
 Khi phát âm /iː/, bạn có thể kéo dài âm mà không cần chuyển rõ rệt sang vị trí nguyên âm khác.
 
-**Monophthong (pure vowel)** là nguyên âm có chất lượng âm tương đối ổn định trong suốt quá trình phát âm.
+**Monophthong (pure vowel)** là nguyên âm giữ chất lượng âm ổn định suốt quá trình phát âm.
 
-Hệ thống phát âm Anh truyền thống được sử dụng trong môn học gồm 12 monophthongs: 7 nguyên âm ngắn và 5 nguyên âm dài.
+Hệ thống phát âm Anh truyền thống trong môn học gồm 12 monophthongs: 7 nguyên âm ngắn và 5 nguyên âm dài.
 
 ```mermaid
 flowchart TD
@@ -130,24 +130,24 @@ flowchart TD
   C --> C2["/uː/ /ɑː/"]
 ```
 
-### **Bảng mô tả 12 Monophthongs**
+### Bảng mô tả 12 Monophthongs
 
 Đây là bảng trọng tâm cần nắm để thực hiện bài tập Vowel Description.
 
-\| IPA | Length | Height | Position | Lips | Example |\
-\|---|---|---|---|---|---|---|\
-\| /ɪ/ | Short | Close | Front | Unrounded | fit |\
-\| /e/ | Short | Mid | Front | Unrounded | let |\
-\| /æ/ | Short | Open | Front | Unrounded | man |\
-\| /ə/ | Short | Mid | Central | Unrounded | about |\
-\| /ʌ/ | Short | Open | Central | Unrounded | love |\
-\| /ɒ/ | Short | Open | Back | Rounded | clock |\
-\| /ʊ/ | Short | Close | Back | Rounded | good |\
-\| /iː/ | Long | Close | Front | Unrounded | cheap |\
-\| /ɜː/ | Long | Mid | Central | Unrounded | first |\
-\| /ɔː/ | Long | Mid | Back | Rounded | thought |\
-\| /uː/ | Long | Close | Back | Rounded | food |\
-\| /ɑː/ | Long | Open | Back | Unrounded | farm |
+| IPA  | Length | Height | Position | Lips      | Example |
+| ---- | ------ | ------ | -------- | --------- | ------- |
+| /ɪ/  | Short  | Close  | Front    | Unrounded | fit     |
+| /e/  | Short  | Mid    | Front    | Unrounded | let     |
+| /æ/  | Short  | Open   | Front    | Unrounded | man     |
+| /ə/  | Short  | Mid    | Central  | Unrounded | about   |
+| /ʌ/  | Short  | Open   | Central  | Unrounded | love    |
+| /ɒ/  | Short  | Open   | Back     | Rounded   | clock   |
+| /ʊ/  | Short  | Close  | Back     | Rounded   | good    |
+| /iː/ | Long   | Close  | Front    | Unrounded | cheap   |
+| /ɜː/ | Long   | Mid    | Central  | Unrounded | first   |
+| /ɔː/ | Long   | Mid    | Back     | Rounded   | thought |
+| /uː/ | Long   | Close  | Back     | Rounded   | food    |
+| /ɑː/ | Long   | Open   | Back     | Unrounded | farm    |
 
 Bảng sử dụng cách phân loại độ cao và vị trí lưỡi giản lược của môn học.
 
@@ -163,7 +163,7 @@ Ví dụ:
 - /ɒ/: Short, open, back, rounded vowel.
 - /ɜː/: Long, mid, central, unrounded vowel.
 
-### **Description & Practice**
+### Description & Practice
 
 Đọc các câu sau và tập trung vào nguyên âm được in đậm trong từ.
 
@@ -182,9 +182,9 @@ Ví dụ:
 | /ə/  | Havana is the capital and principal city of Cuba.                    |
 | /ɜː/ | The **first** and **third verses** were the most difficult to learn. |
 
-/ə/ thường xuất hiện trong âm tiết không mang trọng âm, chẳng hạn âm cuối của *Havana* và *Cuba*.
+/ə/ xuất hiện trong âm tiết không mang trọng âm, như âm cuối của *Havana* và *Cuba*.
 
-### **Luyện tập 1**
+### Luyện tập 1
 
 ```
 S02-P1-01 | single_choice | Tiêu chí nào phân biệt /iː/ và /uː/ ngoài hình dạng môi? | Length | Tongue position | Voicing | Tongue height | 2 | /iː/ là front vowel còn /uː/ là back vowel.
@@ -192,9 +192,9 @@ S02-P1-02 | single_choice | Mô tả nào phù hợp với nguyên âm /ʊ/ tron
 S02-P1-03 | single_choice | Một sinh viên mô tả /ɑː/ là long, open, back, rounded. Cần sửa đặc điểm nào? | Rounded thành unrounded | Long thành short | Open thành close | Back thành front | 1 | /ɑː/ là nguyên âm không tròn môi trong hệ thống đang học.
 ```
 
-## **2. Diphthongs and Triphthongs – Nguyên âm đôi và nguyên âm ba**
+## 2. Diphthongs and Triphthongs – Nguyên âm đôi và nguyên âm ba
 
-Bạn đã biết cách mô tả nguyên âm có chất lượng tương đối ổn định. Tuy nhiên, hãy thử phát âm các từ sau:
+Bạn đã biết mô tả nguyên âm có chất lượng ổn định. Giờ hãy thử phát âm các từ sau:
 
 | Word | IPA    | Vowel |
 | ---- | ------ | ----- |
@@ -222,9 +222,9 @@ flowchart TB
     class A2,B2,C2 end
 ```
 
-Hãy nhìn vào hướng chuyển động. Thay vì giữ một chất lượng âm tương đối ổn định, bạn chuyển liên tục từ vị trí nguyên âm này về phía vị trí nguyên âm khác.
+Hãy nhìn vào hướng chuyển động. Thay vì giữ chất lượng âm ổn định, bạn chuyển liên tục từ vị trí nguyên âm này sang vị trí nguyên âm khác.
 
-### **Diphthongs – Nguyên âm đôi**
+### Diphthongs – Nguyên âm đôi
 
 **Diphthong** là nguyên âm có sự chuyển động liên tục (glide) từ một chất lượng nguyên âm sang một chất lượng nguyên âm khác trong cùng một âm tiết.
 
@@ -241,7 +241,7 @@ flowchart TD
   C --> D1["Ending in /ʊ/"] --> D2["/əʊ/ /aʊ/"]
 ```
 
-Điểm quan trọng là vị trí kết thúc. Nếu chuyển về /ə/, đó là Centring Diphthong. Nếu chuyển về /ɪ/ hoặc /ʊ/, đó là Closing Diphthong.
+Điểm quan trọng là vị trí kết thúc. Nếu chuyển về /ə/, đó là centring diphthong. Nếu chuyển về /ɪ/ hoặc /ʊ/, đó là closing diphthong.
 
 | IPA  | Movement | Classification | Example |
 | ---- | -------- | -------------- | ------- |
@@ -254,7 +254,7 @@ flowchart TD
 | /əʊ/ | ə → ʊ    | Closing        | go      |
 | /aʊ/ | a → ʊ    | Closing        | now     |
 
-### **Triphthongs – Nguyên âm ba**
+### Triphthongs – Nguyên âm ba
 
 Hãy thử phát âm *fire* /faɪə/ theo mô hình phát âm Anh truyền thống.
 
@@ -277,7 +277,7 @@ flowchart TB
 
 **Triphthong** là sự chuyển động nhanh và liên tục qua ba chất lượng nguyên âm.
 
-Trong cách phân tích của môn học, năm triphthongs được tạo bằng cách thêm /ə/ vào năm closing diphthongs.
+Trong môn học, bạn tạo năm triphthongs bằng cách thêm /ə/ vào năm closing diphthongs.
 
 | Closing diphthong | + /ə/ | Triphthong | Example |
 | ----------------- | ----- | ---------- | ------- |
@@ -287,7 +287,7 @@ Trong cách phân tích của môn học, năm triphthongs được tạo bằng
 | /əʊ/              | /ə/   | /əʊə/      | lower   |
 | /aʊ/              | /ə/   | /aʊə/      | power   |
 
-### **Mental model – Phân biệt ba nhóm nguyên âm**
+### Mental model – Phân biệt ba nhóm nguyên âm
 
 ```mermaid
 flowchart TD
@@ -306,7 +306,7 @@ flowchart TD
 | Ví dụ IPA        | /iː/              | /aɪ/      | /aɪə/      |
 | Ví dụ từ         | see               | my        | fire       |
 
-### **Luyện tập 2**
+### Luyện tập 2
 
 ```
 S02-P2-01 | single_choice | Điểm khác biệt chính giữa /iː/ và /eɪ/ là gì? | /iː/ ổn định còn /eɪ/ có sự chuyển động giữa hai chất lượng nguyên âm | /iː/ là phụ âm còn /eɪ/ là nguyên âm | /iː/ luôn ngắn hơn /eɪ/ | Cả hai đều là triphthongs | 1 | Monophthong giữ chất lượng âm tương đối ổn định còn diphthong có sự chuyển động.
@@ -314,7 +314,7 @@ S02-P2-02 | single_choice | Nguyên âm /ɔɪ/ trong từ coin thuộc nhóm nà
 S02-P2-03 | single_choice | Một sinh viên tạo triphthong bằng cách thêm /ɪ/ vào /aʊ/. Theo hệ thống đang học cần sửa thế nào? | Thêm /uː/ | Thêm /ə/ để tạo /aʊə/ | Thêm /æ/ | Không thêm âm nào | 2 | Năm triphthongs được tạo bằng cách thêm /ə/ vào năm closing diphthongs.
 ```
 
-## **Quay lại câu hỏi ban đầu**
+## Quay lại câu hỏi ban đầu
 
 *Ship* /ʃɪp/, *sheep* /ʃiːp/ và *shop* /ʃɒp/ khác nhau vì sử dụng ba âm vị nguyên âm khác nhau.
 
@@ -326,11 +326,11 @@ S02-P2-03 | single_choice | Một sinh viên tạo triphthong bằng cách thêm
 
 **Dấu hiệu tự kiểm tra:** Khi gặp một nguyên âm đơn, hãy xác định đủ bốn đặc điểm: Length → Height → Position → Lip rounding.
 
-**Giới hạn:** Số lượng và cách phát âm nguyên âm phụ thuộc vào accent. Chẳng hạn, *go* thường được phiên âm /ɡəʊ/ trong tiếng Anh Anh và /ɡoʊ/ trong tiếng Anh Mỹ. Các chuỗi triphthong cũng có thể được rút gọn hoặc phân bố qua hai âm tiết trong lời nói thực tế.
+**Giới hạn:** Số lượng và cách phát âm nguyên âm phụ thuộc vào accent. Chẳng hạn, người ta phiên âm *go* là /ɡəʊ/ trong tiếng Anh Anh và /ɡoʊ/ trong tiếng Anh Mỹ. Trong lời nói tự nhiên, chuỗi triphthong có thể rút gọn hoặc tách thành hai âm tiết.
 
-*Lưu ý về tài liệu:* Bản nguồn mô tả /ɑː/ vừa Rounded vừa Unrounded. Bài học sử dụng Unrounded theo mô tả IPA phù hợp. Ký hiệu /ǝ/ được chuẩn hóa thành /ə/. Bảng nguyên âm dạng ảnh chưa được đối chiếu với ảnh gốc.
+*Lưu ý về tài liệu:* Bản nguồn mô tả /ɑː/ vừa rounded vừa unrounded; bài học chọn unrounded theo chuẩn IPA. Bài học chuẩn hóa ký hiệu /ǝ/ thành /ə/ và chưa đối chiếu bảng nguyên âm dạng ảnh với ảnh gốc.
 
-## **Ôn tập tổng hợp**
+## Ôn tập tổng hợp
 
 ```
 S02-R01 | single_choice | Mô tả nào phù hợp với nguyên âm /e/ trong từ bed? | Long, close, front, unrounded | Short, open, back, rounded | Short, mid, front, unrounded | Short, close, central, rounded | 3 | /e/ là nguyên âm ngắn, giữa, trước và không tròn môi.
