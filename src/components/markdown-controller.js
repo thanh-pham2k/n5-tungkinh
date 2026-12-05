@@ -781,10 +781,75 @@ export function initializeMarkdown({
       }
     };
 
-    svg.querySelectorAll('g.node').forEach((node) => {
+    const nodes = [...svg.querySelectorAll('g.node')];
+    const hasSemanticTones = nodes.some((node) =>
+      semanticTones.some((name) => node.classList.contains(name)),
+    );
+    const buildAutoLevelMap = () => {
+      if (hasSemanticTones || nodes.length === 0) return null;
+      const coords = nodes.map((node) => {
+        const match = (node.getAttribute('transform') || '').match(
+          /translate\(\s*([-\d.]+)[,\s]+([-\d.]+)\s*\)/,
+        );
+        return {
+          node,
+          x: match ? Number.parseFloat(match[1]) : 0,
+          y: match ? Number.parseFloat(match[2]) : 0,
+        };
+      });
+      const xs = coords.map((c) => c.x);
+      const ys = coords.map((c) => c.y);
+      const byY = Math.max(...ys) - Math.min(...ys) >= (Math.max(...xs) - Math.min(...xs)) * 0.45;
+      const tol = byY ? 24 : 40;
+      const sorted = [...coords].sort((a, b) => (byY ? a.y - b.y : a.x - b.x));
+      const buckets = [];
+      for (const item of sorted) {
+        const pos = byY ? item.y : item.x;
+        const last = buckets[buckets.length - 1];
+        if (!last || Math.abs(pos - last.center) > tol) {
+          buckets.push({ center: pos, items: [item.node] });
+        } else {
+          last.items.push(item.node);
+          last.center = (last.center * (last.items.length - 1) + pos) / last.items.length;
+        }
+      }
+      const levelMap = new Map();
+      buckets.forEach((bucket, index) => {
+        bucket.items.forEach((node) => levelMap.set(node, index));
+      });
+      return levelMap;
+    };
+    const nodeLevelMap = buildAutoLevelMap();
+    const isDark = document.body.classList.contains('dark');
+    const COZY_LEVEL_PALETTE = isDark
+      ? [
+          { fill: '#403524', stroke: '#e3ad5b' },
+          { fill: '#223447', stroke: '#7db1e3' },
+          { fill: '#21382b', stroke: '#72b788' },
+          { fill: '#3f2630', stroke: '#e096aa' },
+          { fill: '#302847', stroke: '#a991df' },
+        ]
+      : [
+          { fill: '#ffedd0', stroke: '#df9a35' },
+          { fill: '#e8f3ff', stroke: '#7db1e3' },
+          { fill: '#e5f5e9', stroke: '#72b788' },
+          { fill: '#fdebf0', stroke: '#e096aa' },
+          { fill: '#f1ebff', stroke: '#a991df' },
+        ];
+    const COZY_CHOICE_TONE = isDark
+      ? { fill: '#453922', stroke: '#e3ad5b' }
+      : { fill: '#fff3d6', stroke: '#d99126' };
+    const autoTone = (node, isChoice) => {
+      if (isChoice) return { ...TONE, ...COZY_CHOICE_TONE };
+      const level = nodeLevelMap?.get(node) ?? 0;
+      const swatch = COZY_LEVEL_PALETTE[level % COZY_LEVEL_PALETTE.length];
+      return { ...TONE, ...swatch };
+    };
+
+    nodes.forEach((node) => {
       if (hasAuthorStyle(node)) return;
       const isChoice = Boolean(node.querySelector('polygon'));
-      const tone = nodeTone(node);
+      const tone = !hasSemanticTones ? autoTone(node, isChoice) : nodeTone(node);
       node.querySelectorAll('rect, polygon, circle, ellipse, path.basic').forEach((shape) => {
         paint(shape, tone, isChoice);
       });
