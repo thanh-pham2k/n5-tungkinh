@@ -80,11 +80,3 @@ p2-m6-l1-compare-extra-1 | single_choice | Một bảo tàng cho phép chụp �
 p2-m6-l1-compare-extra-2 | word_order | Biển báo cấm bơi ở hồ. Sắp xếp câu phù hợp. | swim / You / mustn't / in this lake | You mustn't swim in this lake. | Mustn't dùng khi việc bơi bị cấm.
 p2-m6-l1-compare-extra-3 | typing | Công ty không bắt buộc nhân viên mặc đồng phục. Gõ câu từ các từ đã xáo: don't have to / Employees / wear / uniforms | Employees don't have to wear uniforms. | Don't have to diễn tả việc mặc đồng phục không bắt buộc.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You must wear an ID card.`
-- `audio:en|You mustn't smoke in the office.`
-- `audio:en|You don't have to wear a suit.`

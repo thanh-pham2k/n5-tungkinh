@@ -1,33 +1,35 @@
-TL;DR UI riêng của dự án theo phong cách Neobrutalism, tham chiếu https://neobrutalism.com/.
+TL;DR UI riêng của dự án theo phong cách **Kotoba Cozy Design System** (**Japanese Cozy Minimalism + Kawaii UI Design**).
 
-# Định hướng UI cho đợt refactor
+# Định hướng UI
 
 ## Quyết định dự án
 
-- Ngày ghi nhận: 2026-10-24.
+- Ngày cập nhật: 2026-12-05 (thay thế định hướng Neobrutalism ngày 2026-10-24).
 - Người quyết định: chủ dự án, theo yêu cầu trong chat.
-- Phạm vi: giao diện dự án trong đợt refactor lớn sắp tới và các thay đổi UI tiếp theo.
-- Nguồn tham chiếu chính: [NeoBrutalism](https://neobrutalism.com/).
+- Phạm vi: toàn bộ giao diện dự án và các cập nhật UI tiếp theo.
+- Tên hệ thiết kế: **Kotoba Cozy Design System**.
 - Đây là lựa chọn phong cách riêng của dự án; áp dụng cùng các quy tắc kỹ thuật trong blueprint. Khi hướng dẫn hình thức chung khác lựa chọn này, ưu tiên phong cách đã chốt ở đây.
 
-## Hướng triển khai hình thức
+## Đặc trưng thiết kế
 
-Các điểm dưới đây là cách diễn giải định hướng Neobrutalism để triển khai; chưa phải bộ design token được duyệt:
+- **Japanese Minimalism:** Bố cục đơn giản, thoáng, ít chi tiết thừa, khoảng thở rộng rãi.
+- **Kawaii Illustration:** Minh họa SVG nhẹ nhàng: mèo chibi tam thể gõ laptop (`KotobaCatIllustration`), nhành hoa anh đào và núi Phú Sĩ pastel (`CozyScenicAccent`), dấu hiệu thương hiệu mật ong (`KotobaBrandMark`).
+- **Warm Pastel:** Bảng màu ấm áp, dịu mắt:
+  - Cream `#FFFAF3` (`--cream` / `--canvas`)
+  - Honey `#FFB347` (`--honey` / `--accent`)
+  - Orange `#FF922B` (`--orange`) và `#B95111` (`--accent-primary`, bảo đảm tương phản chữ trắng ≥ 4.5:1 theo WCAG AA)
+  - Sakura `#F5C2C7` (`--sakura`)
+  - Coffee `#3D3028` (`--coffee` / `--ink`)
+- **Soft UI:** Bo góc mềm (`12px`–`20px`, pill `999px` cho chip/nút phụ), viền mỏng (`1px solid var(--line)`), đổ bóng tinh tế nhiều lớp, tránh viền đen dày hoặc tương phản gắt.
+- **Friendly Typography:** Font chữ tròn, hiện đại, thân thiện (`ui-rounded` / `system-ui` đặt trước để hiển thị chuẩn dấu tiếng Việt, fallback sang `Hiragino Maru Gothic ProN` / `Hiragino Sans` / `Yu Gothic` cho tiếng Nhật, không tải font ngoài).
+- **Cozy Aesthetic:** Tạo cảm giác thư giãn, gần gũi khi học tập mỗi ngày mà không quá trẻ con.
 
-- Viền đậm, khối rõ, bóng cứng lệch hướng; màu phẳng và điểm nhấn tương phản.
-- Typography có phân cấp mạnh; nội dung học tiếng Nhật và tiếng Việt phải dễ đọc, có font fallback phù hợp.
-- Button, card, input và các trạng thái tương tác dùng cùng hệ token về màu, viền, bóng, khoảng cách và bo góc.
-- Giữ bố cục dễ sử dụng trên mobile; có focus rõ, thao tác bằng bàn phím và trạng thái loading, empty, error phù hợp.
-- Khi refactor, đối chiếu component với trang tham chiếu; tránh pha trộn tùy ý nhiều phong cách.
+## Triển khai kỹ thuật
 
-## Triển khai đã chọn
+Chủ dự án chọn Next.js + **Kotoba Cozy Design System** ngày 2026-12-05. Xem [quyết định stack](project-decisions.md).
 
-Chủ dự án chọn Next.js + Neobrutalism ngày 2026-10-24. Xem [quyết định stack](project-decisions.md).
+Token chính nằm tại [src/styles/tokens.css](../src/styles/tokens.css) và minh họa tại [src/components/ui/cozy-illustrations.jsx](../src/components/ui/cozy-illustrations.jsx). Control tối thiểu 44px; giữ zoom, keyboard focus (`--focus-ring`), `forced-colors`, `prefers-reduced-motion` và kiểm tra WCAG 2.1 AA.
 
-Token chính nằm tại [src/styles/tokens.css](../src/styles/tokens.css): nền kem, giấy sáng, mực tối, nhấn vàng; xanh mint cho phản hồi tích cực, đỏ nhạt cho lỗi. Viền 2px, bóng cứng 3px, control tối thiểu 44px. Dùng font hệ thống hỗ trợ Việt/Anh/Nhật, không tải font ngoài để bắt đầu học.
-
-Nền UI dùng component chung trong src/components/ui; các feature có component riêng. Trên mobile, thiết lập phụ mở theo nhu cầu; Focus thu gọn điều hướng và ưu tiên bài đang học. Giữ zoom, keyboard focus, giảm chuyển động và nội dung thật.
-
-Ô nhập, textarea và select khi focus đổi viền hiện tại sang tím đậm, không thêm vòng xanh bên ngoài. Nút, liên kết và các control khác giữ focus ring; chế độ forced colors dùng outline hệ thống để bảo đảm nhận biết focus.
+Ô nhập, textarea và select khi focus đổi viền sang `--focus-ink` kèm glow ấm nhẹ, không thêm vòng xanh bên ngoài. Nút, liên kết và các control khác giữ focus ring; chế độ forced colors dùng outline hệ thống.
 
 Không dùng avatar, XP, band, AI chấm bài hoặc dữ liệu mẫu như tính năng đã có. Bỏ Kana, thư viện Kanji riêng và Final Review; giữ Furigana trong nội dung học.

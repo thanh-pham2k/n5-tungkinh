@@ -10,8 +10,6 @@ Nắm vững và vận dụng **hành động đang diễn ra** trong câu tiế
 
 ### Hành động đang diễn ra
 
-
-
 ### Cách dùng chính
 
 Thì Hiện tại tiếp diễn được dùng để mô tả một hành động hoặc sự việc **đang diễn ra trực tiếp** khi ta đang nói:
@@ -41,11 +39,3 @@ p2-m2-l1-extra-action-08 | typing | Gõ câu từ các cụm đã xáo: Listen! 
 p2-m2-l1-extra-action-09 | typing | Gõ câu từ các cụm đã xáo: is / right now / making breakfast / My mother | My mother is making breakfast right now. | Right now chỉ hành động đang diễn ra.
 p2-m2-l1-extra-action-10 | typing | Gõ câu từ các cụm đã xáo: Look! / are / The children / dancing | Look! The children are dancing. | Look! đi với hành động đang diễn ra trước mắt.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The students are taking a test now.`
-- `audio:en|Look! A dog is crossing the street.`
-- `audio:en|Dad is washing the car at the moment.`

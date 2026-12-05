@@ -43,16 +43,16 @@ Hai ý có quan hệ gì?
 
 ### So sánh bốn câu
 
-`The restaurant is cheap and good.`  
+`The restaurant is cheap and good.`
 → Nhà hàng vừa rẻ vừa ngon.
 
-`The restaurant is expensive, but good.`  
+`The restaurant is expensive, but good.`
 → Nhà hàng đắt nhưng ngon.
 
-`I like the restaurant because the food is good.`  
+`I like the restaurant because the food is good.`
 → Tôi thích nhà hàng vì đồ ăn ngon.
 
-`The food is good, so I often eat there.`  
+`The food is good, so I often eat there.`
 → Đồ ăn ngon nên tôi thường ăn ở đó.
 
 ### Luyện tập
@@ -121,13 +121,3 @@ link-35 | single_choice | Hoàn thành câu: My office is near my house, ___ I w
 link-36 | word_order | Sắp xếp thành câu đúng. | because it is near my office / I like this café | I like this café because it is near my office. | Because giới thiệu lý do.
 link-37 | typing | Gõ câu từ các từ đã xáo: but I study every evening / I am busy | I am busy, but I study every evening. | But thể hiện sự tương phản giữa bận và vẫn học.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The apartment is beautiful, but it is expensive.`
-- `audio:en|I like this apartment because it is close to work.`
-- `audio:en|I like this café because it is near my office.`

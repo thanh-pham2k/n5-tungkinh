@@ -136,13 +136,3 @@ p1-m04-third-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | En
 p1-m04-third-typing-01 | typing | Gõ câu từ các từ đã xáo: a new car / has / He | He has a new car. | Have đổi thành has với he.
 p1-m04-third-typing-02 | typing | Gõ câu từ các từ đã xáo: every morning / goes to work / She | She goes to work every morning. | Go thêm -es thành goes với she.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She works every day.`
-- `audio:en|He watches TV.`
-- `audio:en|Lan studies English.`

@@ -139,13 +139,3 @@ clause-35 | single_choice | Chọn câu có nghĩa Nếu tôi có thời gian, t
 clause-36 | word_order | Sắp xếp thành câu đúng. | because I need it for work / I study English | I study English because I need it for work. | Because giải thích lý do học tiếng Anh.
 clause-37 | typing | Gõ câu từ các phần đã xáo: Although the café is busy / I like it | Although the café is busy, I like it. | Although thể hiện sự tương phản giữa busy và like.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Although I am tired, I keep working.`
-- `audio:en|Although the room is small, it is comfortable.`
-- `audio:en|I went for a walk although it was cold.`

@@ -51,7 +51,6 @@ I have worked here for three years.
 → bắt đầu 3 năm trước
 → hiện vẫn làm ở đây
 
-
 I worked there for three years.
 → đã làm ở đó 3 năm
 → công việc đó đã kết thúc
@@ -141,10 +140,8 @@ So sánh cùng một tình huống:
 I have worked here for three years.
 → được ba năm
 
-
 I have worked here since 2023.
 → từ năm 2023
-
 
 I started this job three years ago.
 → bắt đầu ba năm trước
@@ -156,10 +153,8 @@ Chú ý cấu trúc:
 for + khoảng thời gian
 → Present Perfect trong ngữ cảnh đang tiếp tục
 
-
 since + mốc bắt đầu
 → Present Perfect
-
 
 khoảng thời gian + ago
 → Past Simple
@@ -187,12 +182,3 @@ duration-35 | single_choice | Chọn câu đúng. | I have moved here two years 
 duration-36 | word_order | Sắp xếp thành câu đúng. | three years ago / started this job / I | I started this job three years ago. | Ago đi với một sự kiện xảy ra trong quá khứ.
 duration-37 | typing | Gõ câu từ các từ đã xáo: for three years / have worked / We / together | We have worked together for three years. | For three years diễn tả khoảng thời gian kéo dài đến hiện tại.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I started this job three years ago.`
-- `audio:en|I have worked here since 2023.`

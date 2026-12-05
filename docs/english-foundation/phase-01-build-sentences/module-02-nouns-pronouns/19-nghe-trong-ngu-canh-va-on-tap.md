@@ -6,29 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|My name is Anna. I live with my family. My father is an engineer, and my mother is a teacher. We have a dog. The dog is very friendly. Its name is Max. My brother has a new phone. His phone is black.`
-
-```quiz-deck
-m2-l3-listen-mcq-01 | single_choice | Anna sống với ai? | Her teacher | Her family | Her friend | Her doctor | 2 | Anna nói “I live with my family.”
-m2-l3-listen-mcq-02 | single_choice | Bố của Anna làm nghề gì? | A teacher | A doctor | An engineer | A student | 3 | Anna nói “My father is an engineer.”
-m2-l3-listen-mcq-03 | single_choice | Vì sao câu sau dùng “The dog”? | Vì dog là số nhiều | Vì con chó đã được nhắc đến | Vì dog bắt đầu bằng phụ âm | Vì dog thuộc về người nghe | 2 | Con chó đã được giới thiệu bằng a dog nên lần nhắc tiếp theo dùng the dog.
-m2-l3-listen-mcq-04 | single_choice | Trong “Its name is Max.”, its có nghĩa gì? | Nó là | Của nó | Họ | Của họ | 2 | Its là tính từ sở hữu chỉ tên của con chó.
-m2-l3-listen-mcq-05 | single_choice | Trong “His phone is black.”, his chỉ điện thoại của ai? | Anna | Mẹ Anna | Bố Anna | Anh hoặc em trai của Anna | 4 | His phone chỉ điện thoại của người anh hoặc em trai nam vừa được nhắc đến.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Anna. I live with my family. My father is an engineer, and my mother is a teacher. We have a dog. The dog is very friendly. Its name is Max. My brother has a new phone. His phone is black.
-
-→ Tôi tên là Anna. Tôi sống cùng gia đình. Bố tôi là kỹ sư và mẹ tôi là giáo viên. Chúng tôi có một con chó. Con chó rất thân thiện. Tên của nó là Max. Anh hoặc em trai tôi có một chiếc điện thoại mới. Điện thoại của anh ấy màu đen.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

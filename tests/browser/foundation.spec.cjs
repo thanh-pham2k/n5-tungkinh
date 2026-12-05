@@ -140,26 +140,6 @@ test('completion remains unchanged if saving fails', async ({ page }) => {
   ).toBeAttached();
 });
 
-test('Apply audio requests Sound of Text and reports service errors', async ({ page }) => {
-  let requestBody;
-  await page.route('https://api.soundoftext.com/sounds', async (route) => {
-    requestBody = route.request().postDataJSON();
-    await route.fulfill({ status: 503, body: 'Unavailable' });
-  });
-  await page.goto('/foundation/');
-  await page.getByText('Phase 1 — Build Sentences', { exact: true }).click();
-  await page.locator('.foundation-module').first().locator('summary').click();
-  await page.getByRole('link', { name: /Lesson 1.*Một câu hoàn chỉnh/ }).click();
-  const dialog = page.locator('.course-reading');
-  const expectedText = 'Tom works every day.';
-  await dialog.getByRole('button', { name: `Nghe: ${expectedText}` }).click();
-  await expect(dialog.getByRole('alert').first()).toContainText('503');
-  expect(requestBody).toEqual({
-    engine: 'Google',
-    data: { text: expectedText, voice: 'en-US' },
-  });
-});
-
 test('Module 1 lists all lessons and opens the checkpoint', async ({ page }) => {
   await page.goto('/foundation/');
   await page.getByText('Phase 1 — Build Sentences', { exact: true }).click();
@@ -170,12 +150,12 @@ test('Module 1 lists all lessons and opens the checkpoint', async ({ page }) => 
   await cards.nth(1).click();
   let dialog = page.locator('.course-reading');
   await expect(dialog.locator('.lesson-deck').first()).toBeVisible();
-  await expect(dialog.getByRole('button', { name: /Nghe:/ }).first()).toBeVisible();
+  await expect(dialog.getByRole('button', { name: /Nghe:/ })).toHaveCount(0);
   await dialog.getByRole('button', { name: '← Danh sách bài học' }).click();
   await cards.nth(10).click();
   dialog = page.locator('.course-reading');
   await expect(dialog.locator('.lesson-deck').first()).toBeVisible();
-  await expect(dialog.getByRole('button', { name: /Nghe:/ }).first()).toBeVisible();
+  await expect(dialog.getByRole('button', { name: /Nghe:/ })).toHaveCount(0);
 });
 
 test('Foundation quiz starts fresh on reopen while manual completion persists', async ({
@@ -353,27 +333,6 @@ test('last typing answer returns focus to quiz after Enter and A navigates back'
   await expect(deck.locator('h3')).toContainText('8 / 9');
 });
 
-test('audio does not show loading or playing messages', async ({ page }) => {
-  let release;
-  const pending = new Promise((resolve) => {
-    release = resolve;
-  });
-  await page.route('https://api.soundoftext.com/sounds', async (route) => {
-    await pending;
-    await route.fulfill({ status: 503, body: 'Unavailable' });
-  });
-  await page.goto('/foundation/');
-  await page.getByText('Phase 1 — Build Sentences', { exact: true }).click();
-  await page.locator('.foundation-module').first().locator('summary').click();
-  await page.getByRole('link', { name: /Lesson 1.*Một câu hoàn chỉnh/ }).click();
-  const dialog = page.locator('.course-reading');
-  await dialog.getByRole('button', { name: /^Nghe: Tom works every day/ }).click();
-  await expect(dialog.getByText('Đang tạo audio…')).toHaveCount(0);
-  await expect(dialog.getByText('♫ Đang phát')).toHaveCount(0);
-  release();
-  await expect(dialog.getByRole('alert').first()).toContainText('503');
-});
-
 test('Module 2 lessons open and completion stays within its module', async ({ page }) => {
   await page.goto('/foundation/');
   await page.getByText('Phase 1 — Build Sentences', { exact: true }).click();
@@ -387,7 +346,7 @@ test('Module 2 lessons open and completion stays within its module', async ({ pa
   await second.first().click();
   const dialog = page.locator('.course-reading');
   await expect(dialog.locator('.lesson-deck').first()).toBeVisible();
-  await expect(dialog.getByRole('button', { name: /^Nghe: She reads a book/ })).toBeVisible();
+  await expect(dialog.getByRole('button', { name: /^Nghe:/ })).toHaveCount(0);
   await dialog.getByRole('button', { name: 'Đánh dấu hoàn thành', exact: true }).click();
   await expect(
     dialog.getByRole('button', { name: 'Đánh dấu hoàn thành', exact: true }),
@@ -423,7 +382,7 @@ test('Phase 1 and Phase 2 show all ten modules and open lessons', async ({ page 
   }
 });
 
-test('phase checkpoints include integrated reading listening speaking and writing self-assessment', async ({
+test('phase checkpoints include integrated reading speaking and writing self-assessment', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
@@ -447,13 +406,9 @@ test('phase checkpoints include integrated reading listening speaking and writin
     await expect(
       dialog.getByRole('heading', { name: /Tiêu chí tự đánh giá Phase/ }).first(),
     ).toBeAttached();
-    for (const skill of ['Đọc:', 'Nghe:', 'Viết:', 'Nói:'])
+    for (const skill of ['Đọc:', 'Viết:', 'Nói:'])
       await expect(dialog.getByText(skill, { exact: true })).toBeAttached();
-    await expect(dialog.getByRole('button', { name: /^Nghe:/ }).last()).toBeAttached();
-    const transcript = dialog.locator('details').filter({ hasText: 'Mở đoạn văn' });
-    await expect(transcript).not.toHaveAttribute('open', '');
-    await transcript.locator('summary').click();
-    await expect(transcript).toHaveAttribute('open', '');
+    await expect(dialog.getByRole('button', { name: /^Nghe:/ })).toHaveCount(0);
     await dialog.getByRole('button', { name: '← Danh sách bài học' }).click();
   }
 });

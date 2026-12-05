@@ -220,13 +220,3 @@ m21l2q10 | single_choice | Crowded gần nghĩa nhất với đáp án nào? | E
 m21l2q11 | single_choice | Chi tiết nào giúp đoán nghĩa crowded? | It was Saturday. | There were many people. | They went shopping. | It was afternoon. | 2 | Many people là dấu hiệu trực tiếp nhất.
 m21l2q12 | single_choice | Khi gặp một từ mới, bước phù hợp đầu tiên là gì? | Dừng toàn bộ bài đọc | Đoán ngẫu nhiên | Đọc thông tin xung quanh | Bỏ cả đoạn | 3 | Ngữ cảnh xung quanh thường cung cấp dấu hiệu về nghĩa.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Emma has a new job. Emma works at a hotel. Emma likes the job.`
-- `audio:en|Emma has a new job. She works at a hotel. She likes it.`
-- `audio:en|David bought a new laptop yesterday. He needs it for work.`

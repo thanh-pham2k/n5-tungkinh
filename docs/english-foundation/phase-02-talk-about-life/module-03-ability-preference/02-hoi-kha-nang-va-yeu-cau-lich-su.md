@@ -10,8 +10,6 @@ Nắm vững và vận dụng **hỏi khả năng và yêu cầu lịch sự** t
 
 ### Hỏi khả năng và yêu cầu lịch sự
 
-
-
 ### 1. Câu hỏi Yes/No về khả năng
 
 Để hỏi ai đó có thể làm được việc gì hay không, ta đảo *Can* lên trước chủ ngữ:
@@ -56,11 +54,3 @@ p2-m3-l1-extra-request-08 | typing | Gõ câu từ các cụm đã xáo: you / C
 p2-m3-l1-extra-request-09 | typing | Gõ câu từ các cụm đã xáo: Can / I / sit here | Can I sit here? | Can I...? dùng để xin phép.
 p2-m3-l1-extra-request-10 | typing | Gõ câu từ các cụm đã xáo: your parents / Can / swim | Can your parents swim? | Can + chủ ngữ + V1 dùng để hỏi khả năng.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Can your brother play football?`
-- `audio:en|Could you help me, please?`
-- `audio:en|Can I sit here?`

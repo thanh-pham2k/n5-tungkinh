@@ -10,8 +10,6 @@ Nắm vững và vận dụng **câu hỏi wh- với who, when và why** trong c
 
 ### Câu hỏi Wh- với Who, When và Why
 
-
-
 ### Ý nghĩa và mục đích sử dụng
 
 | Từ để hỏi | Mục đích | Câu hỏi mẫu | Câu trả lời thường gặp |
@@ -51,11 +49,3 @@ p2-m1-l2-extra-wwy-08 | typing | Gõ câu từ các từ đã xáo: call / Who /
 p2-m1-l2-extra-wwy-09 | typing | Gõ câu từ các từ đã xáo: she / When / finish work / does | When does she finish work? | Does + she + finish nguyên mẫu.
 p2-m1-l2-extra-wwy-10 | typing | Gõ câu từ các từ đã xáo: he / Why / tired / is | Why is he tired? | Với to be, đảo is lên trước chủ ngữ he.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Who works in this office?`
-- `audio:en|When is the meeting?`
-- `audio:en|Why are you late?`

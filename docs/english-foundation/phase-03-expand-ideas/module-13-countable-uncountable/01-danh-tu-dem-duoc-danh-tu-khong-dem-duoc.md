@@ -54,12 +54,12 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I have apple.`  
+❌ `I have apple.`
 ✅ `I have an apple.`
 
 Danh từ đếm được số ít thường cần `a/an` hoặc từ xác định khác.
 
-❌ `I have two apple.`  
+❌ `I have two apple.`
 ✅ `I have two apples.`
 
 Sau số lượng lớn hơn một, dùng danh từ số nhiều.
@@ -135,14 +135,14 @@ So sánh:
 
 ### Lỗi thường gặp
 
-❌ `I need a water.`  
+❌ `I need a water.`
 ✅ `I need some water.`
 
 Hoặc:
 
 ✅ `I need a bottle of water.`
 
-❌ `We need two rices.`  
+❌ `We need two rices.`
 ✅ `We need some rice.`
 
 ### Luyện tập
@@ -156,13 +156,3 @@ noun-12 | single_choice | Cụm nào đúng? | a cup of coffee | a coffee of cup
 noun-13 | word_order | Sắp xếp thành câu đúng. | some water / need / I | I need some water. | Water không đếm được và có thể đi với some.
 noun-14 | typing | Gõ câu từ các từ đã xáo: two bottles of water / buy / We | We buy two bottles of water. | Bottles là đơn vị đếm được của water.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a banana.`
-- `audio:en|She eats an apple every morning.`
-- `audio:en|There is a chair in my room.`

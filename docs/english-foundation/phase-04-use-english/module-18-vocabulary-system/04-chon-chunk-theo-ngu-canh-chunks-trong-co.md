@@ -107,13 +107,3 @@ m18l2q11 | word_order | Sắp xếp thành câu hoàn chỉnh. | at 8 / work / I
 m18l2q12 | typing | Gõ câu từ các từ đã xáo: after lunch / a break / we take | We take a break after lunch. | Take a break là chunk chính của câu.
 m18l2q13 | typing | Gõ câu từ các từ đã xáo: at 5 / work / I finish | I finish work at 5. | Finish work có nghĩa là kết thúc công việc.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I start work at 8.`
-- `audio:en|I feel sick today.`
-- `audio:en|I'm looking for a jacket.`

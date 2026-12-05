@@ -177,13 +177,3 @@ m21l1q23 | single_choice | Nina thường làm gì sau giờ làm? | Goes shoppi
 m21l1q24 | single_choice | Nina đi hiking bao lâu một lần? | Every day | Every weekend | Once or twice a month | Once a year | 3 | Đây là tần suất được nêu trực tiếp trong đoạn.
 m21l1q25 | single_choice | Tại sao Nina thích ở ngoài trời? | It helps her relax. | It helps her work. | Her office is outside. | She doesn't like her home. | 1 | Câu cuối nói Being outdoors helps her relax.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Maria's healthier eating habits.`
-- `audio:en|What time does the store close?`
-- `audio:en|Why does Amy take the train?`

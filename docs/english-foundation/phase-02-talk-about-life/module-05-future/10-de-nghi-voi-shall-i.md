@@ -54,11 +54,3 @@ p2-m5-l2-shall-i-extra-3 | word_order | Sắp xếp câu hỏi đề nghị giú
 p2-m5-l2-shall-i-extra-4 | word_order | Sắp xếp câu hỏi đề nghị lấy nước. | some water / get you / Shall / I | Shall I get you some water? | Shall I dùng để hỏi xem người nghe có muốn được giúp không.
 p2-m5-l2-shall-i-extra-5 | typing | Gõ câu từ các từ đã xáo: the door / close / I / Shall | Shall I close the door? | Shall I + close dùng để đề nghị đóng cửa.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Shall I open the window?`
-- `audio:en|Shall I make some tea?`
-- `audio:en|Shall I carry your bag?`

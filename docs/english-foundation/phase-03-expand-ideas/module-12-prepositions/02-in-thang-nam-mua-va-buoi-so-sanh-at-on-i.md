@@ -27,12 +27,12 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `My birthday is on July.`  
+❌ `My birthday is on July.`
 ✅ `My birthday is in July.`
 
 Với **tháng**, dùng `in`.
 
-❌ `I exercise at the evening.`  
+❌ `I exercise at the evening.`
 ✅ `I exercise in the evening.`
 
 Nhưng:
@@ -99,13 +99,3 @@ tp-25 | single_choice | Chọn câu đúng. | I study in the evening. | I study 
 tp-26 | word_order | Sắp xếp thành câu đúng. | at 9:00 / on Monday / The class / starts | The class starts at 9:00 on Monday. | Dùng at với giờ và on với ngày.
 tp-27 | typing | Gõ câu từ các từ đã xáo: in July / starts / The course | The course starts in July. | Dùng in với tháng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My birthday is in June.`
-- `audio:en|She started this job in 2026.`
-- `audio:en|We travel more in summer.`

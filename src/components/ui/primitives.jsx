@@ -1,9 +1,26 @@
 'use client';
 import { useEffect, useId, useRef, useState } from 'react';
 import { readCatalog } from '../../services/study-library-client';
-export function Button({ variant = 'secondary', className = '', children, ...props }) {
+import { KotobaCatIllustration } from './cozy-illustrations';
+export function Button({
+  variant = 'secondary',
+  size = 'md',
+  shape = 'rounded',
+  className = '',
+  children,
+  ...props
+}) {
+  const classes = [
+    'button',
+    `button-${variant}`,
+    size !== 'md' ? `button-${size}` : '',
+    shape !== 'rounded' ? `button-${shape}` : '',
+    className,
+  ]
+    .filter(Boolean)
+    .join(' ');
   return (
-    <button type="button" className={`button button-${variant} ${className}`} {...props}>
+    <button type="button" className={classes} {...props}>
       {children}
     </button>
   );
@@ -29,7 +46,7 @@ export function Dialog({ open, onClose, title, children, footer, wide = false })
     >
       <header className="dialog-header">
         <h2 id={titleId}>{title}</h2>
-        <Button onClick={onClose} aria-label="Đóng">
+        <Button shape="icon" onClick={onClose} aria-label="Đóng">
           ×
         </Button>
       </header>
@@ -48,9 +65,9 @@ export function Status({ children, error = false }) {
 export function EmptyState({ title = 'Một bộ bài, một bước tiến.', children }) {
   return (
     <div className="empty-state">
-      <span className="empty-mark" aria-hidden="true">
-        ✳
-      </span>
+      <div className="empty-illustration" aria-hidden="true">
+        <KotobaCatIllustration />
+      </div>
       <h2>{title}</h2>
       <p>{children || 'Chọn bài có sẵn hoặc nhập CSV của bạn để bắt đầu học.'}</p>
     </div>

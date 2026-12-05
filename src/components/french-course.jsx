@@ -167,9 +167,7 @@ export default function FrenchCourse({ onLogout, embedded = false }) {
         {error && (
           <>
             <Status error>{error}</Status>
-            <button className="button" onClick={load}>
-              Thử lại
-            </button>
+            <Button onClick={load}>Thử lại</Button>
           </>
         )}
 

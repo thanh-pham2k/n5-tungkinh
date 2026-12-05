@@ -74,11 +74,3 @@ p1-m04-compare-typing-02 | typing | Gõ câu từ các từ đã xáo: coffee / 
 p1-m04-review2-mcq-04 | single_choice | Chọn câu đúng. | He doesn't works here. | He doesn't work here. | He don't works here. | He isn't work here. | 2 | He dùng doesn't và động từ chính giữ nguyên mẫu work.
 p1-m04-review2-mcq-05 | single_choice | Điền “___ your friends play football?” | Does | Do | Are | Is | 2 | Your friends là số nhiều nên dùng Do.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Are you tired?`
-- `audio:en|Is she busy?`
-- `audio:en|She isn't busy.`

@@ -697,12 +697,12 @@ export default function MarkdownWorkspace({
           </div>
           <div className="dialog-footer">
             <Button id="lesson-editor-clear">Xóa nội dung</Button>
-            <button className="button" value="cancel" type="submit">
+            <Button value="cancel" type="submit">
               Hủy
-            </button>
-            <button className="button button-primary" value="apply" type="submit">
+            </Button>
+            <Button variant="primary" value="apply" type="submit">
               Xem preview
-            </button>
+            </Button>
           </div>
         </form>
       </dialog>

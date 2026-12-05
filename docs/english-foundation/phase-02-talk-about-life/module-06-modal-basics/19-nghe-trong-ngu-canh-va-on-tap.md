@@ -6,51 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|Anna: Excuse me. May I come in? Manager: Of course. Anna: I might be late tomorrow because I have a doctor's appointment. Manager: That's fine, but you have to call the office if you're going to be late. Anna: Okay. Should I call you directly? Manager: Yes, please. You can call me. Anna: Could you give me your phone number? Manager: Sure. And don't worry. You don't have to come early tomorrow.`
-
-```quiz-deck
-p2-m6-l2-listen-1 | single_choice | Anna nói May I come in? để làm gì? | Đưa lời khuyên | Xin phép vào phòng | Nói về khả năng | Đưa ra điều cấm | 2 | May I...? được dùng để xin phép lịch sự.
-p2-m6-l2-listen-2 | single_choice | Điều gì có thể xảy ra với Anna vào ngày mai? | Cô ấy có thể đến muộn. | Cô ấy chắc chắn nghỉ việc. | Cô ấy phải nghỉ cả ngày. | Cô ấy không được đi làm. | 1 | Anna nói I might be late tomorrow.
-p2-m6-l2-listen-3 | single_choice | Anna phải làm gì nếu cô ấy đến muộn? | Buy a new phone | Call the office | Stay at home | Call a doctor again | 2 | Manager nói Anna has to call the office nếu cô ấy đến muộn.
-p2-m6-l2-listen-4 | single_choice | Should I call you directly? có chức năng gì? | Hỏi lời khuyên | Cấm một hành động | Nói khả năng | Nói về quá khứ | 1 | Should I...? có thể dùng để hỏi mình nên làm gì.
-p2-m6-l2-listen-5 | single_choice | Anna dùng Could you...? để làm gì? | Xin nghỉ việc | Đưa lời khuyên | Nhờ manager cung cấp số điện thoại | Nói rằng manager có thể đến muộn | 3 | Could you give me...? là lời nhờ lịch sự.
-p2-m6-l2-listen-6 | single_choice | Anna có bắt buộc phải đến sớm ngày mai không? | Có | Không | Chỉ khi trời mưa | Không có thông tin | 2 | You don't have to come early nghĩa là việc đến sớm không bắt buộc.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna: Excuse me. May I come in?
-
-Manager: Of course.
-
-Anna: I might be late tomorrow because I have a doctor's appointment.
-
-Manager: That's fine, but you have to call the office if you're going to be late.
-
-Anna: Okay. Should I call you directly?
-
-Manager: Yes, please. You can call me.
-
-Anna: Could you give me your phone number?
-
-Manager: Sure. And don't worry. You don't have to come early tomorrow.
-
-</details>
-
----
-
-### Luyện tập bổ sung
-
-```quiz-deck
-p2-m6-l2-listen-extra-1 | single_choice | Vì sao Anna có thể đến muộn ngày mai? | Vì cô ấy có lịch hẹn với bác sĩ | Vì cô ấy phải đi mua sắm | Vì cô ấy muốn nghỉ việc | Vì cô ấy phải đi du lịch | 1 | Anna nói cô ấy có doctor's appointment.
-p2-m6-l2-listen-extra-2 | single_choice | Manager phản ứng thế nào khi Anna nói có thể đến muộn? | Cấm Anna đi làm | Chấp nhận nhưng yêu cầu báo cho văn phòng | Yêu cầu Anna nghỉ cả ngày | Yêu cầu Anna đến sớm hơn | 2 | Manager chấp nhận nhưng yêu cầu gọi văn phòng nếu đến muộn.
-p2-m6-l2-listen-extra-3 | single_choice | Câu You can call me của manager thể hiện điều gì? | Một lệnh cấm | Một dự đoán chưa chắc chắn | Sự cho phép | Một lời khuyên không nên làm | 3 | Can trong ngữ cảnh này thể hiện sự cho phép gọi trực tiếp.
-p2-m6-l2-listen-extra-4 | single_choice | Câu You don't have to come early tomorrow có nghĩa gì? | Anna bị cấm đến sớm | Anna phải đến đúng 7 giờ | Anna nên nghỉ việc | Anna không bắt buộc phải đến sớm | 4 | Don't have to diễn tả việc đến sớm không bắt buộc.
-```
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

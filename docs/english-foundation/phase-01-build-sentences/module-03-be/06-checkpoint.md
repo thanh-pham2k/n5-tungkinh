@@ -164,29 +164,6 @@ p1-cp-be-typing-05 | typing | Gõ câu từ các từ đã xáo: busy / yesterda
 
 ---
 
-## 3. Nghe và đọc
-
-`audio:en|Hi, I'm Anna. I'm a student. I'm at home now. My brother Tom is not at home. He is at school. Are my parents at home? No, they aren't. They are at work. Yesterday was different. Tom and I were at home. We were tired, but we were happy.`
-
-```quiz-deck
-p1-cp-be-listen-01 | single_choice | Anna là gì? | A teacher | A student | A doctor | An engineer | 2 | Anna nói “I'm a student.”
-p1-cp-be-listen-02 | single_choice | Anna đang ở đâu? | At work | At school | At home | At a shop | 3 | Anna nói “I'm at home now.”
-p1-cp-be-listen-03 | single_choice | Tom có ở nhà bây giờ không? | Có | Không | Không có thông tin | Chỉ buổi sáng | 2 | Anna nói “Tom is not at home.”
-p1-cp-be-listen-04 | single_choice | Bố mẹ Anna đang ở đâu? | At home | At school | At work | At a hospital | 3 | Anna nói “They are at work.”
-p1-cp-be-listen-05 | single_choice | Tom và Anna ở đâu hôm qua? | At home | At school | At work | At a shop | 1 | Anna nói “Tom and I were at home.”
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Anna. I'm a student. I'm at home now. My brother Tom is not at home. He is at school. Are my parents at home? No, they aren't. They are at work. Yesterday was different. Tom and I were at home. We were tired, but we were happy.
-
-→ Xin chào, tôi là Anna. Tôi là học sinh. Bây giờ tôi ở nhà. Anh hoặc em trai tôi, Tom, không ở nhà. Anh ấy ở trường. Bố mẹ tôi có ở nhà không? Không. Họ đang ở chỗ làm. Hôm qua thì khác. Tom và tôi ở nhà. Chúng tôi mệt nhưng vui.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

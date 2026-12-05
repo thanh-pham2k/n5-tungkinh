@@ -24,13 +24,13 @@ Hai junction `.agents/skills` và `.agents/blueprint` được bỏ qua bởi Gi
 
 ## Phong cách UI riêng của dự án
 
-- UI theo phong cách **Neobrutalism**, tham chiếu https://neobrutalism.com/, theo quyết định của chủ dự án ngày 2026-10-24.
+- UI theo phong cách **Kotoba Cozy Design System** (**Japanese Cozy Minimalism + Kawaii UI Design**), cập nhật ngày 2026-12-05 (thay Neobrutalism).
 - Trước khi thiết kế, sửa hoặc review UI, đọc [định hướng UI dự án](docs/ui-direction.md) cùng skill UI. Định hướng này đã được triển khai và tiếp tục áp dụng cho các lần cập nhật sau.
-- Chủ dự án đã chọn Next.js + Neobrutalism ngày 2026-10-24, thay phần Ant Design của UI-01. Đọc [quyết định dự án](docs/project-decisions.md); các rule còn lại giữ nguyên phạm vi áp dụng.
+- Chủ dự án đã chọn Next.js + **Kotoba Cozy Design System** (thay phần Ant Design của UI-01). Đọc [quyết định dự án](docs/project-decisions.md); các rule còn lại giữ nguyên phạm vi áp dụng.
 
 ## Điểm riêng phải giữ khi cập nhật dự án
 
-- Đây là lựa chọn riêng của dự án đích, ưu tiên hơn phần blueprint tương ứng: **Next.js App Router + React + Neobrutalism**. Không tự đưa Ant Design trở lại hoặc thêm thư viện UI khác theo stack mặc định của blueprint. Phiên bản thực tế lấy từ package.json và package-lock.json.
+- Đây là lựa chọn riêng của dự án đích, ưu tiên hơn phần blueprint tương ứng: **Next.js App Router + React + Kotoba Cozy Design System**. Không tự đưa Ant Design trở lại hoặc thêm thư viện UI khác theo stack mặc định của blueprint. Phiên bản thực tế lấy từ package.json và package-lock.json.
 - Thiết kế **mobile first**, ưu tiên 360–430px: hạn chế khung lồng nhau, badge và điều khiển cùng xuất hiện; mỗi bước học có một hành động chính. Giữ zoom, focus bàn phím, vùng bấm tối thiểu 44px và bố cục không bị thanh cố định che khi nhập liệu.
 - Dùng token tại src/styles/tokens.css và component chung tại src/components/ui/. Tái sử dụng phần có nhu cầu chung thực tế; giữ component theo tính năng, tránh một generic component có quá nhiều cờ.
 - Phạm vi giữ lại: Instant Vocab, Vocab Review, Word Order, Typing Review, Sentence Structures, Speaking Questions, Writing Review, Multiple Choice và Markdown & Quiz. **Không khôi phục Kana, thư viện Kanji riêng, Final Review MCQ hoặc Audio Looper** nếu chưa có yêu cầu mới. Giữ Furigana/Kanji trong nội dung học.

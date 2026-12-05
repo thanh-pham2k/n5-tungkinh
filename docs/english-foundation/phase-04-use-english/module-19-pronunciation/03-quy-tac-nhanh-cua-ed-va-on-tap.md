@@ -34,12 +34,6 @@ play → played → /d/
 want → wanted → /ɪd/
 ```
 
-### Nghe đối chiếu
-
-`audio:en|worked, played, wanted.`
-
-`audio:en|washed, cleaned, needed.`
-
 ### Luyện tập
 
 ```quiz-deck
@@ -47,36 +41,6 @@ m19l1q39 | single_choice | Worked, played, wanted có cách đọc đuôi theo t
 m19l1q40 | single_choice | Washed, cleaned, needed có cách đọc đuôi theo thứ tự nào? | /d/, /t/, /ɪd/ | /t/, /d/, /ɪd/ | /ɪd/, /t/, /d/ | /t/, /ɪd/, /d/ | 2 | Washed là /t/, cleaned là /d/, needed là /ɪd/.
 m19l1q41 | single_choice | Khi nào -ed tạo thêm một âm tiết? | Sau mọi nguyên âm | Sau /t/ hoặc /d/ | Sau mọi âm vô thanh | Trong mọi động từ quá khứ | 2 | Sau /t/ hoặc /d/, -ed được đọc là /ɪd/ và tạo thêm một âm tiết.
 ```
-
----
-
----
-
-## Nghe: nhận biết đuôi từ trong câu
-
-Nghe đoạn sau hai lần.
-
-Lần đầu, tập trung vào nội dung.
-
-Lần hai, chú ý các từ có **-s/-es** và **-ed**.
-
-`audio:en|Anna works in an office. She starts work at eight and usually drinks coffee in the morning. Yesterday, she worked from home. She called two clients, watched a short video, and finished work at five.`
-
-```quiz-deck
-m19l1q42 | single_choice | Anna thường làm việc ở đâu? | In a hotel | In an office | In a hospital | In a shop | 2 | Đoạn nghe bắt đầu bằng Anna works in an office.
-m19l1q43 | single_choice | Anna thường uống gì vào buổi sáng? | Tea | Water | Juice | Coffee | 4 | Đoạn nghe nói she usually drinks coffee.
-m19l1q44 | single_choice | Hôm qua Anna làm việc ở đâu? | From home | At a hotel | At a cafe | At a station | 1 | Người nói nói yesterday, she worked from home.
-m19l1q45 | single_choice | Từ nào trong đoạn nghe có -ed đọc là /t/? | called | worked | finished | started | 2 | Worked kết thúc bằng /k/ trước -ed nên đuôi đọc là /t/.
-m19l1q46 | single_choice | Từ nào trong đoạn nghe có -ed đọc là /d/? | called | watched | worked | finished | 1 | Call kết thúc bằng âm hữu thanh nên called có đuôi /d/.
-m19l1q47 | single_choice | Từ starts có đuôi -s được đọc thế nào? | /z/ | /ɪz/ | /s/ | /ɪd/ | 3 | Start kết thúc bằng /t/ nên -s đọc là /s/.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna works in an office. She starts work at eight and usually drinks coffee in the morning. Yesterday, she worked from home. She called two clients, watched a short video, and finished work at five.
-
-</details>
 
 ---
 
@@ -111,18 +75,6 @@ needed → /ɪd/
 ```
 
 Sau đó đọc các câu:
-
-`audio:en|She works every day.`
-
-`audio:en|My brother lives near here.`
-
-`audio:en|He watches TV after dinner.`
-
-`audio:en|I worked at home yesterday.`
-
-`audio:en|We played tennis last weekend.`
-
-`audio:en|I started work at eight.`
 
 ### Tự đối chiếu
 
@@ -159,5 +111,3 @@ m19l1q60 | typing | Gõ câu từ các từ đã xáo: near here / my friend / l
 m19l1q61 | typing | Gõ câu từ các từ đã xáo: last night / dinner / she cooked | She cooked dinner last night. | Cooked có đuôi -ed đọc là /t/.
 m19l1q62 | typing | Gõ câu từ các từ đã xáo: at 9 / the meeting / started | The meeting started at 9. | Started có đuôi -ed đọc là /ɪd/.
 ```
-
----

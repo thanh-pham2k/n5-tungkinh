@@ -130,13 +130,3 @@ m2-l2-sub-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | Engli
 m2-l2-sub-typing-01 | typing | Gõ câu từ các từ đã xáo: a new computer / is / It | It is a new computer. | It là đại từ chủ ngữ chỉ một đồ vật.
 m2-l2-sub-typing-02 | typing | Gõ câu từ các từ đã xáo: every day / study / We | We study every day. | We là đại từ chủ ngữ chỉ nhóm có người nói.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Lan is a teacher. Lan is kind.`
-- `audio:en|Lan is a teacher. She is kind.`
-- `audio:en|I know Lan. I see Lan every day.`

@@ -10,8 +10,6 @@ Nắm vững và vận dụng **câu phủ định và nghi vấn** trong câu t
 
 ### Câu phủ định và nghi vấn
 
-
-
 ### 1. Thể phủ định (Negative)
 
 Thêm **not** vào ngay sau động từ to be:
@@ -54,11 +52,3 @@ p2-m2-l1-extra-question-08 | typing | Gõ câu từ các cụm đã xáo: we / A
 p2-m2-l1-extra-question-09 | typing | Gõ câu từ các cụm đã xáo: doing / What / they / are | What are they doing? | What + are + they + doing hỏi về hành động đang diễn ra.
 p2-m2-l1-extra-question-10 | typing | Gõ câu từ các cụm đã xáo: watching TV / aren't / We | We aren't watching TV. | We aren't + V-ing diễn tả phủ định.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My father isn't working today.`
-- `audio:en|Are your friends playing football?`
-- `audio:en|What is she reading?`

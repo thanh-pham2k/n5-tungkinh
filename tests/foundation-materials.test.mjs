@@ -67,23 +67,21 @@ function verifyLessons(lessons, expectedCount) {
         quiz.id,
       );
     }
-    if (!lesson.id.includes('checkpoint')) {
-      assert.match(lesson.source, /`audio:en\|[^`]+`/, lesson.id);
-    }
+    assert.doesNotMatch(lesson.source, /`audio:[^`]+`/i, lesson.id);
   }
 }
 
-test('Foundation Phase 1 lessons contain valid ordered quizzes and listening prompts', async () => {
+test('Foundation Phase 1 lessons contain valid ordered quizzes and no audio prompts', async () => {
   const lessons = await loadFoundationCatalog();
   verifyLessons(lessons, 56);
 });
 
-test('Foundation Phase 2 lessons contain valid ordered quizzes and listening prompts', async () => {
+test('Foundation Phase 2 lessons contain valid ordered quizzes and no audio prompts', async () => {
   const lessons = await loadPhase2Catalog();
   verifyLessons(lessons, 68);
 });
 
-test('Foundation Phase 3 lessons contain valid ordered quizzes and listening prompts', async () => {
+test('Foundation Phase 3 lessons contain valid ordered quizzes and no audio prompts', async () => {
   const lessons = await loadPhase3Catalog();
   assert.equal(lessons.length, 75);
   for (const lesson of lessons) {
@@ -93,15 +91,13 @@ test('Foundation Phase 3 lessons contain valid ordered quizzes and listening pro
       [],
       lesson.id,
     );
-    if (!lesson.id.includes('checkpoint')) {
-      assert.match(lesson.source, /`audio:en\|[^`]+`/, lesson.id);
-    }
+    assert.doesNotMatch(lesson.source, /`audio:[^`]+`/i, lesson.id);
   }
 });
 
-test('Foundation Phase 4 lessons contain valid ordered quizzes and listening prompts', async () => {
+test('Foundation Phase 4 lessons contain valid ordered quizzes and no audio prompts', async () => {
   const lessons = await loadPhase4Catalog();
-  assert.equal(lessons.length, 63);
+  assert.equal(lessons.length, 59);
   for (const lesson of lessons) {
     const blocks = parser.parse(lesson.source);
     assert.deepEqual(
@@ -109,9 +105,7 @@ test('Foundation Phase 4 lessons contain valid ordered quizzes and listening pro
       [],
       lesson.id,
     );
-    if (!lesson.id.includes('checkpoint')) {
-      assert.match(lesson.source, /`audio:en\|[^`]+`/, lesson.id);
-    }
+    assert.doesNotMatch(lesson.source, /`audio:[^`]+`/i, lesson.id);
   }
 });
 
@@ -128,13 +122,12 @@ test('all quiz IDs across foundation catalog are globally unique', async () => {
   assert.equal(new Set(allQuizIds).size, allQuizIds.length);
 });
 
-test('Each phase has a self-assessment across reading listening speaking and writing', async () => {
+test('Each phase has a self-assessment across reading speaking and writing', async () => {
   const one = (await loadFoundationCatalog()).find((item) => item.id === 'm4-checkpoint');
   const two = (await loadPhase2Catalog()).find((item) => item.id === 'p2-m6-checkpoint');
   for (const lesson of [one, two]) {
-    for (const section of ['**Đọc:**', '**Nghe:**', '**Viết:**', '**Nói:**'])
+    for (const section of ['**Đọc:**', '**Viết:**', '**Nói:**'])
       assert.ok(lesson.source.includes(section), `${lesson.id}: ${section}`);
-    assert.match(lesson.source, /<details>/);
   }
 });
 
@@ -164,16 +157,7 @@ test('everyday language targets have both instruction and an exercise', async ()
   }
 });
 
-test('phase listening self-assessments present audio before the hidden transcript', async () => {
-  const lessons = [...(await loadFoundationCatalog()), ...(await loadPhase2Catalog())];
-  for (const id of ['m4-checkpoint', 'p2-m6-checkpoint']) {
-    const source = lessons.find((item) => item.id === id).source;
-    const section = source.split('### Nghe, rồi đọc')[1].split('### Nói và viết')[0];
-    assert.match(section, /`audio:en\|[^`]+`[\s\S]*<details>\s*<summary>Mở đoạn văn<\/summary>/);
-  }
-});
-
-test('all Phase 1 split lessons focus on one unit with objective, practice deck and audio', async () => {
+test('all Phase 1 split lessons focus on one unit with objective and practice deck', async () => {
   const lessons = await loadFoundationCatalog();
   const units = lessons.filter((item) => !item.id.includes('checkpoint'));
   assert.equal(units.length, 52);

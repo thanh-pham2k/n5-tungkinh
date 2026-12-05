@@ -27,13 +27,3 @@ p2-m5-l1-typing-1 | typing | Gõ câu từ các từ đã xáo: the phone / answ
 p2-m5-l2-typing-1 | typing | Gõ câu từ các từ đã xáo: rain / It / is going to / soon | It is going to rain soon. | It + is going to rain + soon.
 p2-m5-l3-typing-1 | typing | Gõ câu từ các từ đã xáo: carry / I'll / your bag | I'll carry your bag. | I'll + carry + your bag.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I will call you later.`
-
-`audio:en|I am going to buy a new computer.`
-
-`audio:en|I will help you with your homework.`

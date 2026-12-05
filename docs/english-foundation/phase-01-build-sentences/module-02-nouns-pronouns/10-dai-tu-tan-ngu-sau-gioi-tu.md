@@ -61,11 +61,3 @@ m2-l2-prep-typing-02 | typing | Gõ câu từ các từ đã xáo: with her / wo
 m2-l2-review-mcq-01 | single_choice | Thay “Tom” trong “Tom works here.” bằng đại từ nào? | Him | He | Her | It | 2 | Tom là chủ ngữ nam số ít nên dùng He.
 m2-l2-review-mcq-02 | single_choice | Thay “Tom” trong “I know Tom.” bằng đại từ nào? | he | him | she | they | 2 | Tom là tân ngữ nên dùng him.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Listen to me.`
-- `audio:en|She works with him.`
-- `audio:en|This book is for her.`

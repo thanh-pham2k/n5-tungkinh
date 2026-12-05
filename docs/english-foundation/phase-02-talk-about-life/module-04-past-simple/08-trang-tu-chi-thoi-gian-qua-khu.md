@@ -10,8 +10,6 @@ Nắm vững và vận dụng **trạng từ chỉ thời gian quá khứ** tron
 
 ### Trạng từ chỉ thời gian quá khứ
 
-
-
 ### Các cụm từ chỉ thời gian quá khứ thông dụng
 
 | Cụm từ | Cách dùng | Ví dụ |
@@ -46,11 +44,3 @@ p2-m4-l4-u2-q08 | typing | Gõ câu từ các từ đã xáo: yesterday afternoo
 p2-m4-l4-u2-q09 | typing | Gõ câu từ các từ đã xáo: five minutes ago / arrived / The bus | The bus arrived five minutes ago. | Ago đứng sau khoảng thời gian five minutes.
 p2-m4-l4-u2-q10 | typing | Gõ câu từ các từ đã xáo: last year / She / started / learning English | She started learning English last year. | Last year diễn tả năm ngoái và thường đứng cuối câu.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|He bought a new laptop three days ago.`
-- `audio:en|Last weekend, we visited our grandparents.`
-- `audio:en|My family moved to Hanoi in 2019.`

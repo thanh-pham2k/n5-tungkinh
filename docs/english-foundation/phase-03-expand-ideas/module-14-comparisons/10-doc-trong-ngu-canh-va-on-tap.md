@@ -50,11 +50,11 @@ Có thể dùng:
 
 Ví dụ:
 
-> I am comparing three ways to travel.  
-> The bus is the cheapest.  
-> The taxi is the fastest.  
-> The train is more comfortable than the bus.  
-> The taxi is the most expensive.  
+> I am comparing three ways to travel.
+> The bus is the cheapest.
+> The taxi is the fastest.
+> The train is more comfortable than the bus.
+> The taxi is the most expensive.
 > For me, the train is the best choice because it is fast and comfortable.
 
 ### Tự đối chiếu phần nói
@@ -129,13 +129,3 @@ sup-69 | typing | Gõ câu từ các từ đã xáo: in the house / is the bigge
 sup-70 | typing | Gõ câu từ các từ đã xáo: in the city / is the most beautiful / This park | This park is the most beautiful in the city. | Beautiful tạo so sánh nhất với the most.
 sup-71 | typing | Gõ câu từ các từ đã xáo: of the four / is the worst / This hotel | This hotel is the worst of the four. | Bad có dạng so sánh nhất the worst.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am comparing three ways to travel.`
-- `audio:en|The bus is the cheapest.`
-- `audio:en|The taxi is the fastest.`

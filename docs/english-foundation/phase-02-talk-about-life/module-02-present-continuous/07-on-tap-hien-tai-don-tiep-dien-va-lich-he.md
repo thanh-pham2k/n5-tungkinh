@@ -22,11 +22,3 @@ p2-m2-l5-order-1 | word_order | Sắp xếp thành câu hoàn chỉnh. | meeting
 p2-m2-l4-typing-1 | typing | Gõ câu từ các từ đã xáo: water / wants / She / a cup of | She wants a cup of water. | She + wants + a cup of water (động từ want chia hiện tại đơn ngôi she).
 p2-m2-l5-typing-1 | typing | Gõ câu từ các từ đã xáo: are / football / We / playing / on Sunday | We are playing football on Sunday. | We + are playing + football + on Sunday.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I usually drink tea, but today I am drinking coffee.`
-
-`audio:en|I am meeting my friend tomorrow.`

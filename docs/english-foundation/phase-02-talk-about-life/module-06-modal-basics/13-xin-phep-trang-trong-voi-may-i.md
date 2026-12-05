@@ -66,11 +66,3 @@ p2-m6-l2-perm-extra-2 | single_choice | Trong cuộc họp, bạn muốn xin ph�
 p2-m6-l2-perm-extra-3 | word_order | Sắp xếp câu xin phép lịch sự. | your computer / use / May / I | May I use your computer? | May I + use dùng để xin phép sử dụng đồ vật.
 p2-m6-l2-perm-extra-4 | typing | Gõ câu từ các từ đã xáo: leave early / May / I / today | May I leave early today? | May I + V1 dùng để xin phép rời đi sớm.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|May I come in?`
-- `audio:en|May I ask a question?`
-- `audio:en|May I sit here?`

@@ -18,10 +18,10 @@ Ví dụ có ba chiếc túi:
 
 Ta có thể nói:
 
-`Bag A is the cheapest.`  
+`Bag A is the cheapest.`
 → Túi A rẻ nhất.
 
-`Bag C is the most expensive.`  
+`Bag C is the most expensive.`
 → Túi C đắt nhất.
 
 Cấu trúc cơ bản:
@@ -57,7 +57,6 @@ Hai đối tượng
 
 A is taller than B.
 
-
 Một đối tượng nổi bật trong nhóm
 → superlative
 
@@ -66,7 +65,7 @@ A is the tallest in the group.
 
 ### Lỗi thường gặp
 
-❌ `Tom is tallest in the class.`  
+❌ `Tom is tallest in the class.`
 ✅ `Tom is the tallest in the class.`
 
 So sánh nhất thường cần `the`.
@@ -121,7 +120,7 @@ Chỉ thêm `-st`.
 
 Ví dụ:
 
-`This is the largest room in the house.`  
+`This is the largest room in the house.`
 → Đây là căn phòng lớn nhất trong nhà.
 
 #### Một số tính từ ngắn: gấp đôi phụ âm cuối
@@ -131,7 +130,7 @@ Ví dụ:
 
 Ví dụ:
 
-`This is the biggest box.`  
+`This is the biggest box.`
 → Đây là chiếc hộp lớn nhất.
 
 #### Tính từ kết thúc bằng phụ âm + `y`
@@ -143,7 +142,7 @@ Ví dụ:
 
 Ví dụ:
 
-`This is the easiest exercise.`  
+`This is the easiest exercise.`
 → Đây là bài tập dễ nhất.
 
 ### So với bài trước
@@ -158,13 +157,13 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `big → the bigest`  
+❌ `big → the bigest`
 ✅ `big → the biggest`
 
-❌ `easy → the easyest`  
+❌ `easy → the easyest`
 ✅ `easy → the easiest`
 
-❌ `large → the largeest`  
+❌ `large → the largeest`
 ✅ `large → the largest`
 
 ### Luyện tập
@@ -179,13 +178,3 @@ sup-11 | word_order | Sắp xếp thành câu đúng. | in the house / is the bi
 sup-12 | word_order | Sắp xếp thành câu đúng. | in my family / is the oldest / My grandfather | My grandfather is the oldest in my family. | Old tạo dạng so sánh nhất the oldest.
 sup-13 | typing | Gõ câu từ các từ đã xáo: in the book / is the easiest / This exercise | This exercise is the easiest in the book. | Easy chuyển thành the easiest.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Tom is the tallest.`
-- `audio:en|This room is the biggest.`
-- `audio:en|This phone is the most expensive.`

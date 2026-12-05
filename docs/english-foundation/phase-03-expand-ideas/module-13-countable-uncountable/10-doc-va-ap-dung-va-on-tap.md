@@ -44,12 +44,12 @@ Bạn có thể dùng:
 
 Ví dụ:
 
-> I have a lot of rice at home.  
-> I don't have much milk.  
-> I have a few eggs in the fridge.  
-> There are a few apples on the table.  
-> I have a little coffee.  
-> I need some milk and eggs.  
+> I have a lot of rice at home.
+> I don't have much milk.
+> I have a few eggs in the fridge.
+> There are a few apples on the table.
+> I have a little coffee.
+> I need some milk and eggs.
 > I need two bottles of water too.
 
 ### Tự đối chiếu phần nói
@@ -117,13 +117,3 @@ qty-77 | typing | Gõ câu từ các từ đã xáo: a lot of water / every day 
 qty-78 | typing | Gõ câu từ các từ đã xáo: many eggs / in the fridge / There aren't | There aren't many eggs in the fridge. | Many dùng với danh từ đếm được số nhiều.
 qty-79 | typing | Gõ câu từ các từ đã xáo: much milk / at home / don't have / We | We don't have much milk at home. | Much dùng với danh từ không đếm được.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a lot of ...`
-- `audio:en|I don't have much ...`
-- `audio:en|I don't have many ...`

@@ -140,13 +140,3 @@ m24l1review14 | typing | Gõ câu từ các từ đã xáo: at ten / have a meet
 m24l1review15 | typing | Gõ câu từ các từ đã xáo: but / comfortable / my apartment is small / it is | My apartment is small, but it is comfortable. | But nối hai đặc điểm tương phản.
 m24l1review16 | typing | Gõ câu từ các từ đã xáo: this weekend / my family / I'm going to visit | I'm going to visit my family this weekend. | Câu diễn tả kế hoạch cuối tuần.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have breakfast at home every morning.`
-- `audio:en|She is reading an email now.`
-- `audio:en|I exercise after work because it helps me relax.`

@@ -65,12 +65,12 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `a lot apples`  
+❌ `a lot apples`
 ✅ `a lot of apples`
 
 Luôn nhớ `of`.
 
-❌ `a lot of apple`  
+❌ `a lot of apple`
 ✅ `a lot of apples`
 
 Nếu là danh từ đếm được, dùng dạng số nhiều.
@@ -135,12 +135,12 @@ three apples
 
 Ví dụ:
 
-`We have a few eggs.`  
+`We have a few eggs.`
 → Chúng ta có vài quả trứng.
 
 `few` không có `a` thường nhấn mạnh **rất ít, gần như không đủ**.
 
-`We have few eggs.`  
+`We have few eggs.`
 → Chúng ta có rất ít trứng.
 
 ### Luyện tập
@@ -154,13 +154,3 @@ qty-28 | word_order | Sắp xếp thành câu đúng. | a few oranges / bought /
 qty-29 | word_order | Sắp xếp thành câu đúng. | a few eggs / in the fridge / There are | There are a few eggs in the fridge. | Eggs đếm được nên dùng a few và there are.
 qty-30 | typing | Gõ câu từ các từ đã xáo: a few bananas / need / We | We need a few bananas. | Bananas là danh từ đếm được số nhiều.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|We have a lot of apples.`
-- `audio:en|She buys a lot of vegetables.`
-- `audio:en|There are a lot of eggs in the fridge.`

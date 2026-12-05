@@ -81,11 +81,3 @@ p1-m04-base-typing-02 | typing | Gõ câu từ các từ đã xáo: to work / do
 ```quiz-deck
 p1-m04-review2-mcq-01 | single_choice | Điền “I ___ watch TV every day.” | doesn't | don't | am not | isn't | 2 | I dùng don't với động từ thường.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She works every day.`
-- `audio:en|She doesn't work every day.`
-- `audio:en|He doesn't work here.`

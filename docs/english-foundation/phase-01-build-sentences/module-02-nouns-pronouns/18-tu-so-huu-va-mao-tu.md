@@ -53,13 +53,3 @@ m2-l3-combine-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | f
 m2-l3-combine-typing-01 | typing | Gõ câu từ các từ đã xáo: our teacher / like / We | We like our teacher. | Our đứng trực tiếp trước teacher.
 m2-l3-combine-typing-02 | typing | Gõ câu từ các từ đã xáo: big / Their house / is | Their house is big. | Their là tính từ sở hữu đứng trước house.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My phone is new.`
-- `audio:en|She has a dog.`
-- `audio:en|The dog is friendly.`

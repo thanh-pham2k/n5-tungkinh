@@ -209,16 +209,6 @@ take‿it
 
 Ký hiệu `‿` chỉ dùng để minh họa khi luyện.
 
-### Nghe
-
-`audio:en|I start work at eight.`
-
-`audio:en|Pick it up.`
-
-`audio:en|Please turn it off.`
-
-Không cần nói thật nhanh. Hãy giảm khoảng dừng không cần thiết.
-
 ### Đọc theo cụm
 
 Thay vì:
@@ -254,39 +244,6 @@ m19cpq28 | typing | Gõ câu từ các từ đã xáo: it off / please / turn | 
 
 ---
 
-## 6. Nghe tổng hợp
-
-Nghe lần đầu để hiểu nội dung.
-
-Nghe lần hai và chú ý:
-
-- âm cuối;
-- đuôi `-s/-es`;
-- đuôi `-ed`;
-- từ được nhấn;
-- chỗ nối âm.
-
-`audio:en|Lisa works in an office near her home. She starts work at eight and usually drinks coffee in the morning. Yesterday, she worked from home. She called a client, watched a short video, and finished work at five. After work, she visited a friend.`
-
-```quiz-deck
-m19cpq29 | single_choice | Lisa thường làm việc ở đâu? | At a hotel | In an office | At a hospital | In a shop | 2 | Đoạn nghe nói Lisa works in an office.
-m19cpq30 | single_choice | Lisa bắt đầu làm việc lúc mấy giờ? | Seven | Eight | Nine | Ten | 2 | Đoạn nghe nói she starts work at eight.
-m19cpq31 | single_choice | Hôm qua Lisa làm việc ở đâu? | At the office | At a cafe | From home | At a hotel | 3 | Đoạn nghe nói yesterday, she worked from home.
-m19cpq32 | single_choice | Từ starts có đuôi -s được đọc thế nào? | /s/ | /z/ | /ɪz/ | /ɪd/ | 1 | Start kết thúc bằng /t/ nên -s đọc là /s/.
-m19cpq33 | single_choice | Từ worked có đuôi -ed được đọc thế nào? | /d/ | /ɪd/ | /t/ | /z/ | 3 | Work kết thúc bằng /k/ nên -ed đọc là /t/.
-m19cpq34 | single_choice | Từ called có đuôi -ed được đọc thế nào? | /t/ | /d/ | /ɪd/ | /s/ | 2 | Call kết thúc bằng âm hữu thanh nên -ed đọc là /d/.
-m19cpq35 | single_choice | Trong starts work at eight, phần nào thuận lợi để luyện nối phụ âm → nguyên âm? | starts work | work at | at eight | starts at | 3 | At kết thúc bằng /t/ và eight bắt đầu bằng nguyên âm.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Lisa works in an office near her home. She starts work at eight and usually drinks coffee in the morning. Yesterday, she worked from home. She called a client, watched a short video, and finished work at five. After work, she visited a friend.
-
-</details>
-
----
-
 ## 7. Shadowing tổng hợp
 
 Shadowing giúp kết hợp các kỹ năng của Module 19:
@@ -306,8 +263,6 @@ nối âm
 ```
 
 ### Bước 1 — Nghe
-
-`audio:en|I start work at eight. I have a meeting in the morning. Yesterday, I worked from home and finished work at five.`
 
 Chỉ nghe. Chưa cần nói.
 
@@ -345,14 +300,6 @@ Không cần cố nối mọi từ.
 Nghe từng câu, dừng audio rồi đọc lại.
 
 ### Bước 6 — Shadow
-
-Nghe lại và bắt đầu nói theo ngay sau mẫu một khoảng ngắn.
-
-`audio:en|I start work at eight.`
-
-`audio:en|I have a meeting in the morning.`
-
-`audio:en|Yesterday, I worked from home and finished work at five.`
 
 ### Bước 7 — Tự đối chiếu
 

@@ -27,11 +27,11 @@ Bạn có thể nói về:
 
 Ví dụ:
 
-> I get up at seven and have breakfast.  
-> My office is far from my house, so I go to work by motorbike.  
-> My job is busy, but I like it.  
-> I usually bring lunch because food near my office is expensive.  
-> I finish work at six and go home.  
+> I get up at seven and have breakfast.
+> My office is far from my house, so I go to work by motorbike.
+> My job is busy, but I like it.
+> I usually bring lunch because food near my office is expensive.
+> I finish work at six and go home.
 > I am often tired, so I relax after dinner.
 
 ### Tự đối chiếu phần nói
@@ -117,13 +117,3 @@ link-66 | typing | Gõ câu từ các từ đã xáo: but I like it / My job is 
 link-67 | typing | Gõ câu từ các từ đã xáo: because it is quiet / I like this café | I like this café because it is quiet. | Because giới thiệu lý do.
 link-68 | typing | Gõ câu từ các từ đã xáo: so I went to bed early / I was tired | I was tired, so I went to bed early. | So giới thiệu kết quả.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I get up at seven and have breakfast.`
-- `audio:en|My office is far from my house, so I go to work by motorbike.`
-- `audio:en|My job is busy, but I like it.`

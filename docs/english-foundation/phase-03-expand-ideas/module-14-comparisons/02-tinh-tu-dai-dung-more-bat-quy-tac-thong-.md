@@ -34,13 +34,13 @@ Ví dụ:
 
 ### Không dùng cả `more` và `-er`
 
-❌ `more cheaper`  
+❌ `more cheaper`
 ✅ `cheaper`
 
-❌ `more taller`  
+❌ `more taller`
 ✅ `taller`
 
-❌ `expensiver`  
+❌ `expensiver`
 ✅ `more expensive`
 
 Hãy chọn **một cách**:
@@ -50,7 +50,6 @@ Tính từ ngắn
 → -er
 
 cheap → cheaper
-
 
 Tính từ dài
 → more
@@ -98,7 +97,7 @@ bad  → worse
 
 Không dùng:
 
-❌ `gooder`  
+❌ `gooder`
 ❌ `more good`
 
 Dùng:
@@ -115,7 +114,7 @@ Dùng:
 
 Không dùng:
 
-❌ `badder`  
+❌ `badder`
 ❌ `more bad`
 
 Dùng:
@@ -132,13 +131,3 @@ comp-24 | single_choice | Hoàn thành câu: The weather today is ___ than yeste
 comp-25 | word_order | Sắp xếp thành câu đúng. | than my old phone / is better / My new phone | My new phone is better than my old phone. | Good chuyển thành better khi so sánh hơn.
 comp-26 | typing | Gõ câu từ các từ đã xáo: than yesterday / is worse / The traffic today | The traffic today is worse than yesterday. | Bad chuyển thành worse khi so sánh hơn.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|This park is more beautiful than that park.`
-- `audio:en|This phone is more expensive than my old phone.`
-- `audio:en|The sofa is more comfortable than the chair.`

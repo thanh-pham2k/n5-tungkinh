@@ -99,13 +99,3 @@ p1-m03-past-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | bus
 p1-m03-past-typing-01 | typing | Gõ câu từ các từ đã xáo: at school / yesterday / We / were | We were at school yesterday. | We dùng were ở quá khứ.
 p1-m03-past-typing-02 | typing | Gõ câu từ các từ đã xáo: happy / yesterday / Tom / was | Tom was happy yesterday. | Tom là chủ ngữ số ít nên dùng was.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I was tired yesterday.`
-- `audio:en|She was at home.`
-- `audio:en|They were busy.`

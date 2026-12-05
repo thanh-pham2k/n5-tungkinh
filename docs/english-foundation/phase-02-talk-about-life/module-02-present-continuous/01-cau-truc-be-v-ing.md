@@ -10,8 +10,6 @@ Nắm vững và vận dụng **cấu trúc be + v-ing** trong câu tiếng Anh 
 
 ### Cấu trúc be + V-ing
 
-
-
 ### Công thức khẳng định
 
 > **Subject + am / is / are + Verb-ing**
@@ -49,11 +47,3 @@ p2-m2-l1-extra-structure-08 | typing | Gõ câu từ các cụm đã xáo: swimm
 p2-m2-l1-extra-structure-09 | typing | Gõ câu từ các cụm đã xáo: smiling / is / The baby | The baby is smiling. | Smile bỏ e câm trước khi thêm -ing.
 p2-m2-l1-extra-structure-10 | typing | Gõ câu từ các cụm đã xáo: are / We / sitting / together | We are sitting together. | We đi với are và sit chuyển thành sitting.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My friends are playing chess.`
-- `audio:en|Anna is writing a letter.`
-- `audio:en|The children are running in the park.`

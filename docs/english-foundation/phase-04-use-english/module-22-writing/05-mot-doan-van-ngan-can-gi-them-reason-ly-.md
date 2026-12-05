@@ -189,13 +189,3 @@ m22l2q09 | single_choice | Câu nào phát triển hợp lý từ I enjoy walkin
 m22l2q10 | word_order | Sắp xếp thành câu hoàn chỉnh. | because it helps me relax / I enjoy walking | I enjoy walking because it helps me relax. | Because giới thiệu lý do.
 m22l2q11 | typing | Gõ câu từ các từ đã xáo: because / I like my neighborhood / it is quiet | I like my neighborhood because it is quiet. | Lý do được đặt sau because.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I like working from home.`
-- `audio:en|I try to exercise regularly.`
-- `audio:en|I enjoy my current job.`

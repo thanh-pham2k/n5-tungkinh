@@ -6,47 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|Tom: It's my first day at the office. Is there anything I should know? Anna: Yes. You must wear your ID card at work. You mustn't smoke inside the building. Tom: Do I have to wear a suit? Anna: No, you don't have to wear a suit. You can wear a shirt and trousers. Tom: Great. I'm a little tired today. Anna: You should get some coffee and take a short break.`
-
-```quiz-deck
-p2-m6-l1-listen-1 | single_choice | Tom phải đeo gì khi làm việc? | A helmet | An ID card | A suit | A hat | 2 | Anna nói You must wear your ID card at work.
-p2-m6-l1-listen-2 | single_choice | Điều gì bị cấm trong tòa nhà? | Drinking coffee | Wearing a shirt | Smoking | Taking a break | 3 | Anna nói You mustn't smoke inside the building.
-p2-m6-l1-listen-3 | single_choice | Tom có bắt buộc phải mặc vest không? | Có | Không | Chỉ vào thứ Hai | Đoạn hội thoại không nói | 2 | Anna nói You don't have to wear a suit.
-p2-m6-l1-listen-4 | single_choice | Anna khuyên Tom làm gì vì anh ấy mệt? | Go home immediately | Smoke outside | Get some coffee and take a short break | Buy a suit | 3 | Đây là lời khuyên với should.
-p2-m6-l1-listen-5 | single_choice | Câu You mustn't smoke inside the building mang nghĩa gì? | Không cần hút thuốc | Không nên hút thuốc | Không được hút thuốc | Không biết hút thuốc | 3 | Mustn't diễn tả điều cấm.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Tom: It's my first day at the office. Is there anything I should know?
-
-Anna: Yes. You must wear your ID card at work. You mustn't smoke inside the building.
-
-Tom: Do I have to wear a suit?
-
-Anna: No, you don't have to wear a suit. You can wear a shirt and trousers.
-
-Tom: Great. I'm a little tired today.
-
-Anna: You should get some coffee and take a short break.
-
-</details>
-
----
-
-### Luyện tập bổ sung
-
-```quiz-deck
-p2-m6-l1-listen-extra-1 | single_choice | Tom đang ở ngày làm việc thứ mấy tại công ty? | Ngày đầu tiên | Ngày thứ hai | Ngày cuối cùng | Ngày thứ năm | 1 | Tom nói It's my first day at the office.
-p2-m6-l1-listen-extra-2 | single_choice | Tom được phép mặc gì thay cho vest? | A helmet and a jacket | A shirt and trousers | A uniform and a hat | A coat and gloves | 2 | Anna nói You can wear a shirt and trousers.
-p2-m6-l1-listen-extra-3 | single_choice | Trong hội thoại, quy định nào là bắt buộc? | Wearing a suit | Drinking coffee | Wearing an ID card | Taking a break | 3 | Must wear your ID card diễn tả nghĩa vụ bắt buộc.
-p2-m6-l1-listen-extra-4 | single_choice | Vì sao Anna dùng should khi nói về cà phê và nghỉ ngơi? | Vì đó là quy định bắt buộc | Vì Tom bị cấm làm việc | Vì Tom không được uống cà phê | Vì Anna đang đưa lời khuyên | 4 | Should diễn tả lời khuyên, không phải nghĩa vụ.
-p2-m6-l1-listen-extra-5 | single_choice | Nếu Tom quyết định không mặc vest thì điều đó có vi phạm quy định không? | Không, vì vest không bắt buộc | Có, vì anh ấy phải mặc vest | Có, vì Anna cấm mặc áo sơ mi | Không thể xác định vì Anna không đề cập | 1 | Don't have to wear a suit nghĩa là không bắt buộc phải mặc vest.
-```
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

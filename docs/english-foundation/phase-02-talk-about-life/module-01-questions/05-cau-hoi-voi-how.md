@@ -10,8 +10,6 @@ Nắm vững và vận dụng **câu hỏi với how** trong câu tiếng Anh c�
 
 ### Câu hỏi với How
 
-
-
 ### Các cụm từ để hỏi bắt đầu bằng How
 
 | Cụm từ để hỏi | Mục đích | Ví dụ câu hỏi | Câu trả lời thường gặp |
@@ -43,11 +41,3 @@ p2-m1-l2-extra-how-08 | typing | Gõ câu từ các từ đã xáo: your English
 p2-m1-l2-extra-how-09 | typing | Gõ câu từ các từ đã xáo: water / need / How much / do / you | How much water do you need? | Water không đếm được nên dùng How much.
 p2-m1-l2-extra-how-10 | typing | Gõ câu từ các từ đã xáo: your grandparents / How old / are | How old are your grandparents? | How old + are dùng để hỏi tuổi của chủ ngữ số nhiều.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|How often do you exercise?`
-- `audio:en|How many brothers and sisters do you have?`
-- `audio:en|How does she go to school?`

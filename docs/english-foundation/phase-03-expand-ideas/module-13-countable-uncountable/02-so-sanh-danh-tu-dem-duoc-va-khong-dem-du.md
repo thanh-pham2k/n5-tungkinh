@@ -27,7 +27,6 @@ one apple
 two apples
 three apples
 
-
 UNCOUNTABLE
 
 water
@@ -120,7 +119,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I have some apple.`  
+❌ `I have some apple.`
 ✅ `I have some apples.`
 
 Với danh từ đếm được, sau `some` dùng số nhiều.
@@ -142,13 +141,3 @@ noun-25 | word_order | Sắp xếp thành câu đúng. | some bananas / bought /
 noun-26 | word_order | Sắp xếp thành câu đúng. | some rice / We / need | We need some rice. | Rice không đếm được và có thể đi với some.
 noun-27 | typing | Gõ câu từ các từ đã xáo: some bread / on the table / There is | There is some bread on the table. | Bread không đếm được nên dùng there is some bread.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have some apples.`
-- `audio:en|We need some eggs.`
-- `audio:en|There is some water in the bottle.`

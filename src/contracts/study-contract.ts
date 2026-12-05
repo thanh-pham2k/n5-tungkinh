@@ -164,8 +164,10 @@ export const CatalogKey = z.enum([
   'eviu',
   'french',
   'french-taxi',
+  'phonology',
   'reading-practice',
   'visual-samples',
+  'tab-config',
 ]);
 export const BasePromptItem = z
   .object({
@@ -179,6 +181,18 @@ export const BasePromptItem = z
 export const SaveBasePrompts = z
   .object({
     basePrompts: z.array(BasePromptItem).max(100),
+  })
+  .strict();
+export const TabConfigItem = z
+  .object({
+    id: z.string().trim().min(1).max(60),
+    enabled: z.boolean(),
+  })
+  .strict();
+export const SaveTabConfig = z
+  .object({
+    tools: z.array(TabConfigItem).max(50),
+    courses: z.array(TabConfigItem).max(50),
   })
   .strict();
 export const Meta = z.object({ requestId: z.string() });

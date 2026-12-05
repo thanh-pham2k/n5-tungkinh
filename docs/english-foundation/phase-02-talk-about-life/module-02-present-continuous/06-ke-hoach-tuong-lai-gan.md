@@ -10,8 +10,6 @@ Nắm vững và vận dụng **kế hoạch tương lai gần** trong câu ti�
 
 ### Kế hoạch tương lai gần
 
-
-
 ### Cách dùng cho tương lai
 
 Ngoài diễn tả hành động đang diễn ra lúc nói, thì Hiện tại tiếp diễn còn được người bản xứ dùng rất thường xuyên để nói về **kế hoạch đã được lên lịch hoặc sắp xếp từ trước** (arrangements / plans):
@@ -43,11 +41,3 @@ p2-m2-l2-extra-plan-08 | typing | Gõ câu từ các cụm đã xáo: tomorrow /
 p2-m2-l2-extra-plan-09 | typing | Gõ câu từ các cụm đã xáo: next week / are / moving to a new apartment / They | They are moving to a new apartment next week. | Are moving + next week diễn tả kế hoạch tương lai.
 p2-m2-l2-extra-plan-10 | typing | Gõ câu từ các cụm đã xáo: tonight / is / studying with her friend / She | She is studying with her friend tonight. | Is studying + tonight có thể diễn tả buổi học đã hẹn trước.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|He is meeting a client tomorrow afternoon.`
-- `audio:en|We are leaving for Da Nang next Monday.`
-- `audio:en|Anna is having dinner with Tom tonight.`

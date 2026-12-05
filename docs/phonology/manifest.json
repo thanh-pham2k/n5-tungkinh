@@ -1,0 +1,135 @@
+[
+  {
+    "id": "phon-01",
+    "phase": 1,
+    "order": 1,
+    "title": "01 – Introduction to Linguistics",
+    "file": "001-01-introduction-to-linguistics.md"
+  },
+  {
+    "id": "phon-02",
+    "phase": 1,
+    "order": 2,
+    "title": "02 – Vowel Description",
+    "file": "002-02-vowel-description.md"
+  },
+  {
+    "id": "phon-03",
+    "phase": 1,
+    "order": 3,
+    "title": "03 – Consonant Description",
+    "file": "003-03-consonant-description.md"
+  },
+  {
+    "id": "phon-04",
+    "phase": 1,
+    "order": 4,
+    "title": "Ôn tập 01–03 · Phonetics, Vowels and Consonants",
+    "file": "004-03-1-review-01-03.md"
+  },
+  {
+    "id": "phon-05",
+    "phase": 2,
+    "order": 5,
+    "title": "04 – Phonemes (Âm vị)",
+    "file": "005-04-phonemes.md"
+  },
+  {
+    "id": "phon-06",
+    "phase": 2,
+    "order": 6,
+    "title": "05 – The English Syllable (1)",
+    "file": "006-05-the-english-syllable-1.md"
+  },
+  {
+    "id": "phon-07",
+    "phase": 2,
+    "order": 7,
+    "title": "06 – Strong & Weak Forms",
+    "file": "007-06-strong-weak-forms.md"
+  },
+  {
+    "id": "phon-08",
+    "phase": 2,
+    "order": 8,
+    "title": "Ôn tập 04–06 · Âm vị, âm tiết và dạng mạnh/yếu",
+    "file": "008-06-1-review-04-06.md"
+  },
+  {
+    "id": "phon-09",
+    "phase": 3,
+    "order": 9,
+    "title": "07 – Connected Speech (Lời nói liên tục)",
+    "file": "009-07-connected-speech.md"
+  },
+  {
+    "id": "phon-10",
+    "phase": 3,
+    "order": 10,
+    "title": "08 – Introduction to Morphology (Nhập môn hình thái học)",
+    "file": "010-08-introduction-to-morphology.md"
+  },
+  {
+    "id": "phon-11",
+    "phase": 3,
+    "order": 11,
+    "title": "09 – Inflectional Affixes (Phụ tố biến tố)",
+    "file": "011-09-inflectional-affixes.md"
+  },
+  {
+    "id": "phon-12",
+    "phase": 3,
+    "order": 12,
+    "title": "Ôn tập 07–09 · Connected Speech, Morphology & Inflectional Affixes",
+    "file": "012-09-1-review-07-09.md"
+  },
+  {
+    "id": "phon-13",
+    "phase": 4,
+    "order": 13,
+    "title": "10 – Derivational Affixes (1) – Phụ tố phái sinh",
+    "file": "013-10-derivational-affixes-1.md"
+  },
+  {
+    "id": "phon-14",
+    "phase": 4,
+    "order": 14,
+    "title": "11 – Allomorphs (Biến thể hình vị)",
+    "file": "014-11-allomorphs.md"
+  },
+  {
+    "id": "phon-15",
+    "phase": 4,
+    "order": 15,
+    "title": "12 – IC Cuts (Phân tích thành tố trực tiếp)",
+    "file": "015-12-ic-cuts.md"
+  },
+  {
+    "id": "phon-16",
+    "phase": 4,
+    "order": 16,
+    "title": "Ôn tập 10–12 · Derivation, Allomorphs & IC Cuts",
+    "file": "016-12-1-review-10-12.md"
+  },
+  {
+    "id": "phon-17",
+    "phase": 5,
+    "order": 17,
+    "title": "13 – English Words and Their Classification",
+    "file": "017-13-english-words-their-classification.md"
+  },
+  {
+    "id": "phon-18",
+    "phase": 5,
+    "order": 18,
+    "title": "14 – Word Formation Processes (Các quá trình cấu tạo từ)",
+    "file": "018-14-word-formation-processes.md"
+  },
+  {
+    "id": "phon-19",
+    "phase": 5,
+    "order": 19,
+    "title": "Ôn tập 13–14 · Word Classification & Word Formation Processes",
+    "file": "019-14-1-review-13-14.md"
+  }
+]

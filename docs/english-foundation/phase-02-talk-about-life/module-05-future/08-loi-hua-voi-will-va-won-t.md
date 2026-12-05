@@ -72,11 +72,3 @@ p2-m5-l2-promise-extra-2 | single_choice | Chọn câu hứa không đến muộ
 p2-m5-l2-promise-extra-3 | word_order | Sắp xếp lời hứa giúp đỡ. | help you / I promise / I'll | I promise I'll help you. | I promise kết hợp I'll + V1 để nhấn mạnh lời hứa.
 p2-m5-l2-promise-extra-4 | typing | Gõ câu từ các từ đã xáo: won't / make / I / the same mistake / again | I won't make the same mistake again. | Won't + make diễn tả lời hứa không lặp lại lỗi.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I will call you every day.`
-- `audio:en|I'll pay you back tomorrow.`
-- `audio:en|I promise I will help you.`

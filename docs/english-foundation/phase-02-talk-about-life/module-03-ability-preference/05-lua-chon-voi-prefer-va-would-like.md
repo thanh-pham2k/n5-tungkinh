@@ -10,8 +10,6 @@ Nắm vững và vận dụng **lựa chọn với prefer và would like** trong
 
 ### Lựa chọn với prefer và would like
 
-
-
 ### 1. Cấu trúc với prefer (thích hơn)
 
 Dùng để so sánh sở thích giữa hai sự vật hoặc hai hành động:
@@ -34,7 +32,7 @@ Dùng để so sánh sở thích giữa hai sự vật hoặc hai hành động:
 
 ### 3. Lời mời lịch sự: Would you like...?
 
-- *Would you like some tea?* (Bạn có muốn dùng chút trà không?)  
+- *Would you like some tea?* (Bạn có muốn dùng chút trà không?)
   → Trả lời: *Yes, please.* (Vâng, làm ơn) / *No, thank you.* (Không, cảm ơn bạn).
 - *Would you like to come with us?* (Bạn có muốn đi cùng chúng tôi không?)
 
@@ -62,11 +60,3 @@ p2-m3-l2-extra-prefer-08 | typing | Gõ câu từ các cụm đã xáo: to swimm
 p2-m3-l2-extra-prefer-09 | typing | Gõ câu từ các cụm đã xáo: would like / She / to learn French | She would like to learn French. | Would like to + động từ nguyên mẫu.
 p2-m3-l2-extra-prefer-10 | typing | Gõ câu từ các cụm đã xáo: to come with us / Would / you / like | Would you like to come with us? | Would you like to + V1 dùng để mời người khác làm gì.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|He prefers tea to coffee.`
-- `audio:en|We would like to visit Japan.`
-- `audio:en|Would you like some juice?`

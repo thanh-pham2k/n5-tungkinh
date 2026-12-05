@@ -37,12 +37,12 @@ nhưng:
 
 ### Lỗi thường gặp
 
-❌ `She always is busy.`  
+❌ `She always is busy.`
 ✅ `She is always busy.`
 
 Với `be`, đặt trạng từ tần suất **sau be**.
 
-❌ `They usually are tired.`  
+❌ `They usually are tired.`
 ✅ `They are usually tired.`
 
 Ở mức Foundation, hãy dùng mẫu `be + adverb`.
@@ -106,17 +106,17 @@ Không dùng `fastly`.
 
 ### Lỗi thường gặp
 
-❌ `She is quietly.`  
+❌ `She is quietly.`
 ✅ `She is quiet.`
 
 Sau `be`, khi mô tả chủ ngữ, dùng tính từ `quiet`.
 
-❌ `She speaks quiet.`  
+❌ `She speaks quiet.`
 ✅ `She speaks quietly.`
 
 Khi mô tả cách cô ấy nói, dùng trạng từ `quietly`.
 
-❌ `He runs fastly.`  
+❌ `He runs fastly.`
 ✅ `He runs fast.`
 
 `Fast` không đổi thành `fastly`.
@@ -134,13 +134,3 @@ adv-31 | word_order | Sắp xếp thành câu đúng. | carefully / works / My s
 adv-32 | typing | Gõ câu từ các từ đã xáo: quietly / The baby / is sleeping | The baby is sleeping quietly. | Quietly mô tả cách em bé đang ngủ.
 adv-33 | typing | Gõ câu từ các từ đã xáo: clear / The instructions / are | The instructions are clear. | Clear là tính từ mô tả instructions.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am usually tired after work.`
-- `audio:en|She is always friendly.`
-- `audio:en|They are sometimes late.`

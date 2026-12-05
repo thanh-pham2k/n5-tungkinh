@@ -67,11 +67,3 @@ p2-m6-l1-must-extra-3 | word_order | Sắp xếp câu chỉ nghĩa vụ. | follo
 p2-m6-l1-must-extra-4 | word_order | Sắp xếp câu chỉ quy định an toàn. | wear / must / a seat belt / You | You must wear a seat belt. | Must + V1 diễn tả điều bắt buộc.
 p2-m6-l1-must-extra-5 | typing | Gõ câu từ các từ đã xáo: arrive / must / on time / We | We must arrive on time. | Must + arrive diễn tả yêu cầu đến đúng giờ.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You must stop at the red light.`
-- `audio:en|You must wear a helmet.`
-- `audio:en|Passengers must show their tickets.`

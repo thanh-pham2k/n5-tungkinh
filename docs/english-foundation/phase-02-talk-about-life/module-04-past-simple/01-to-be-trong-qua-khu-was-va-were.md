@@ -10,8 +10,6 @@ Nắm vững và vận dụng **to be trong quá khứ: was và were** trong câ
 
 ### To be trong quá khứ: was và were
 
-
-
 ### Bảng phân loại was và were
 
 Động từ to be ở hiện tại (*am / is / are*) khi chuyển về quá khứ chỉ còn hai dạng:
@@ -35,11 +33,3 @@ p2-m4-l1-u1-q08 | typing | Gõ câu từ các từ đã xáo: were / We / very b
 p2-m4-l1-u1-q09 | typing | Gõ câu từ các từ đã xáo: wasn't / The restaurant / open / last night | The restaurant wasn't open last night. | The restaurant là chủ ngữ số ít nên dùng wasn't.
 p2-m4-l1-u1-q10 | typing | Gõ câu từ các từ đã xáo: at home / were / My parents / yesterday | My parents were at home yesterday. | My parents là chủ ngữ số nhiều nên dùng were.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|It was very cold last night.`
-- `audio:en|They weren't at the office yesterday.`
-- `audio:en|My father was in Japan last month.`

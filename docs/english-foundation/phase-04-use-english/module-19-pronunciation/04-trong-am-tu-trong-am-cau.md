@@ -23,16 +23,6 @@ beFORE
 
 Chữ viết hoa ở đây chỉ phần được nhấn để dễ học.
 
-### Nghe
-
-`audio:en|table`
-
-`audio:en|doctor`
-
-`audio:en|hotel`
-
-`audio:en|today`
-
 ### So sánh
 
 ```text
@@ -129,18 +119,6 @@ We NEED a TAXI.
 I bought a NEW PHONE.
 ```
 
-### Nghe
-
-`audio:en|I drink coffee every morning.`
-
-`audio:en|She works at home.`
-
-`audio:en|We need a taxi.`
-
-`audio:en|I bought a new phone.`
-
-Khi nghe, chú ý những từ mang thông tin chính.
-
 ### Ví dụ
 
 - `I START work at EIGHT.` → Tôi bắt đầu làm việc lúc 8 giờ.
@@ -176,5 +154,3 @@ m19l2q10 | single_choice | Trong câu I bought a new phone, từ nào mang thôn
 m19l2q11 | word_order | Sắp xếp thành câu hoàn chỉnh. | at 10 / we have / a meeting | We have a meeting at 10. | Khi đọc, meeting và 10 là những thông tin quan trọng.
 m19l2q12 | typing | Gõ câu từ các từ đã xáo: a new phone / she needs | She needs a new phone. | Khi nói, needs, new và phone mang nội dung chính.
 ```
-
----

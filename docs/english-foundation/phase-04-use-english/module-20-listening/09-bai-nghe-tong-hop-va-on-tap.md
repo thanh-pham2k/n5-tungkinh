@@ -6,64 +6,13 @@ Nắm vững và vận dụng **bài nghe tổng hợp và ôn tập**.
 
 ---
 
-## Bài nghe tổng hợp
-
-### Trước khi nghe
-
-Tìm:
-
-```text
-Where are they going?
-When?
-How?
-What changes?
-What is the final plan?
-```
-
-### Audio
-
-`audio:en|A: What are you doing on Saturday? B: I'm visiting my parents. Do you want to come with me? A: Sure. Are you driving? B: I was going to drive, but my car isn't working. Let's take the train instead. A: Okay. What time does it leave? B: There's one at nine thirty. A: Great. Let's meet at the station at nine.`
-
-```quiz-deck
-m20l2q54 | single_choice | B sẽ làm gì vào thứ Bảy? | Go shopping | Visit B's parents | Work at home | See a doctor | 2 | B nói I'm visiting my parents.
-m20l2q55 | single_choice | Ban đầu B định đi bằng gì? | Train | Bus | Car | Taxi | 3 | B nói I was going to drive.
-m20l2q56 | single_choice | Tại sao kế hoạch thay đổi? | The train is cheaper. | B's car isn't working. | The bus is full. | A doesn't like driving. | 2 | B nói my car isn't working.
-m20l2q57 | single_choice | Cuối cùng họ sẽ đi bằng gì? | Car | Bus | Train | Taxi | 3 | B đề xuất Let's take the train instead và A đồng ý.
-m20l2q58 | single_choice | Tàu khởi hành lúc mấy giờ? | 9:00 | 9:15 | 9:30 | 10:00 | 3 | B nói There's one at nine thirty.
-m20l2q59 | single_choice | Hai người sẽ gặp nhau lúc mấy giờ? | 8:30 | 9:00 | 9:30 | 10:00 | 2 | A nói Let's meet at the station at nine.
-m20l2q60 | single_choice | Họ sẽ gặp nhau ở đâu? | At home | At the bus stop | At the station | At a cafe | 3 | A nói at the station.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-A: What are you doing on Saturday?  
-B: I'm visiting my parents. Do you want to come with me?  
-A: Sure. Are you driving?  
-B: I was going to drive, but my car isn't working. Let's take the train instead.  
-A: Okay. What time does it leave?  
-B: There's one at nine thirty.  
-A: Great. Let's meet at the station at nine.
-
-</details>
-
----
-
----
-
 ## Ôn tập tổng hợp
 
 ### Audio 1
 
-`audio:en|A: I'd like a coffee, please. B: Small or large? A: Large, please.`
-
 ### Audio 2
 
-`audio:en|A: Can we meet at ten? B: I have a class at ten. How about eleven thirty? A: That's fine.`
-
 ### Audio 3
-
-`audio:en|A: Are you taking the bus to the airport? B: No, the bus is too slow. I'm taking the train instead.`
 
 ```quiz-deck
 m20l2q61 | single_choice | Trong Audio 1, người nói gọi gì? | Tea | Coffee | Juice | Water | 2 | Người nói nói I'd like a coffee.
@@ -89,21 +38,19 @@ m20l2q76 | typing | Gõ câu từ các từ đã xáo: at the station / let's me
 
 Audio 1:
 
-A: I'd like a coffee, please.  
-B: Small or large?  
+A: I'd like a coffee, please.
+B: Small or large?
 A: Large, please.
 
 Audio 2:
 
-A: Can we meet at ten?  
-B: I have a class at ten. How about eleven thirty?  
+A: Can we meet at ten?
+B: I have a class at ten. How about eleven thirty?
 A: That's fine.
 
 Audio 3:
 
-A: Are you taking the bus to the airport?  
+A: Are you taking the bus to the airport?
 B: No, the bus is too slow. I'm taking the train instead.
 
 </details>
-
----

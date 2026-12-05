@@ -56,11 +56,3 @@ m2-l1-es-typing-02 | typing | Gõ câu từ các từ đã xáo: three dishes / 
 m2-l1-review-mcq-04 | single_choice | Chọn dạng số nhiều đúng của “dish”. | dishs | dishes | dishies | dish | 2 | Dish kết thúc bằng -sh nên thêm -es.
 m2-l1-review-mcq-05 | single_choice | Chọn dạng số nhiều đúng của “city”. | citys | cityes | cities | cityies | 3 | City có phụ âm trước y nên đổi y thành -ies.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I see two buses.`
-- `audio:en|She has three watches.`
-- `audio:en|We need two boxes.`

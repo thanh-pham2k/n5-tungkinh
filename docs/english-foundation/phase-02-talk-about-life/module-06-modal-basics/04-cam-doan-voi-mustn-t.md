@@ -74,11 +74,3 @@ p2-m6-l1-mustnt-extra-2 | single_choice | Biển báo ghi Do Not Touch. Câu nà
 p2-m6-l1-mustnt-extra-3 | word_order | Sắp xếp câu chỉ điều cấm trong lớp học. | use / mustn't / your phone / You / in class | You mustn't use your phone in class. | Mustn't + V1 diễn tả điều cấm.
 p2-m6-l1-mustnt-extra-4 | typing | Gõ câu từ các từ đã xáo: take photos / Visitors / mustn't / here | Visitors mustn't take photos here. | Mustn't + take diễn tả quy định cấm chụp ảnh.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You mustn't park here.`
-- `audio:en|You mustn't smoke here.`
-- `audio:en|Visitors mustn't enter this room.`

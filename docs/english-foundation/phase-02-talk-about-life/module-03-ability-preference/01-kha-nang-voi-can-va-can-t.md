@@ -10,13 +10,11 @@ Nắm vững và vận dụng **khả năng với can và can't** trong câu ti�
 
 ### Khả năng với can và can't
 
-
-
 ### Cấu trúc câu khẳng định và phủ định
 
 Động từ khuyết thiếu *can* có dạng thức giống nhau với **mọi ngôi** (không chia theo chủ ngữ) và luôn đi kèm với một **động từ nguyên mẫu không chia**:
 
-> **Khẳng định:** `Subject + can + Verb (nguyên mẫu)`  
+> **Khẳng định:** `Subject + can + Verb (nguyên mẫu)`
 > **Phủ định:** `Subject + cannot / can't + Verb (nguyên mẫu)`
 
 | Chủ ngữ | Khẳng định | Phủ định | Nghĩa tiếng Việt |
@@ -54,11 +52,3 @@ p2-m3-l1-extra-ability-08 | typing | Gõ câu từ các cụm đã xáo: play ch
 p2-m3-l1-extra-ability-09 | typing | Gõ câu từ các cụm đã xáo: can't / I / speak French | I can't speak French. | Can't + V1 diễn tả không có khả năng.
 p2-m3-l1-extra-ability-10 | typing | Gõ câu từ các cụm đã xáo: run fast / can / We | We can run fast. | Can không thay đổi theo chủ ngữ We.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My sister can play the piano.`
-- `audio:en|We can't speak Japanese.`
-- `audio:en|They can dance very well.`

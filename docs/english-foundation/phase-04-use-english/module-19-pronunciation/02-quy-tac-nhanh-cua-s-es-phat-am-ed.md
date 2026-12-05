@@ -34,12 +34,6 @@ phone → phones  → /z/
 watch → watches → /ɪz/
 ```
 
-### Nghe đối chiếu
-
-`audio:en|books, phones, watches.`
-
-`audio:en|cats, bags, buses.`
-
 ### Luyện tập
 
 ```quiz-deck
@@ -87,16 +81,6 @@ Ví dụ:
 | watched | watch + ed | `/t/` |
 | cooked | cook + ed | `/t/` |
 
-### Nghe
-
-`audio:en|worked`
-
-`audio:en|washed`
-
-`audio:en|watched`
-
-`audio:en|I worked at home yesterday.`
-
 ### Ví dụ đời sống
 
 - `I worked at home yesterday.` → Hôm qua tôi làm việc ở nhà.
@@ -134,16 +118,6 @@ Ví dụ:
 | called | call + ed | `/d/` |
 | lived | live + ed | `/d/` |
 
-### Nghe
-
-`audio:en|played`
-
-`audio:en|cleaned`
-
-`audio:en|called`
-
-`audio:en|We played tennis yesterday.`
-
 ### Ví dụ đời sống
 
 - `We played tennis yesterday.` → Hôm qua chúng tôi chơi tennis.
@@ -177,16 +151,6 @@ Ví dụ:
 | started | `/ɪd/` |
 | waited | `/ɪd/` |
 
-### Nghe
-
-`audio:en|wanted`
-
-`audio:en|needed`
-
-`audio:en|started`
-
-`audio:en|I started work at eight.`
-
 ### Ví dụ đời sống
 
 - `I started work at 8.` → Tôi bắt đầu làm việc lúc 8 giờ.
@@ -217,5 +181,3 @@ m19l1q36 | single_choice | Từ nào có thêm một âm tiết khi thêm -ed? |
 m19l1q37 | word_order | Sắp xếp thành câu hoàn chỉnh. | at 8 / I / started work | I started work at 8. | Started có đuôi -ed đọc là /ɪd/.
 m19l1q38 | typing | Gõ câu từ các từ đã xáo: for the bus / we / waited | We waited for the bus. | Waited có đuôi -ed đọc là /ɪd/.
 ```
-
----

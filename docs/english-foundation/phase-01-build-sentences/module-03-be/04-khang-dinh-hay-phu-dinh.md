@@ -68,11 +68,3 @@ p1-m03-use-typing-02 | typing | Gõ câu từ các từ đã xáo: hungry / not 
 p1-m03-review-mcq-02 | single_choice | Điền “He ___ a teacher.” | are | is | am | be | 2 | He đi với is.
 p1-m03-review-mcq-03 | single_choice | Điền “We ___ busy.” | am | is | be | are | 4 | We đi với are.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am at home.`
-- `audio:en|I am not tired.`
-- `audio:en|Anna is busy.`

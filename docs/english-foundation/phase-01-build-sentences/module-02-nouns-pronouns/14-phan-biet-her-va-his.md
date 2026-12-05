@@ -59,11 +59,3 @@ m2-l3-hisher-typing-02 | typing | Gõ câu từ các từ đã xáo: her family 
 m2-l3-review-mcq-01 | single_choice | Điền “I have a new bag. This is ___ bag.” | me | my | I | mine | 2 | Trước danh từ bag cần tính từ sở hữu my.
 m2-l3-review-mcq-02 | single_choice | Điền “Tom loves ___ family.” | him | he | his | her | 3 | Tom tương ứng với he nên tính từ sở hữu là his.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Tom has a car.`
-- `audio:en|His car is new.`
-- `audio:en|Anna has a car.`

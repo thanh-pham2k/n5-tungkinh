@@ -46,11 +46,11 @@ Cố gắng dùng:
 
 ### Ví dụ
 
-> When I wake up, I drink some water.  
-> I usually make coffee because I like drinking it in the morning.  
-> If the weather is good, I walk to work.  
-> If it rains, I take a taxi.  
-> Although my job is sometimes busy, I enjoy it.  
+> When I wake up, I drink some water.
+> I usually make coffee because I like drinking it in the morning.
+> If the weather is good, I walk to work.
+> If it rains, I take a taxi.
+> Although my job is sometimes busy, I enjoy it.
 > When I finish work, I usually go home and relax.
 
 ### Tự đối chiếu phần nói
@@ -145,13 +145,3 @@ clause-72 | typing | Gõ câu từ các phần đã xáo: If it rains / I stay h
 clause-73 | typing | Gõ câu từ các phần đã xáo: because my office is nearby / I walk to work | I walk to work because my office is nearby. | Because giới thiệu lý do.
 clause-74 | typing | Gõ câu từ các phần đã xáo: Although I was tired / I finished my work | Although I was tired, I finished my work. | Although nối hai ý tương phản.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|What do you do when you wake up?`
-- `audio:en|What do you do if it rains?`
-- `audio:en|Why do you study English?`

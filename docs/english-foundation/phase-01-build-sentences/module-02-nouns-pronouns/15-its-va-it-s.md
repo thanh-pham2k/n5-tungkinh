@@ -77,10 +77,3 @@ m2-l3-its-typing-02 | typing | Gõ câu từ các từ đã xáo: It's / new | I
 m2-l3-review-mcq-03 | single_choice | Điền “We like ___ teacher.” | us | our | we | ours | 2 | Trước teacher cần tính từ sở hữu our.
 m2-l3-review-mcq-04 | single_choice | Điền “They live in ___ house.” | them | they | their | theirs | 3 | Their là tính từ sở hữu đứng trước house.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The cat drinks its milk.`
-- `audio:en|It's very big.`

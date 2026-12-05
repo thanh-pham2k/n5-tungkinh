@@ -1,4 +1,8 @@
-import { CatalogKey, SaveBasePrompts } from '../../../../../contracts/study-contract';
+import {
+  CatalogKey,
+  SaveBasePrompts,
+  SaveTabConfig,
+} from '../../../../../contracts/study-contract';
 import { owner, http, readBody } from '../../../../../modules/study/http';
 import { StudyError } from '../../../../../modules/study/errors';
 import { NextRequest } from 'next/server';
@@ -22,10 +26,18 @@ export async function GET(
     const id = CatalogKey.parse((await context.params).catalogId);
     if (['eviu', 'reading-practice'].includes(id) && owner(request) !== 'thanhpv')
       throw new StudyError(403, 'forbidden', 'Bạn không có quyền xem mục này.');
-    if (['french', 'french-taxi'].includes(id) && owner(request) !== 'yentr')
+    if (['french', 'french-taxi', 'phonology'].includes(id) && owner(request) !== 'yentr')
       throw new StudyError(403, 'forbidden', 'Bạn không có quyền xem mục này.');
     const data = await studyService().catalog(id);
     if (id === 'visual-samples') assertVisualSamplesAllowed(data, owner(request));
+    if (id === 'tab-config') {
+      const currentUser = owner(request);
+      const userConfig =
+        data && typeof data === 'object' && 'users' in data && data.users?.[currentUser]
+          ? data.users[currentUser]
+          : { tools: [], courses: [] };
+      return { data: userConfig };
+    }
     return { data };
   });
 }
@@ -35,9 +47,27 @@ export async function PUT(
 ) {
   return http(async () => {
     const id = CatalogKey.parse((await context.params).catalogId);
+    const currentUser = owner(request);
+    if (id === 'tab-config') {
+      const input = SaveTabConfig.parse(await readBody(request));
+      let existing: { users?: Record<string, unknown> } = { users: {} };
+      try {
+        const stored = await studyService().catalog(id);
+        if (stored && typeof stored === 'object')
+          existing = stored as { users?: Record<string, unknown> };
+      } catch {}
+      const next = {
+        ...existing,
+        users: {
+          ...(existing.users && typeof existing.users === 'object' ? existing.users : {}),
+          [currentUser]: input,
+        },
+      };
+      await studyService().updateCatalog(id, next);
+      return { data: input };
+    }
     if (id !== 'visual-samples')
       throw new StudyError(403, 'forbidden', 'Không hỗ trợ cập nhật danh mục này.');
-    const currentUser = owner(request);
     const input = SaveBasePrompts.parse(await readBody(request));
     const existing = await studyService().catalog(id);
     assertVisualSamplesAllowed(existing, currentUser);

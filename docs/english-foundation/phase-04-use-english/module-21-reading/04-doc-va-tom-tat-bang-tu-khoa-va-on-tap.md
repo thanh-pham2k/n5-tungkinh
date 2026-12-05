@@ -123,13 +123,3 @@ m21l1q58 | word_order | Sắp xếp thành câu tóm tắt hoàn chỉnh. | more
 m21l1q59 | typing | Gõ câu từ các từ đã xáo: fifteen minutes / the trip / takes / now | The trip now takes fifteen minutes. | Đây là một chi tiết cụ thể về thời gian.
 m21l1q60 | typing | Gõ câu từ các từ đã xáo: on Sunday / Emma / plans her meals | Emma plans her meals on Sunday. | Đây là chi tiết về thời gian trong đoạn Emma.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Ryan is changing some daily habits to save money.`
-- `audio:en|Ryan saves money by changing some of his daily habits.`
-- `audio:en|Sophie uses simple daily activities to become more active.`

@@ -31,11 +31,11 @@ Có thể dùng:
 
 Ví dụ:
 
-> My laptop is bigger than my tablet.  
-> My tablet is lighter than my laptop.  
-> My laptop is more expensive than my tablet.  
-> The laptop is faster than the tablet.  
-> The tablet is easier to carry.  
+> My laptop is bigger than my tablet.
+> My tablet is lighter than my laptop.
+> My laptop is more expensive than my tablet.
+> The laptop is faster than the tablet.
+> The tablet is easier to carry.
 > For travel, the tablet is better for me.
 
 ### Tự đối chiếu phần nói
@@ -110,13 +110,3 @@ comp-64 | typing | Gõ câu từ các từ đã xáo: than the train / is cheape
 comp-65 | typing | Gõ câu từ các từ đã xáo: than my old apartment / is larger / My new apartment | My new apartment is larger than my old apartment. | Large kết thúc bằng e nên chỉ thêm r.
 comp-66 | typing | Gõ câu từ các từ đã xáo: than this chair / is more comfortable / That sofa | That sofa is more comfortable than this chair. | Comfortable là tính từ dài nên dùng more comfortable.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My laptop is bigger than my tablet.`
-- `audio:en|My tablet is lighter than my laptop.`
-- `audio:en|My laptop is more expensive than my tablet.`

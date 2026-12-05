@@ -112,7 +112,6 @@ ever
 
 Have you ever tried sushi?
 
-
 never
 → nói chưa từng có trải nghiệm
 
@@ -128,13 +127,3 @@ perfect-19 | single_choice | Have you ever tried Indian food? Bạn chưa từng
 perfect-20 | word_order | Sắp xếp thành câu đúng. | never / has / She / seen snow | She has never seen snow. | Never đứng sau have/has và trước V3.
 perfect-21 | typing | Gõ câu từ các từ đã xáo: been to Japan / have never / I | I have never been to Japan. | Have never been to diễn tả chưa từng đến một nơi.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Have you ever been to Japan?`
-- `audio:en|Have you ever tried sushi?`
-- `audio:en|Has she ever traveled alone?`

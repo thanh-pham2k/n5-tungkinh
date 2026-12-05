@@ -1,0 +1,33 @@
+{
+  "users": {
+    "thanhpv": {
+      "tools": [
+        { "id": "instant", "enabled": true },
+        { "id": "cards", "enabled": true },
+        { "id": "order", "enabled": true },
+        { "id": "typing", "enabled": true },
+        { "id": "structures", "enabled": true },
+        { "id": "speaking", "enabled": true },
+        { "id": "writing", "enabled": true },
+        { "id": "hot", "enabled": true }
+      ],
+      "courses": [
+        { "id": "eviu", "enabled": true },
+        { "id": "reading", "enabled": true },
+        { "id": "foundation", "enabled": true },
+        { "id": "skills", "enabled": true },
+        { "id": "work", "enabled": true },
+        { "id": "markdown", "enabled": true }
+      ]
+    },
+    "yentr": {
+      "tools": [],
+      "courses": [
+        { "id": "toeic", "enabled": true },
+        { "id": "french", "enabled": true },
+        { "id": "french-taxi", "enabled": true },
+        { "id": "phonology", "enabled": true }
+      ]
+    }
+  }
+}

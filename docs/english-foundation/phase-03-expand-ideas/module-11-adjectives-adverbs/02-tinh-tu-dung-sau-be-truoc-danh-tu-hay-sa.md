@@ -32,12 +32,12 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `My room small.`  
+❌ `My room small.`
 ✅ `My room is small.`
 
 Khi tính từ đứng sau chủ ngữ theo cấu trúc này, cần có `be`.
 
-❌ `They is busy.`  
+❌ `They is busy.`
 ✅ `They are busy.`
 
 Phải chọn đúng dạng của `be` theo chủ ngữ.
@@ -99,13 +99,3 @@ adj-26 | word_order | Sắp xếp thành câu đúng. | is / This place / quiet 
 adj-27 | typing | Gõ câu từ các từ đã xáo: has / a small kitchen / Our apartment | Our apartment has a small kitchen. | Small đứng trước kitchen.
 adj-28 | typing | Gõ câu từ các từ đã xáo: is / Our kitchen / small | Our kitchen is small. | Dùng subject + be + adjective.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My room is small.`
-- `audio:en|My parents are busy.`
-- `audio:en|The neighborhood is quiet.`

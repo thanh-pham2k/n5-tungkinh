@@ -64,11 +64,3 @@ p2-m6-l1-should-q-extra-3 | word_order | Sắp xếp câu hỏi xin lời khuyê
 p2-m6-l1-should-q-extra-4 | word_order | Sắp xếp câu hỏi xin lời khuyên về việc mua đồ. | buy / Should / this laptop / I | Should I buy this laptop? | Should + I + buy + this laptop?
 p2-m6-l1-should-q-extra-5 | typing | Gõ câu từ các từ đã xáo: Where / park / should / I | Where should I park? | Where + should + I + park?
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Should I call her?`
-- `audio:en|Should we leave now?`
-- `audio:en|What should I do?`

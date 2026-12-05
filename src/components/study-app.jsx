@@ -1,6 +1,7 @@
 'use client';
 import { useCallback, useEffect, useState } from 'react';
 import { Button, Dialog, Status } from './ui/primitives';
+import { CozyScenicAccent } from './ui/cozy-illustrations';
 import InstantVocab from './study/instant-vocab';
 import VocabReview from './study/vocab-review';
 import WordOrder from './study/word-order';
@@ -9,7 +10,7 @@ import WritingReview from './study/writing-review';
 import MultipleChoice from './study/multiple-choice';
 import LoginView from './auth/login-view';
 import ToeicCourse from './toeic-course';
-import YentrShell from './yentr-shell';
+import AppShell from './app-shell';
 import { TOOLS } from './study-tools';
 import useAuth from '../hooks/use-auth';
 import { createLesson } from '../services/study-library-client';
@@ -107,15 +108,15 @@ export default function StudyApp() {
 
   if (user.username === 'yentr') {
     return (
-      <YentrShell currentTab="toeic" onLogout={logout}>
+      <AppShell currentTab="toeic" onLogout={logout}>
         <ToeicCourse embedded onLogout={logout} />
-      </YentrShell>
+      </AppShell>
     );
   }
 
   return (
     <>
-      <YentrShell
+      <AppShell
         currentTab={tool}
         onLogout={logout}
         onToolSelect={navigate}
@@ -124,10 +125,10 @@ export default function StudyApp() {
         contextLabel={current.name}
         headerActions={
           <>
-            <Button onClick={() => setFocus(!focus)} aria-pressed={focus}>
+            <Button shape="pill" onClick={() => setFocus(!focus)} aria-pressed={focus}>
               {focus ? '× Thoát Focus' : '⛶ Focus'}
             </Button>
-            <Button onClick={() => setSettingsOpen(true)} aria-label="Cài đặt audio">
+            <Button shape="icon" onClick={() => setSettingsOpen(true)} aria-label="Cài đặt audio">
               ⚙
             </Button>
           </>
@@ -144,9 +145,7 @@ export default function StudyApp() {
             </h1>
             <p className="intro">{current.description}</p>
           </div>
-          <span className="page-stamp" aria-hidden="true">
-            {current.icon}
-          </span>
+          <CozyScenicAccent />
         </div>
         <section hidden={tool !== 'instant'} aria-label="Instant Vocab">
           <InstantVocab {...props} active={tool === 'instant'} focus={focus} />
@@ -182,9 +181,10 @@ export default function StudyApp() {
         >
           <MultipleChoice {...props} active={tool === 'hot'} />
         </section>
-      </YentrShell>
+      </AppShell>
       {showTop && (
         <Button
+          shape="icon"
           className="back-to-top"
           aria-label="Về đầu trang"
           onClick={() =>

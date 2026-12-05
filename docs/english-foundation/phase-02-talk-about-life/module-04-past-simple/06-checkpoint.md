@@ -47,8 +47,6 @@ Nghe và nói câu chia sẻ về kỳ nghỉ trong quá khứ:
 
 > **I had a wonderful holiday last summer.**
 
-`audio:en|I had a wonderful holiday last summer.`
-
 *Tự đối chiếu:* **I had** (đã có) + **a wonderful holiday** + **last summer**.
 
 ## 4. Ôn lại

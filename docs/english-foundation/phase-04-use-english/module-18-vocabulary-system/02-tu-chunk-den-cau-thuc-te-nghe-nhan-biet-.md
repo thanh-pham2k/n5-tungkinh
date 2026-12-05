@@ -79,27 +79,3 @@ m18l1q18 | typing | Gõ câu từ các từ đã xáo: at 11 / I / to bed / go |
 ```
 
 ---
-
----
-
-## Nghe: nhận biết chunks trong đời sống
-
-Nghe đoạn ngắn. Tập trung vào các nhóm từ quen thuộc thay vì cố nghe từng từ riêng lẻ.
-
-`audio:en|Every morning, I take a shower and have breakfast at home. I drink coffee before work. In the evening, I have dinner with my family and listen to music. I usually go to bed at eleven.`
-
-```quiz-deck
-m18l1q19 | single_choice | Người nói làm gì vào buổi sáng? | Goes to bed | Takes a shower | Listens to music | Has dinner | 2 | Người nói nói take a shower trong phần mô tả buổi sáng.
-m18l1q20 | single_choice | Người nói uống gì trước khi đi làm? | Tea | Water | Coffee | Juice | 3 | Người nói dùng chunk drink coffee before work.
-m18l1q21 | single_choice | Người nói làm gì cùng gia đình vào buổi tối? | Has dinner | Does homework | Goes to work | Takes a shower | 1 | Người nói có bữa tối cùng gia đình.
-m18l1q22 | single_choice | Người nói thường đi ngủ lúc mấy giờ? | Seven | Eight | Nine | Eleven | 4 | Đoạn nghe kết thúc bằng go to bed at eleven.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Every morning, I take a shower and have breakfast at home. I drink coffee before work. In the evening, I have dinner with my family and listen to music. I usually go to bed at eleven.
-
-</details>
-
----

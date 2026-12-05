@@ -32,8 +32,3 @@ p2-m1-l1-extra-do-09 | typing | Gõ câu từ các từ đã xáo: have / Does /
 p2-m1-l1-extra-do-10 | typing | Gõ câu từ các từ đã xáo: on Sundays / Do / work / your parents | Do your parents work on Sundays? | Your parents là số nhiều nên dùng Do.
 p2-m1-l2-typing-1 | typing | Gõ câu từ các từ đã xáo: she / work / Does / here | Does she work here? | Does đứng đầu, theo sau là she, động từ nguyên mẫu work và trạng từ here.
 ```
-
-## Nghe và nhắc lại
-
-- `audio:en|Do you study English?`
-- `audio:en|Does she work here?`

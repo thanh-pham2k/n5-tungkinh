@@ -338,77 +338,6 @@ Không cố dịch từng từ.
 
 ---
 
-## Listening Task
-
-Nghe trước khi mở transcript.
-
-`audio:en|David: Are you taking the bus to work today? Mia: No. I usually take the bus, but it's very busy this morning. I'm going to take the train instead. David: Good idea. The train leaves at eight fifteen. Mia: Great. I'll leave home at seven forty-five.`
-
-### Câu hỏi
-
-```quiz-deck
-m24cpq18 | single_choice | Cuộc hội thoại chủ yếu nói về điều gì? | Mia's trip to work | Buying a new car | Finding a restaurant | Mia's weekend | 1 | Hai người đang nói về cách Mia đi làm.
-m24cpq19 | single_choice | Mia thường đi làm bằng gì? | Train | Bus | Car | Bicycle | 2 | Mia nói I usually take the bus.
-m24cpq20 | single_choice | Tại sao hôm nay Mia không đi xe buýt? | It is very busy. | It is too expensive. | It is broken. | She dislikes buses. | 1 | Mia nói bus rất đông sáng nay.
-m24cpq21 | single_choice | Cuối cùng Mia sẽ đi làm bằng gì? | Bus | Car | Train | Bicycle | 3 | I'm going to take the train instead cho biết quyết định cuối cùng.
-m24cpq22 | single_choice | Tàu rời đi lúc mấy giờ? | 7:45 | 8:00 | 8:15 | 8:45 | 3 | David nói the train leaves at eight fifteen.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-David: Are you taking the bus to work today?
-
-Mia: No. I usually take the bus, but it's very busy this morning. I'm going to take the train instead.
-
-David: Good idea. The train leaves at eight fifteen.
-
-Mia: Great. I'll leave home at seven forty-five.
-
-</details>
-
-### Tự kiểm tra Listening
-
-```text
-[ ] Tôi hiểu chủ đề chung trước khi xem transcript.
-
-[ ] Tôi phân biệt được routine và tình huống hôm nay.
-
-[ ] Tôi tìm được thông tin thời gian.
-
-[ ] Tôi xác định được final result.
-
-[ ] Tôi không chọn thông tin chỉ vì nghe thấy nó đầu tiên.
-```
-
----
-
-# 7. Reading Review
-
-Khi đọc:
-
-```text
-PASSAGE
-↓
-MAIN IDEA
-↓
-QUESTION
-↓
-KEYWORD
-↓
-DETAIL
-↓
-ANSWER
-```
-
-Đừng dừng lại ở mọi từ mới.
-
-Hỏi:
-
-> **Từ này có cần thiết để hiểu câu hỏi không?**
-
----
-
 ## Reading Task
 
 Đọc:
@@ -655,12 +584,6 @@ Bài mẫu:
 
 ## Case Study — A New Routine
 
-### Listening
-
-Nghe trước:
-
-`audio:en|I recently changed my morning routine because I wanted to feel less tired at work. I now get up at six thirty and have breakfast at home. I leave home at seven thirty and walk to the office. The walk takes about twenty minutes, and I usually arrive before eight.`
-
 ### Kiểm tra
 
 ```quiz-deck
@@ -841,22 +764,6 @@ m24cpreview20 | typing | Gõ câu từ các từ đã xáo: this weekend / my fa
 
 ---
 
-## 3. Listening
-
-```text
-[ ] Tôi hiểu gist của hội thoại ngắn.
-
-[ ] Tôi tìm được time, place, number và action.
-
-[ ] Tôi nhận ra khi thông tin thay đổi.
-
-[ ] Tôi xác định được final result.
-
-[ ] Tôi không cần hiểu từng từ.
-```
-
----
-
 ## 4. Reading
 
 ```text
@@ -997,21 +904,6 @@ EXAMPLE
 # Foundation Completion Check
 
 Trước khi kết thúc Foundation, hãy tự thực hiện bốn nhiệm vụ mà **không xem bài mẫu**:
-
-### Listening
-
-Nghe một đoạn ngắn quen thuộc và ghi:
-
-```text
-Main idea:
-...
-
-Important details:
-...
-
-Final result:
-...
-```
 
 ### Reading
 

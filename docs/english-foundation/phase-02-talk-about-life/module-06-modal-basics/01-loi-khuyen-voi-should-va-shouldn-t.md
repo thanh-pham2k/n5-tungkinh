@@ -86,11 +86,3 @@ p2-m6-l1-should-extra-1 | single_choice | Bạn của bạn bị đau đầu vì
 p2-m6-l1-should-extra-2 | word_order | Sắp xếp lời khuyên không nên ăn quá nhiều đồ ngọt. | too much sugar / eat / shouldn't / You | You shouldn't eat too much sugar. | Shouldn't + V1 diễn tả lời khuyên không nên làm.
 p2-m6-l1-should-extra-3 | typing | Gõ câu từ các từ đã xáo: more / should / exercise / He | He should exercise more. | Should không thêm s theo chủ ngữ he.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You should rest.`
-- `audio:en|You should drink more water.`
-- `audio:en|You shouldn't stay up late.`

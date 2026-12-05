@@ -10,8 +10,6 @@ Nắm vững và vận dụng **nói về sở thích khi rảnh rỗi** trong c
 
 ### Nói về sở thích khi rảnh rỗi
 
-
-
 ### Các câu hỏi về sở thích
 
 - **What is your hobby?** (Sở thích của bạn là gì?)
@@ -45,11 +43,3 @@ p2-u3-q08 | typing | Gõ câu từ các từ đã xáo: go shopping / at weekend
 p2-u3-q09 | typing | Gõ câu từ các từ đã xáo: listening to music / My hobby / is | My hobby is listening to music. | My hobby is + V-ing.
 p2-u3-q10 | typing | Gõ câu từ các từ đã xáo: in her free time / She / enjoys / cooking | She enjoys cooking in her free time. | She + enjoys + cooking + in her free time.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My hobby is photography.`
-- `audio:en|What do you do at weekends?`
-- `audio:en|I enjoy reading novels in my free time.`

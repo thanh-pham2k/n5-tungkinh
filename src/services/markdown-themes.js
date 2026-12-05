@@ -8,7 +8,7 @@ export const markdownThemes = {
   mint: ['Xanh mint nhạt', '#e7f0eb', '#f6fbf8', '#edf5ef'],
   steel: ['Xanh thép nhạt', '#e3eaf1', '#f1f6fa', '#e8eff5'],
   'warm-gray': ['Xám ấm', '#eae7e4', '#f9f8f6', '#f2efec'],
-  cream: ['Kem hiện tại', '#f8f6ef', '#fffef9', '#f8f6ef'],
+  cream: ['Kem ấm (Kotoba Cozy)', '#fffaf3', '#fffef9', '#fff6eb'],
 };
 
-export const defaultMarkdownTheme = 'neutral-gray';
+export const defaultMarkdownTheme = 'cream';

@@ -210,13 +210,3 @@ m23l2q10 | single_choice | Why do you exercise? | Because I want to stay healthy
 m23l2q11 | word_order | Sắp xếp thành câu hoàn chỉnh. | because I want to communicate better / I study English | I study English because I want to communicate better. | Because giới thiệu reason.
 m23l2q12 | typing | Gõ câu từ các từ đã xáo: because it saves money / I cook at home | I cook at home because it saves money. | Reason giải thích lợi ích của việc nấu ở nhà.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Do you like cooking?`
-- `audio:en|Yes, I do. I like cooking because it helps me relax.`
-- `audio:en|Yes, I do. I really enjoy cooking.`

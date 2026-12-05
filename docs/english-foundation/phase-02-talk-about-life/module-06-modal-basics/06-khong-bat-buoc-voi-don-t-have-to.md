@@ -75,11 +75,3 @@ p2-m6-l1-dont-have-extra-1 | single_choice | Hôm nay công ty cho phép làm vi
 p2-m6-l1-dont-have-extra-2 | word_order | Sắp xếp câu hỏi về nghĩa vụ. | wear a uniform / Does / have to / your sister | Does your sister have to wear a uniform? | Does + chủ ngữ + have to + V1.
 p2-m6-l1-dont-have-extra-3 | typing | Gõ câu từ các từ đã xáo: doesn't have to / He / bring / his laptop | He doesn't have to bring his laptop. | Sau doesn't dùng have to, không dùng has to.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Tomorrow is Sunday. I don't have to work.`
-- `audio:en|You don't have to come.`
-- `audio:en|She doesn't have to cook tonight.`

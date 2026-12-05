@@ -12,7 +12,7 @@ Nắm vững và vận dụng **ý chính là gì? — ý chính và chi tiết 
 
 Khi tìm ý chính, hãy tự hỏi:
 
-> **What is this paragraph mainly about?**  
+> **What is this paragraph mainly about?**
 > Đoạn này chủ yếu nói về điều gì?
 
 ### Ví dụ
@@ -37,7 +37,7 @@ enjoys her job
 
 Nhưng ý chính là:
 
-> **Anna's job at a cafe.**  
+> **Anna's job at a cafe.**
 > Công việc của Anna tại một quán cà phê.
 
 `seven`, `coffee`, `breakfast` là các **chi tiết**, không phải ý chính của toàn đoạn.
@@ -103,7 +103,7 @@ Ta có:
 
 Ý chính:
 
-> **David's exercise routine.**  
+> **David's exercise routine.**
 > Thói quen tập luyện của David.
 
 ### Luyện tập
@@ -181,13 +181,3 @@ m21l1q10 | single_choice | Chi tiết nào nói về thời gian? | Kevin takes 
 m21l1q11 | single_choice | Chuyến đi mất bao lâu? | Five minutes | Fifteen minutes | Twenty minutes | Thirty minutes | 4 | Đoạn văn nói the trip takes about thirty minutes.
 m21l1q12 | single_choice | Tại sao Kevin thích đi xe buýt? | It is free. | He can read. | It is faster than driving. | His friend takes the same bus. | 2 | Đoạn văn nói he can read on the way to work.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|What is this paragraph mainly about?`
-- `audio:en|Anna's job at a cafe.`
-- `audio:en|Anna starts work at seven.`

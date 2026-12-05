@@ -166,13 +166,3 @@ m22l2q31 | single_choice | Thứ tự nào hợp lý nhất? A: For example, I r
 m22l2q32 | single_choice | Câu nào nên đứng đầu đoạn về healthy eating? | For example, I eat an apple with breakfast. | I try to eat healthy food every day. | Fruit gives me a simple healthy snack. | I also drink water. | 2 | Câu này bao quát chủ đề và phù hợp làm main idea.
 m22l2q33 | word_order | Sắp xếp thành câu example. | after dinner / for example / I walk in the park | For example, I walk in the park after dinner. | Example nên hỗ trợ ý chung đã được giới thiệu trước.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I enjoy working from home.`
-- `audio:en|My brother likes football.`
-- `audio:en|Does this sentence support my main idea?`

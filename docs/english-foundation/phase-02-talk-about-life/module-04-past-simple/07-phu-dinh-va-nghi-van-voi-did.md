@@ -10,8 +10,6 @@ Nắm vững và vận dụng **phủ định và nghi vấn với did** trong c
 
 ### Phủ định và nghi vấn với did
 
-
-
 ### 1. Thể phủ định (Negative)
 
 Với mọi động từ thường (cả có quy tắc và bất quy tắc), ta mượn trợ động từ **didn't** và **đưa động từ chính về dạng nguyên mẫu**:
@@ -52,11 +50,3 @@ p2-m4-l4-u1-q08 | typing | Gõ câu từ các từ đã xáo: didn't / We / buy 
 p2-m4-l4-u1-q09 | typing | Gõ câu từ các từ đã xáo: Did / she / call / you / yesterday | Did she call you yesterday? | Did + she + call + you + yesterday?
 p2-m4-l4-u1-q10 | typing | Gõ câu từ các từ đã xáo: What / did / he / eat / for breakfast | What did he eat for breakfast? | What + did + he + eat + for breakfast?
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My sister didn't watch TV yesterday.`
-- `audio:en|Did you finish your homework?`
-- `audio:en|Where did they go last Sunday?`

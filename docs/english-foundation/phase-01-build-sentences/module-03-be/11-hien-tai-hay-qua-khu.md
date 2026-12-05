@@ -65,11 +65,3 @@ p1-m03-time-typing-02 | typing | Gõ câu từ các từ đã xáo: tired / yest
 ```quiz-deck
 p1-m03-review2-mcq-04 | single_choice | Trả lời phủ định cho “Are they ready?” | No, they isn't. | No, they aren't. | No, they don't. | No, they not. | 2 | They đi với are nên dùng aren't.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is busy today.`
-- `audio:en|She was busy yesterday.`
-- `audio:en|We are ready now.`

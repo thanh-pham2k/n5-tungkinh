@@ -117,10 +117,10 @@ Một số mốc thường gặp:
 
 Cùng một tình huống:
 
-`I have lived here for four years.`  
+`I have lived here for four years.`
 → Tôi sống ở đây **được bốn năm**.
 
-`I have lived here since 2022.`  
+`I have lived here since 2022.`
 → Tôi sống ở đây **từ năm 2022**.
 
 Cách nhớ:
@@ -130,7 +130,6 @@ for
 → BAO LÂU?
 → for three years
 
-
 since
 → TỪ KHI NÀO?
 → since 2023
@@ -138,10 +137,10 @@ since
 
 ### Lỗi thường gặp
 
-❌ `I have lived here since three years.`  
+❌ `I have lived here since three years.`
 ✅ `I have lived here for three years.`
 
-❌ `I have lived here for 2023.`  
+❌ `I have lived here for 2023.`
 ✅ `I have lived here since 2023.`
 
 ### Luyện tập
@@ -154,13 +153,3 @@ duration-10 | single_choice | Chọn câu đúng. | We have lived here since fiv
 duration-11 | word_order | Sắp xếp thành câu đúng. | since January / has worked / She / here | She has worked here since January. | January là mốc bắt đầu nên dùng since.
 duration-12 | typing | Gõ câu từ các từ đã xáo: since 2022 / have lived / I / here | I have lived here since 2022. | Since giới thiệu thời điểm hành động bắt đầu.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have lived here for three years.`
-- `audio:en|She has worked here for six months.`
-- `audio:en|We have known each other for ten years.`

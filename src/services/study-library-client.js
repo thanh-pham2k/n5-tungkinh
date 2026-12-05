@@ -49,6 +49,13 @@ export const saveBasePrompts = async (basePrompts) =>
       body: JSON.stringify({ basePrompts }),
     })
   ).data;
+export const saveTabConfig = async (config) =>
+  (
+    await studyRequest('/study-catalog/tab-config', {
+      method: 'PUT',
+      body: JSON.stringify(config),
+    })
+  ).data;
 export const listStudyLogs = async (tool, cursor) => {
   const payload = await studyRequest(
     `/study-logs?${new URLSearchParams({ tool, ...(cursor ? { cursor } : {}) })}`,

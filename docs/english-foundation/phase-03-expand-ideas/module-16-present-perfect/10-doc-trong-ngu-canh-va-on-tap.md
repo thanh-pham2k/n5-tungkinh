@@ -40,12 +40,12 @@ Có thể dùng các câu hỏi:
 
 ### Ví dụ
 
-> I have lived in this city for four years.  
-> I moved here in 2022.  
-> I have lived in my current apartment since last year.  
-> I have worked at my current company for two years.  
-> I started this job in 2024.  
-> Before that, I worked at another company.  
+> I have lived in this city for four years.
+> I moved here in 2022.
+> I have lived in my current apartment since last year.
+> I have worked at my current company for two years.
+> I started this job in 2024.
+> Before that, I worked at another company.
 > I have studied English for several years.
 
 ### Tự đối chiếu phần nói
@@ -85,18 +85,14 @@ Hỏi:
 Việc vẫn tiếp tục đến hiện tại?
 → Present Perfect
 
-
 Việc đã kết thúc?
 → Past Simple
-
 
 Bao lâu?
 → for
 
-
 Từ khi nào?
 → since
-
 
 Cách đây bao lâu?
 → ago + Past Simple
@@ -128,13 +124,3 @@ duration-70 | typing | Gõ câu từ các từ đã xáo: How long / have you / 
 duration-71 | typing | Gõ câu từ các từ đã xáo: last year / visited Singapore / We | We visited Singapore last year. | Last year là thời gian quá khứ đã kết thúc.
 duration-72 | typing | Gõ câu từ các từ đã xáo: since 2024 / has worked / She / here | She has worked here since 2024. | Since 2024 chỉ mốc bắt đầu của công việc vẫn tiếp tục.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|How long have you lived here?`
-- `audio:en|When did you move here?`
-- `audio:en|How long have you studied English?`

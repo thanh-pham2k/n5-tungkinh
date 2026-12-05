@@ -75,12 +75,3 @@ p1-m03-neg-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | read
 p1-m03-neg-typing-01 | typing | Gõ câu từ các từ đã xáo: busy / not / Tom / is | Tom is not busy. | Tom là số ít nên dùng is not.
 p1-m03-neg-typing-02 | typing | Gõ câu từ các từ đã xáo: at home / are / They / not | They are not at home. | They đi với are và not đứng sau are.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am not tired.`
-- `audio:en|She is not here.`

@@ -141,33 +141,6 @@ m18cpq22 | typing | Gõ câu từ các từ đã xáo: some rest / you should / 
 
 ---
 
-## 5. Nghe trong ngữ cảnh
-
-Nghe **hai lần**.
-
-Lần đầu, tập trung vào tình huống.
-
-Lần hai, chú ý các chunks mà người nói sử dụng.
-
-`audio:en|I start work at eight every morning. Today, I have a meeting at nine. After the meeting, I send an email and take a short break. After work, I go shopping because I'm looking for a new shirt. Tomorrow, I'm traveling, so I also need to book a room near the airport.`
-
-```quiz-deck
-m18cpq23 | single_choice | Người nói bắt đầu làm việc lúc mấy giờ? | Seven | Eight | Nine | Ten | 2 | Người nói nói start work at eight.
-m18cpq24 | single_choice | Người nói làm gì lúc 9 giờ? | Has a meeting | Goes shopping | Checks in | Sees a doctor | 1 | Người nói có một cuộc họp lúc 9 giờ.
-m18cpq25 | single_choice | Người nói làm gì sau cuộc họp? | Takes medicine and goes home | Books a room and catches a bus | Sends an email and takes a break | Tries on a shirt and pays | 3 | Hai chunks xuất hiện sau cuộc họp là send an email và take a break.
-m18cpq26 | single_choice | Tại sao người nói đi mua sắm? | To buy medicine | To find a new shirt | To book a hotel | To have a meeting | 2 | Người nói đang looking for a new shirt.
-m18cpq27 | single_choice | Người nói cần làm gì cho chuyến đi ngày mai? | Do homework | See a doctor | Take a shower | Book a room | 4 | Người nói cần đặt phòng gần sân bay.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I start work at eight every morning. Today, I have a meeting at nine. After the meeting, I send an email and take a short break. After work, I go shopping because I'm looking for a new shirt. Tomorrow, I'm traveling, so I also need to book a room near the airport.
-
-</details>
-
----
-
 ## 6. Đọc trong ngữ cảnh
 
 Đọc đoạn sau:
@@ -214,10 +187,10 @@ Sau đó nói 3–5 câu ngắn.
 
 Ví dụ:
 
-> I start work at 8.  
-> I have a meeting in the morning.  
-> I send emails after the meeting.  
-> I take a break at noon.  
+> I start work at 8.
+> I have a meeting in the morning.
+> I send emails after the meeting.
+> I take a break at noon.
 > I finish work at 5.
 
 ### Tự đối chiếu
@@ -247,9 +220,9 @@ Travel
 
 Ví dụ:
 
-> I have breakfast at home.  
-> I start work at 8.  
-> I take a break after lunch.  
+> I have breakfast at home.
+> I start work at 8.
+> I take a break after lunch.
 > I finish work at 5.
 
 ### Tự đối chiếu

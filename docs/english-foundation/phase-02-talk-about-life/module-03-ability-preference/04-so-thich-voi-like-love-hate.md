@@ -10,8 +10,6 @@ Nắm vững và vận dụng **sở thích với like, love, hate** trong câu 
 
 ### Sở thích với like, love, hate
 
-
-
 ### Mức độ cảm xúc
 
 - **love:** cực kỳ thích, yêu thích (*I love chocolate.*)
@@ -61,11 +59,3 @@ p2-m3-l2-extra-like-08 | typing | Gõ câu từ các cụm đã xáo: hate / I /
 p2-m3-l2-extra-like-09 | typing | Gõ câu từ các cụm đã xáo: playing badminton / enjoy / They | They enjoy playing badminton. | Enjoy luôn đi với V-ing khi theo sau là động từ.
 p2-m3-l2-extra-like-10 | typing | Gõ câu từ các cụm đã xáo: doesn't like / spicy food / She | She doesn't like spicy food. | Doesn't + like nguyên mẫu dùng với she.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My brother loves watching movies.`
-- `audio:en|We don't like cold weather.`
-- `audio:en|My mother enjoys cooking at home.`

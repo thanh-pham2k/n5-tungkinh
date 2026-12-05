@@ -178,13 +178,3 @@ m21l2q21 | single_choice | Câu nào gần nghĩa nhất với The meeting begin
 m21l2q22 | single_choice | Câu nào gần nghĩa nhất với The restaurant isn't expensive? | The restaurant is inexpensive. | The restaurant is crowded. | The restaurant is closed. | The restaurant is far away. | 1 | Inexpensive có nghĩa là không đắt.
 m21l2q23 | word_order | Sắp xếp thành câu có nghĩa gần với The shop is near my house. | close to / the shop is / my house | The shop is close to my house. | Close to diễn đạt cùng ý cơ bản với near.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Jack was exhausted because he worked for twelve hours.`
-- `audio:en|The jacket was expensive, so Mia decided not to buy it.`
-- `audio:en|The cafe is small but cozy. I like sitting there with a cup of coffee.`

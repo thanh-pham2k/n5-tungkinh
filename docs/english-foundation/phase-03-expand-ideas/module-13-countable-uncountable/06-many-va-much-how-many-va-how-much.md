@@ -60,12 +60,12 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `many water`  
+❌ `many water`
 ✅ `much water`
 
 `Water` không đếm được nên dùng `much`.
 
-❌ `much apples`  
+❌ `much apples`
 ✅ `many apples`
 
 `Apples` là danh từ đếm được số nhiều nên dùng `many`.
@@ -106,7 +106,7 @@ Ví dụ:
 
 Câu trả lời có thể là:
 
-> `I need three apples.`  
+> `I need three apples.`
 > Tôi cần ba quả táo.
 
 ---
@@ -126,7 +126,7 @@ Ví dụ:
 
 Câu trả lời có thể là:
 
-> `I drink two cups of coffee a day.`  
+> `I drink two cups of coffee a day.`
 > Tôi uống hai tách cà phê mỗi ngày.
 
 Ở đây `coffee` không đếm được, nhưng `cup` đếm được.
@@ -142,10 +142,10 @@ Câu trả lời có thể là:
 
 ### Lỗi thường gặp
 
-❌ `How much apples do you need?`  
+❌ `How much apples do you need?`
 ✅ `How many apples do you need?`
 
-❌ `How many milk do we have?`  
+❌ `How many milk do we have?`
 ✅ `How much milk do we have?`
 
 ### Luyện tập
@@ -160,13 +160,3 @@ qty-14 | word_order | Sắp xếp thành câu đúng. | is there / How much milk
 qty-15 | typing | Gõ câu từ các từ đã xáo: do we need / How many eggs | How many eggs do we need? | Eggs là danh từ đếm được số nhiều.
 qty-16 | typing | Gõ câu từ các từ đã xáo: do you drink / How much coffee | How much coffee do you drink? | Coffee không đếm được trong cách dùng này.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Do you have many apples?`
-- `audio:en|We don't need many eggs.`
-- `audio:en|There aren't many bananas at home.`

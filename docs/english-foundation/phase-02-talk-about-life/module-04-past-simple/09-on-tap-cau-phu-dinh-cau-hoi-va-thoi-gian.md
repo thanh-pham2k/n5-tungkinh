@@ -22,11 +22,3 @@ p2-m4-l5-order-1 | word_order | Sắp xếp thành câu hoàn chỉnh. | visited
 p2-m4-l4-typing-1 | typing | Gõ câu từ các từ đã xáo: didn't / She / the dress / buy | She didn't buy the dress. | She + didn't buy + the dress.
 p2-m4-l5-typing-1 | typing | Gõ câu từ các từ đã xáo: last night / stayed / We / at home | We stayed at home last night. | We + stayed + at home + last night.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|What did you do yesterday?`
-
-`audio:en|I visited my grandparents last weekend.`

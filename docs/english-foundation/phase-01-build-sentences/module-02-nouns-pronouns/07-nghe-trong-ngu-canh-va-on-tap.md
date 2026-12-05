@@ -6,31 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-Nghe đoạn ngắn:
-
-`audio:en|My family lives in a big city. My mother is a teacher. My father is a doctor. I have two brothers. We have three books, two computers, and two boxes in our room. On weekends, we visit parks and see many people.`
-
-```quiz-deck
-m2-l1-listen-mcq-01 | single_choice | Gia đình sống ở đâu? | In a school | In a big city | In a hospital | In a park | 2 | Người nói cho biết gia đình sống in a big city.
-m2-l1-listen-mcq-02 | single_choice | Mẹ của người nói làm nghề gì? | A teacher | A doctor | A student | An engineer | 1 | Người nói cho biết My mother is a teacher.
-m2-l1-listen-mcq-03 | single_choice | Người nói có bao nhiêu anh hoặc em trai? | One | Two | Three | Four | 2 | Người nói cho biết I have two brothers.
-m2-l1-listen-mcq-04 | single_choice | Dạng số ít của “boxes” là gì? | box | boxe | boxes | boxing | 1 | Box là dạng số ít của boxes.
-m2-l1-listen-mcq-05 | single_choice | Từ nào trong bài nghe là dạng số nhiều bất quy tắc? | books | computers | parks | people | 4 | People là dạng số nhiều thông dụng của person.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My family lives in a big city. My mother is a teacher. My father is a doctor. I have two brothers. We have three books, two computers, and two boxes in our room. On weekends, we visit parks and see many people.
-
-→ Gia đình tôi sống ở một thành phố lớn. Mẹ tôi là giáo viên. Bố tôi là bác sĩ. Tôi có hai anh hoặc em trai. Chúng tôi có ba quyển sách, hai máy tính và hai chiếc hộp trong phòng. Vào cuối tuần, chúng tôi đến các công viên và gặp nhiều người.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

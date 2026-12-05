@@ -6,30 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập**.
 
 ---
 
-## Nghe trong ngữ cảnh
-
-Nghe đoạn mô tả ngắn. Chú ý các tính từ mô tả **người, đồ vật và nơi chốn**.
-
-`audio:en|I live in a small apartment. My neighborhood is quiet. There is a beautiful park near my home. My neighbor Anna is friendly. She has a small dog. The dog is very cute.`
-
-```quiz-deck
-adj-29 | single_choice | Người nói sống ở đâu? | In a small apartment | In a busy hotel | In a large office | In an old school | 1 | Người nói nói I live in a small apartment.
-adj-30 | single_choice | Khu phố được mô tả như thế nào? | busy | quiet | old | small | 2 | Người nói nói My neighborhood is quiet.
-adj-31 | single_choice | Anna được mô tả như thế nào? | friendly | busy | tall | quiet | 1 | Đoạn nghe nói Anna is friendly.
-adj-32 | single_choice | Cụm nào trong bài nghe có tính từ đứng trước danh từ? | Anna is friendly | a beautiful park | The dog is cute | My neighborhood is quiet | 2 | Beautiful đứng trước danh từ park.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I live in a small apartment. My neighborhood is quiet. There is a beautiful park near my home. My neighbor Anna is friendly. She has a small dog. The dog is very cute.
-
-</details>
-
----
-
----
-
 ## Đọc và áp dụng
 
 Đọc đoạn sau:
@@ -63,5 +39,3 @@ adj-46 | typing | Gõ câu từ các từ đã xáo: is / Their street / quiet |
 adj-47 | typing | Gõ câu từ các từ đã xáo: has / My brother / a new job | My brother has a new job. | New đứng trước danh từ job.
 adj-48 | typing | Gõ câu từ các từ đã xáo: tired / am / I | I am tired. | Chủ ngữ I đi với am, sau đó là tính từ tired.
 ```
-
----

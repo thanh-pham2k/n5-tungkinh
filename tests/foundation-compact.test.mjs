@@ -14,13 +14,13 @@ const normalized = (value) =>
     .split(/\s+/)
     .sort();
 
-test('split lessons cover all 50 previous Phase 1-4 lessons and have usable exercises and audio', async () => {
+test('split lessons cover all 50 previous Phase 1-4 lessons and have usable exercises without audio', async () => {
   const manifest = JSON.parse(await readFile(`${draftPath}/manifest.json`, 'utf8'));
   const active = (await loadAllFoundationPhases()).filter(
     (item) => !item.id.includes('checkpoint'),
   );
   const splitEntries = manifest.filter((item) => item.splitFrom);
-  assert.equal(splitEntries.length, 238);
+  assert.equal(splitEntries.length, 234);
   assert.deepEqual(
     splitEntries.map((item) => item.id).sort(),
     active.map((item) => item.id).sort(),
@@ -47,7 +47,7 @@ test('split lessons cover all 50 previous Phase 1-4 lessons and have usable exer
         [...types].sort((a, b) => order.indexOf(a) - order.indexOf(b)),
       );
     }
-    assert.match(source, /`audio:en\|[^`]+`/, entry.id);
+    assert.doesNotMatch(source, /`audio:[^`]+`/i, entry.id);
     for (const quiz of quizzes) {
       if (quiz.type === 'word_order')
         assert.deepEqual(normalized(quiz.tokens.join(' ')), normalized(quiz.answer), quiz.id);

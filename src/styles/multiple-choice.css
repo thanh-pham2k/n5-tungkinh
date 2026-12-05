@@ -39,7 +39,8 @@
 }
 .mc-context {
   margin: 0 0 var(--space-4);
-  border-left: 3px solid var(--line);
+  border-left: 3px solid var(--honey);
+  border-radius: var(--radius-sm);
   padding: var(--space-3);
   background: var(--subtle);
 }
@@ -63,8 +64,14 @@
   min-height: var(--tap-size);
   padding: var(--space-3);
   border: var(--border);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-md);
   cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+.mc-option:hover {
+  border-color: var(--line-strong);
 }
 .mc-option input {
   margin: 3px 0 0;
@@ -91,7 +98,8 @@
 }
 .mc-feedback {
   padding: var(--space-4);
-  border-left: 3px solid var(--line);
+  border-left: 3px solid var(--line-strong);
+  border-radius: var(--radius-sm);
 }
 .mc-feedback p:last-child {
   margin-bottom: 0;

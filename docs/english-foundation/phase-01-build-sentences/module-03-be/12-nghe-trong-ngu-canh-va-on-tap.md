@@ -6,29 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|Hi, I'm Tom. I'm at home now. My sister Anna is at school. Are my parents at home? No, they aren't. They are at work. Yesterday was different. I was at school, Anna was at home, and my parents were at home too. We were all busy yesterday.`
-
-```quiz-deck
-p1-m03-listen2-mcq-01 | single_choice | Tom đang ở đâu bây giờ? | At school | At work | At home | At a hospital | 3 | Tom nói “I'm at home now.”
-p1-m03-listen2-mcq-02 | single_choice | Anna đang ở đâu? | At school | At home | At work | At a shop | 1 | Tom nói “My sister Anna is at school.”
-p1-m03-listen2-mcq-03 | single_choice | Bố mẹ Tom có ở nhà bây giờ không? | Có | Không | Chỉ bố ở nhà | Không có thông tin | 2 | Tom nói “No, they aren't. They are at work.”
-p1-m03-listen2-mcq-04 | single_choice | Hôm qua Tom ở đâu? | At work | At home | At school | At a shop | 3 | Tom nói “I was at school.”
-p1-m03-listen2-mcq-05 | single_choice | Trong “my parents were at home”, tại sao dùng were? | Vì parents là số nhiều | Vì parents là số ít | Vì home luôn đi với were | Vì were là hiện tại | 1 | Parents là số nhiều và câu nói về quá khứ nên dùng were.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Tom. I'm at home now. My sister Anna is at school. Are my parents at home? No, they aren't. They are at work. Yesterday was different. I was at school, Anna was at home, and my parents were at home too. We were all busy yesterday.
-
-→ Xin chào, tôi là Tom. Bây giờ tôi đang ở nhà. Em hoặc chị gái tôi, Anna, đang ở trường. Bố mẹ tôi có ở nhà không? Không. Họ đang ở chỗ làm. Hôm qua thì khác. Tôi ở trường, Anna ở nhà và bố mẹ tôi cũng ở nhà. Hôm qua tất cả chúng tôi đều bận.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

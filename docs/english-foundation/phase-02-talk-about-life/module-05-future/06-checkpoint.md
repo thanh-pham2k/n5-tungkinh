@@ -244,39 +244,6 @@ p2-cp-m5-extra-09 | typing | Bạn muốn hỏi xem có nên mang chiếc hộp 
 p2-cp-m5-extra-10 | typing | Bạn nghĩ đội của mình sẽ thắng. Gõ câu từ các từ đã xáo: our team / I think / will / win | I think our team will win. | I think + will diễn tả dự đoán mang tính ý kiến.
 ```
 
-## 3. Nghe và áp dụng
-
-`audio:en|Anna: What are you going to do this weekend, Tom? Tom: I'm going to visit my parents. Anna: That sounds nice. Look at those dark clouds. It's going to rain soon. Tom: You're right. Oh, you have a lot of bags. I'll carry one for you. Anna: Thanks. Shall we get some coffee before we leave? Tom: Sure. Anna: Great. I'll pay this time.`
-
-```quiz-deck
-p2-cp-m5-listen-1 | single_choice | Tom dự định làm gì cuối tuần này? | Work at home | Visit his parents | Buy a car | Study English | 2 | Tom nói I'm going to visit my parents.
-p2-cp-m5-listen-2 | single_choice | Vì sao Anna nói trời sắp mưa? | Cô ấy thấy mây đen. | Trời đã mưa hôm qua. | Tom nói vậy. | Cô ấy đọc một cuốn sách. | 1 | Dark clouds là bằng chứng hiện tại nên dùng be going to.
-p2-cp-m5-listen-3 | single_choice | Tom đề nghị giúp Anna việc gì? | Buy coffee | Carry one of her bags | Call her parents | Drive her home | 2 | Tom nói I'll carry one for you.
-p2-cp-m5-listen-4 | single_choice | Shall we get some coffee? có chức năng gì? | Hỏi về quá khứ | Đưa ra lời hứa | Gợi ý cùng làm một việc | Nói về khả năng | 3 | Shall we...? dùng để gợi ý hoặc rủ cùng làm.
-p2-cp-m5-listen-5 | single_choice | Anna quyết định làm gì ở cuối đoạn hội thoại? | Visit Tom's parents | Carry Tom's bag | Pay for the coffee | Go home | 3 | Anna nói I'll pay this time, đây là quyết định được đưa ra lúc nói.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna: What are you going to do this weekend, Tom?
-
-Tom: I'm going to visit my parents.
-
-Anna: That sounds nice. Look at those dark clouds. It's going to rain soon.
-
-Tom: You're right. Oh, you have a lot of bags. I'll carry one for you.
-
-Anna: Thanks. Shall we get some coffee before we leave?
-
-Tom: Sure.
-
-Anna: Great. I'll pay this time.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

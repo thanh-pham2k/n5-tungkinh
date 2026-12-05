@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { Button, Status } from '../ui/primitives';
+import { KotobaBrandMark } from '../ui/cozy-illustrations';
 import { loginUser } from '../../services/study-library-client';
 
 export default function LoginView({ onLoginSuccess }) {
@@ -34,9 +35,7 @@ export default function LoginView({ onLoginSuccess }) {
       <div className="login-card">
         <header className="login-header">
           <div className="brand login-brand">
-            <span className="brand-mark" aria-hidden="true">
-              言
-            </span>
+            <KotobaBrandMark />
             <span>
               KOTOBA<span className="brand-lab"> LAB</span>
               <small>HỌC MỘT CHÚT. NHỚ THẬT LÂU.</small>

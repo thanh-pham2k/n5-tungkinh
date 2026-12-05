@@ -47,8 +47,6 @@ Nghe và nói câu khẳng định về năng lực bản thân:
 
 > **I can speak English well.**
 
-`audio:en|I can speak English well.`
-
 *Tự đối chiếu:* **I can speak English well.**
 
 ## 4. Ôn lại

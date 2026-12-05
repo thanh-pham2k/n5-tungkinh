@@ -10,14 +10,12 @@ Nắm vững và vận dụng **tương lai đơn với will và won't** trong c
 
 ### Tương lai đơn với will và won't
 
-
-
 ### Cấu trúc câu
 
 Trợ động từ **will** giữ nguyên dạng cho tất cả các ngôi chủ ngữ và luôn đi kèm với một **động từ nguyên mẫu không chia**:
 
-> **Khẳng định:** `Subject + will ('ll) + Verb (nguyên mẫu)`  
-> **Phủ định:** `Subject + will not (won't) + Verb (nguyên mẫu)`  
+> **Khẳng định:** `Subject + will ('ll) + Verb (nguyên mẫu)`
+> **Phủ định:** `Subject + will not (won't) + Verb (nguyên mẫu)`
 > **Nghi vấn:** `Will + Subject + Verb (nguyên mẫu)?`
 
 | Thể | Ví dụ | Dạng viết tắt | Nghĩa |
@@ -49,11 +47,3 @@ p2-m5-l1-u1-q08 | typing | Gõ câu từ các từ đã xáo: will / She / pass 
 p2-m5-l1-u1-q09 | typing | Gõ câu từ các từ đã xáo: won't / We / forget / your birthday | We won't forget your birthday. | We + won't + forget + your birthday.
 p2-m5-l1-u1-q10 | typing | Gõ câu từ các từ đã xáo: Will / they / join / us / tomorrow | Will they join us tomorrow? | Will + they + join + us + tomorrow?
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I think it will be sunny tomorrow.`
-- `audio:en|They won't arrive tonight.`
-- `audio:en|Will you finish the report tomorrow?`

@@ -6,50 +6,6 @@ Nắm vững và vận dụng **nghe câu trả lời ngắn và ôn tập**.
 
 ---
 
-## Nghe câu trả lời ngắn
-
-Nghe trước. Đừng mở transcript ngay.
-
-`audio:en|I usually take the train to work because it is faster than the bus. My office is quite far from my home, so the train is more convenient for me.`
-
-### Luyện tập
-
-```quiz-deck
-m23l1q35 | single_choice | Người nói thường đi làm bằng gì? | By car | By bus | By train | On foot | 3 | Người nói nói trực tiếp I usually take the train to work.
-m23l1q36 | single_choice | Tại sao người nói chọn phương tiện đó? | It is cheaper than walking. | It is faster than the bus. | The office is near home. | The speaker dislikes trains. | 2 | Faster than the bus là lý do được nêu trực tiếp.
-m23l1q37 | single_choice | Chi tiết nào được nói thêm? | The office is far from home. | The speaker works at home. | The bus is free. | The train station is inside the office. | 1 | Người nói bổ sung rằng nơi làm việc khá xa nhà.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I usually take the train to work because it is faster than the bus. My office is quite far from my home, so the train is more convenient for me.
-
-</details>
-
-### Điều cần nhận ra
-
-Câu trả lời đi theo:
-
-```text
-ANSWER
-I take the train.
-
-↓
-
-REASON
-It is faster than the bus.
-
-↓
-
-DETAIL
-My office is far from home.
-```
-
----
-
----
-
 ## Tự nói theo khung
 
 Chọn một câu hỏi:
@@ -241,5 +197,3 @@ m23l1q48 | typing | Gõ câu từ các từ đã xáo: because / I cook at home 
 m23l1q49 | typing | Gõ câu từ các từ đã xáo: after dinner / for thirty minutes / I usually study | I usually study for thirty minutes after dinner. | Câu cung cấp detail về thời lượng và thời gian.
 m23l1q50 | typing | Gõ câu từ các từ đã xáo: because it is quiet / this cafe / I like | I like this cafe because it is quiet. | Câu đưa ra preference và reason rõ ràng.
 ```
-
----

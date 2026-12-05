@@ -97,11 +97,3 @@ m2-l3-article-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | a
 m2-l3-article-typing-01 | typing | Gõ câu từ các từ đã xáo: a teacher / is / My mother | My mother is a teacher. | Teacher dùng a.
 m2-l3-article-typing-02 | typing | Gõ câu từ các từ đã xáo: an orange / has / She | She has an orange. | Orange dùng an.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is a teacher.`

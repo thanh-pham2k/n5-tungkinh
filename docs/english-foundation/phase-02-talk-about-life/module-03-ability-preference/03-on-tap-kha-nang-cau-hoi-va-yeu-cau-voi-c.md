@@ -22,11 +22,3 @@ p2-m3-l2-order-1 | word_order | Sắp xếp thành câu hỏi hoàn chỉnh. | s
 p2-m3-l1-typing-1 | typing | Gõ câu từ các từ đã xáo: cook / He / can't | He can't cook. | He + can't + cook.
 p2-m3-l2-typing-1 | typing | Gõ câu từ các từ đã xáo: open / you / the window / Could | Could you open the window? | Could + you + open + the window (lời nhờ vả lịch sự).
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I can speak English.`
-
-`audio:en|Can you help me, please?`

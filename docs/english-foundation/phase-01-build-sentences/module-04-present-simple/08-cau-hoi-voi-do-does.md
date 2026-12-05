@@ -90,13 +90,3 @@ p1-m04-question-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. |
 p1-m04-question-typing-01 | typing | Gõ câu từ các từ đã xáo: TV / he / Does / watch | Does he watch TV? | Sau Does dùng động từ nguyên mẫu watch.
 p1-m04-question-typing-02 | typing | Gõ câu từ các từ đã xáo: a car / Tom / have / Does | Does Tom have a car? | Sau Does dùng have, không dùng has.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Does she like tea?`
-- `audio:en|Does he work here?`
-- `audio:en|Does Tom have a car?`

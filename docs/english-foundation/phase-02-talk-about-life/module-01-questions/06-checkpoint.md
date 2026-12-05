@@ -47,8 +47,6 @@ Nghe và thực hành câu hỏi giao tiếp cơ bản:
 
 > **Where do you live?**
 
-`audio:en|Where do you live?`
-
 *Tự đối chiếu:* **Where** + **do you live?**
 
 ## 4. Ôn lại

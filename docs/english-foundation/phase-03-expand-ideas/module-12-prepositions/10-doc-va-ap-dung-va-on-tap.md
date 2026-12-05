@@ -45,13 +45,3 @@ move-64 | typing | Gõ câu từ các từ đã xáo: from school / comes home /
 move-65 | typing | Gõ câu từ các từ đã xáo: after dinner / with my family / watch TV / I | I watch TV with my family after dinner. | With chỉ người cùng xem và after dinner chỉ thời gian.
 move-66 | typing | Gõ câu từ các từ đã xáo: for my coworkers / before work / buy coffee / I | I buy coffee for my coworkers before work. | For chỉ người nhận và before work chỉ thời gian.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|We go from work to the gym.`
-- `audio:en|I buy coffee for my sister.`
-- `audio:en|I have dinner with my friends after work.`

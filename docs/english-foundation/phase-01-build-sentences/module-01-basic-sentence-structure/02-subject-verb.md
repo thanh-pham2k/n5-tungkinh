@@ -69,11 +69,3 @@ l1-sv-typing-02 | typing | Gõ câu từ các từ đã xáo: every morning / He
 ```quiz-deck
 l1-review-mcq-02 | single_choice | Câu “Reads books every night” thiếu gì? | Subject | Verb | Object | Thời gian | 1 | Câu có reads, books và every night nhưng chưa cho biết ai đọc.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She works.`
-- `audio:en|They study.`
-- `audio:en|He studies.`

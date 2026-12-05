@@ -74,11 +74,3 @@ p2-m6-l1-context-typing-1 | typing | Gõ câu từ các từ đã xáo: here / m
 p2-m6-l1-context-extra-1 | single_choice | Bạn mới đi làm. Công ty yêu cầu đeo thẻ nhân viên nhưng không bắt buộc mặc vest. Chọn câu đúng. | You should wear an ID card and mustn't wear a suit. | You must wear an ID card but don't have to wear a suit. | You don't have to wear an ID card but must wear a suit. | You mustn't wear an ID card or a suit. | 2 | Must diễn tả điều bắt buộc còn don't have to diễn tả điều không bắt buộc.
 p2-m6-l1-context-extra-2 | typing | Bạn khuyên một người không nên lái xe khi mệt. Gõ câu từ các từ đã xáo: shouldn't / drive / You / when you're tired | You shouldn't drive when you're tired. | Shouldn't là lời khuyên không nên làm, không phải lệnh cấm.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You must wear your ID card.`
-- `audio:en|You mustn't smoke in the office.`
-- `audio:en|You don't have to wear a suit.`

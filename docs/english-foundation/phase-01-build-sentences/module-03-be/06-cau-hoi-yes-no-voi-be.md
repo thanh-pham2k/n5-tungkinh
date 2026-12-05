@@ -76,13 +76,3 @@ p1-m03-q-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | at hom
 p1-m03-q-typing-01 | typing | Gõ câu từ các từ đã xáo: late / I / Am | Am I late? | I đi với am và am đứng trước I trong câu hỏi.
 p1-m03-q-typing-02 | typing | Gõ câu từ các từ đã xáo: hungry / the dog / Is | Is the dog hungry? | The dog là số ít nên dùng is.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Are you ready?`
-- `audio:en|Is she busy?`
-- `audio:en|Is she tired?`

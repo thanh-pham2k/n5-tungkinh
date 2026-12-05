@@ -26,13 +26,3 @@ tp-73 | typing | Gõ câu từ các từ đã xáo: in the morning / at 7:00 / g
 tp-74 | typing | Gõ câu từ các từ đã xáo: on Saturday / at home / usually stay / We | We usually stay at home on Saturday. | At home chỉ địa điểm và on Saturday chỉ ngày.
 tp-75 | typing | Gõ câu từ các từ đã xáo: in my bag / is / My phone | My phone is in my bag. | In diễn tả vị trí bên trong.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The meeting starts at 9:00 on Monday.`
-- `audio:en|My keys are on the table.`
-- `audio:en|My sister is in the kitchen.`

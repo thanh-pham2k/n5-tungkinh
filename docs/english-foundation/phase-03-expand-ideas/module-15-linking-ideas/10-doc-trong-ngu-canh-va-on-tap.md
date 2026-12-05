@@ -44,12 +44,12 @@ Nói 5–7 câu và cố gắng dùng:
 
 Ví dụ:
 
-> I am busy during the week.  
-> Although I am busy, I study English every evening.  
-> I need English for my work.  
-> Therefore, I try to practice every day.  
-> I use several ways to practice.  
-> For example, I read short articles in English.  
+> I am busy during the week.
+> Although I am busy, I study English every evening.
+> I need English for my work.
+> Therefore, I try to practice every day.
+> I use several ways to practice.
+> For example, I read short articles in English.
 > Speaking is difficult for me. However, I keep practicing.
 
 ### Tự đối chiếu phần nói
@@ -138,13 +138,3 @@ develop-65 | typing | Gõ hai câu từ các phần đã xáo: However, it is ve
 develop-66 | typing | Gõ hai câu từ các phần đã xáo: Therefore, I walk to work. / My office is near my house. | My office is near my house. Therefore, I walk to work. | Therefore giới thiệu kết quả.
 develop-67 | typing | Gõ hai câu từ các phần đã xáo: For example, I read English emails. / I use English every day. | I use English every day. For example, I read English emails. | For example giới thiệu một ví dụ cụ thể.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am busy during the week.`
-- `audio:en|Although I am busy, I study English every evening.`
-- `audio:en|I need English for my work.`

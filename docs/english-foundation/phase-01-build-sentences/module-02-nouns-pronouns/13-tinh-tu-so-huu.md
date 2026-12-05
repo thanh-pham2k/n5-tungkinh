@@ -102,13 +102,3 @@ m2-l3-pos-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | our n
 m2-l3-pos-typing-01 | typing | Gõ câu từ các từ đã xáo: her mother / knows / Tom | Tom knows her mother. | Her đứng trước danh từ mother.
 m2-l3-pos-typing-02 | typing | Gõ câu từ các từ đã xáo: their house / like / I | I like their house. | Their là tính từ sở hữu đứng trước house.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|This is my book.`
-- `audio:en|We love our teacher.`
-- `audio:en|They like their house.`

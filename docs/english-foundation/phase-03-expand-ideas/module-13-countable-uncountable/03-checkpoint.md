@@ -203,7 +203,6 @@ COUNTABLE
 How many apples?
 How many eggs?
 
-
 UNCOUNTABLE
 → How much...?
 
@@ -228,30 +227,6 @@ cu-28 | single_choice | Chọn câu đúng. | How many rice do we need? | How mu
 cu-29 | word_order | Sắp xếp thành câu đúng. | do we need / How many bananas | How many bananas do we need? | Bananas đếm được nên dùng How many.
 cu-30 | typing | Gõ câu từ các từ đã xáo: is there / How much milk | How much milk is there? | Milk không đếm được nên dùng How much.
 ```
-
----
-
-## 6. Nghe trong ngữ cảnh
-
-Nghe Emma và Jack kiểm tra đồ ăn trước khi đi mua sắm.
-
-`audio:en|Emma and Jack are checking the kitchen before they go shopping. They have a lot of rice and some bread. There are a few apples on the table and four eggs in the fridge. They don't have much milk, and there isn't any coffee. Jack asks how many bananas they need. Emma says they need six bananas. They also need two bottles of milk and a little sugar.`
-
-```quiz-deck id="cu-checkpoint-listening"
-cu-31 | single_choice | Emma và Jack có nhiều thứ gì? | Rice | Milk | Coffee | Bananas | 1 | Bài nghe nói They have a lot of rice.
-cu-32 | single_choice | Có bao nhiêu táo theo cách mô tả trong bài? | A lot of apples | A few apples | A little apples | Much apples | 2 | Bài nghe nói There are a few apples.
-cu-33 | single_choice | Có bao nhiêu quả trứng? | Two | Three | Four | Six | 3 | Bài nghe nói four eggs in the fridge.
-cu-34 | single_choice | Họ có nhiều sữa không? | Yes, a lot. | No, not much. | Yes, many. | No, not many milk. | 2 | Bài nghe nói They don't have much milk.
-cu-35 | single_choice | Họ có cà phê không? | Yes, some. | Yes, a little. | No, there isn't any. | Yes, a lot. | 3 | Bài nghe nói there isn't any coffee.
-cu-36 | single_choice | Họ cần bao nhiêu quả chuối? | Four | Five | Six | Eight | 3 | Emma nói they need six bananas.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Emma and Jack are checking the kitchen before they go shopping. They have a lot of rice and some bread. There are a few apples on the table and four eggs in the fridge. They don't have much milk, and there isn't any coffee. Jack asks how many bananas they need. Emma says they need six bananas. They also need two bottles of milk and a little sugar.
-
-</details>
 
 ---
 
@@ -292,12 +267,12 @@ Bạn có thể dùng:
 
 Ví dụ:
 
-> There are some apples in the fridge.  
-> We have a lot of vegetables.  
-> There are only a few eggs.  
-> We have a little milk.  
-> We don't have much rice.  
-> There isn't any coffee.  
+> There are some apples in the fridge.
+> We have a lot of vegetables.
+> There are only a few eggs.
+> We have a little milk.
+> We don't have much rice.
+> There isn't any coffee.
 > I need to buy some eggs and coffee.
 
 ### Tự đối chiếu phần nói
@@ -442,7 +417,6 @@ Countable
 
 How many apples?
 How many eggs?
-
 
 Uncountable
 → How much...?

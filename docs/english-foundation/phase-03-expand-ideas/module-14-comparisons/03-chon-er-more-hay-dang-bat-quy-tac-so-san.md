@@ -109,13 +109,3 @@ comp-36 | single_choice | Sofa thoải mái hơn ghế. Chọn câu đúng. | Th
 comp-37 | word_order | Sắp xếp thành câu đúng. | than the train / is cheaper / The bus | The bus is cheaper than the train. | Cheap dùng dạng cheaper.
 comp-38 | typing | Gõ câu từ các từ đã xáo: than my old apartment / is bigger / My new apartment | My new apartment is bigger than my old apartment. | Big chuyển thành bigger.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The blue shirt is cheaper than the black shirt.`
-- `audio:en|The black shirt is more expensive than the blue shirt.`
-- `audio:en|This phone is better than that phone.`

@@ -85,16 +85,16 @@ linkcheck-06 | word_order | Sắp xếp thành câu đúng. | because it is near
 
 Ví dụ:
 
-- `Although I was tired, I studied.`  
+- `Although I was tired, I studied.`
   → Mặc dù mệt, tôi vẫn học.
 
-- `The job is difficult. However, I like it.`  
+- `The job is difficult. However, I like it.`
   → Công việc khó. Tuy nhiên, tôi thích nó.
 
-- `My office is nearby. Therefore, I walk to work.`  
+- `My office is nearby. Therefore, I walk to work.`
   → Văn phòng ở gần. Vì vậy, tôi đi bộ đi làm.
 
-- `I use English at work. For example, I read emails in English.`  
+- `I use English at work. For example, I read emails in English.`
   → Tôi dùng tiếng Anh ở nơi làm việc. Ví dụ, tôi đọc email bằng tiếng Anh.
 
 ### Dấu câu cần nhớ
@@ -204,30 +204,6 @@ linkcheck-18 | typing | Gõ hai câu từ các phần đã xáo: Therefore, I to
 
 ---
 
-## 4. Nghe trong ngữ cảnh
-
-Nghe Mia nói về việc học tiếng Anh.
-
-`audio:en|I work full time, so I don't have much free time. However, I study English every evening because I need it for my job. Although I am sometimes tired, I practice for at least thirty minutes. I use different ways to learn. For example, I listen to short English conversations and read simple articles. English is sometimes difficult, but I enjoy learning it. Therefore, I try to practice every day.`
-
-```quiz-deck
-linkcheck-19 | single_choice | Vì sao Mia không có nhiều thời gian rảnh? | She studies all day. | She works full time. | She travels every day. | She sleeps a lot. | 2 | Mia làm việc toàn thời gian nên không có nhiều thời gian rảnh.
-linkcheck-20 | single_choice | Vì sao Mia học tiếng Anh mỗi tối? | Because she needs it for her job. | Because she dislikes English. | Because her office is near. | Because she has no job. | 1 | Mia nói she studies English because she needs it for her job.
-linkcheck-21 | single_choice | Mia làm gì mặc dù đôi khi mệt? | She stops studying. | She practices for at least thirty minutes. | She goes to work. | She sleeps immediately. | 2 | Although giới thiệu sự tương phản giữa tired và vẫn practice.
-linkcheck-22 | single_choice | Ví dụ nào được đưa ra về cách Mia học? | Cooking and shopping | Driving and working | Listening to conversations and reading articles | Sleeping and exercising | 3 | Đây là hai ví dụ được giới thiệu bằng For example.
-linkcheck-23 | single_choice | Từ nào giới thiệu sự tương phản sau câu đầu? | Therefore | However | Because | So | 2 | However chuyển từ ít thời gian rảnh sang việc Mia vẫn học mỗi tối.
-linkcheck-24 | single_choice | Kết quả cuối cùng là Mia làm gì? | She stops learning. | She changes jobs. | She tries to practice every day. | She never reads English. | 3 | Therefore giới thiệu kết quả ở cuối đoạn.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I work full time, so I don't have much free time. However, I study English every evening because I need it for my job. Although I am sometimes tired, I practice for at least thirty minutes. I use different ways to learn. For example, I listen to short English conversations and read simple articles. English is sometimes difficult, but I enjoy learning it. Therefore, I try to practice every day.
-
-</details>
-
----
-
 ## 5. Đọc trong ngữ cảnh
 
 Đọc đoạn sau:
@@ -268,12 +244,12 @@ Cố gắng dùng ít nhất:
 
 ### Ví dụ
 
-> I work during the day and study English in the evening.  
-> My job is busy, but I like it.  
-> I study English because I need it for work.  
-> Although I am sometimes tired, I study for thirty minutes every evening.  
-> I use English in different situations.  
-> For example, I sometimes read emails in English.  
+> I work during the day and study English in the evening.
+> My job is busy, but I like it.
+> I study English because I need it for work.
+> Although I am sometimes tired, I study for thirty minutes every evening.
+> I use English in different situations.
+> For example, I sometimes read emails in English.
 > English is important for my job. Therefore, I want to improve it.
 
 ### Tự đối chiếu phần nói

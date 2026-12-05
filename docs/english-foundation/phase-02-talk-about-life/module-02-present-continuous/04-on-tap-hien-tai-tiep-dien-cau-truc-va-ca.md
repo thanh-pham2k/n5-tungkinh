@@ -27,13 +27,3 @@ p2-m2-l1-typing-1 | typing | Gõ câu từ các từ đã xáo: working / He / t
 p2-m2-l2-typing-1 | typing | Gõ câu từ các từ đã xáo: raining / It / right now / is | It is raining right now. | It is raining diễn tả hành động đang diễn ra, right now đứng cuối câu.
 p2-m2-l3-typing-1 | typing | Gõ câu từ các từ đã xáo: isn't / She / sleeping | She isn't sleeping. | She + isn't + sleeping (phủ định).
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I am studying English.`
-
-`audio:en|She is cooking dinner right now.`
-
-`audio:en|What are you doing?`

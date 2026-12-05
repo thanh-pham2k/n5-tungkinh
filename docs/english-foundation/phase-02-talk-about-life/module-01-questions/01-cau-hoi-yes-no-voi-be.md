@@ -32,8 +32,3 @@ p2-m1-l1-extra-be-09 | typing | Gõ câu từ các từ đã xáo: a nurse / Is 
 p2-m1-l1-extra-be-10 | typing | Gõ câu từ các từ đã xáo: in the classroom / Are / the students | Are the students in the classroom? | The students là số nhiều nên dùng Are.
 p2-m1-l1-typing-1 | typing | Gõ câu từ các từ đã xáo: he / Is / at home | Is he at home? | Đảo Is lên trước he, at home là cụm giới từ chỉ nơi chốn.
 ```
-
-## Nghe và nhắc lại
-
-- `audio:en|Are you a student?`
-- `audio:en|Is Anna at home?`

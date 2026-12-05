@@ -199,9 +199,7 @@ export default function ToeicCourse({ onLogout, embedded = false }) {
         {error && (
           <>
             <Status error>{error}</Status>
-            <button className="button" onClick={load}>
-              Thử lại
-            </button>
+            <Button onClick={load}>Thử lại</Button>
           </>
         )}
         {!busy &&

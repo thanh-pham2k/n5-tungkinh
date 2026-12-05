@@ -95,13 +95,3 @@ l1-svo-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | movies /
 l1-svo-typing-01 | typing | Gõ câu từ các từ đã xáo: books / read / They | They read books. | They là chủ ngữ, read là động từ và books là tân ngữ.
 l1-svo-typing-02 | typing | Gõ câu từ các từ đã xáo: tea / My mother / drinks | My mother drinks tea. | Tea là tân ngữ của drinks.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Who likes?`
-- `audio:en|Does what?`
-- `audio:en|Likes what?`

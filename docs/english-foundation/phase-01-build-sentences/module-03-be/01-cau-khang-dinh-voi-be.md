@@ -125,13 +125,3 @@ p1-m03-affirm-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | r
 p1-m03-affirm-typing-01 | typing | Gõ câu từ các từ đã xáo: busy / We / are | We are busy. | We đi với are.
 p1-m03-affirm-typing-02 | typing | Gõ câu từ các từ đã xáo: at home / Tom / is | Tom is at home. | Tom là chủ ngữ số ít nên dùng is.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am tired.`
-- `audio:en|She is happy.`
-- `audio:en|They are ready.`

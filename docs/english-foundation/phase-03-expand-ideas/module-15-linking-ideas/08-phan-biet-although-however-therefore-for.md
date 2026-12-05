@@ -41,16 +41,16 @@ Trước khi chọn từ nối, hãy hỏi:
 
 ### Cùng một chủ đề
 
-`Although my apartment is small, it is comfortable.`  
+`Although my apartment is small, it is comfortable.`
 → Mặc dù căn hộ nhỏ, nó vẫn thoải mái.
 
-`My apartment is small. However, it is comfortable.`  
+`My apartment is small. However, it is comfortable.`
 → Căn hộ nhỏ. Tuy nhiên, nó thoải mái.
 
-`My apartment is near my office. Therefore, I walk to work.`  
+`My apartment is near my office. Therefore, I walk to work.`
 → Căn hộ gần văn phòng. Vì vậy, tôi đi bộ đi làm.
 
-`There are many useful places near my apartment. For example, there is a supermarket across the street.`  
+`There are many useful places near my apartment. For example, there is a supermarket across the street.`
 → Có nhiều nơi hữu ích gần căn hộ. Ví dụ, có một siêu thị bên kia đường.
 
 ### Luyện tập
@@ -130,13 +130,3 @@ develop-31 | single_choice | Chọn câu đúng. | Although I was busy, but I he
 develop-32 | word_order | Sắp xếp thành hai câu đúng. | However, I like it. / My job is difficult. | My job is difficult. However, I like it. | However giới thiệu ý tương phản với câu trước.
 develop-33 | typing | Gõ hai câu từ các phần đã xáo: Therefore, I took a taxi. / The bus was late. | The bus was late. Therefore, I took a taxi. | Therefore giới thiệu kết quả.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Although it was cold, I still went for a walk.`
-- `audio:en|I exercise every day. For example, I walk to work.`
-- `audio:en|My job is difficult. However, I like it.`

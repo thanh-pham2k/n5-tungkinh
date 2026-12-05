@@ -178,36 +178,6 @@ p1-cp-m04-typing-05 | typing | Gõ câu từ các từ đã xáo: at night / som
 
 ---
 
-## 3. Nghe và đọc
-
-Nghe **trước khi mở transcript**. Cố gắng nhận ra:
-
-- người nói là ai;
-- cô ấy làm gì mỗi ngày;
-- anh trai cô ấy làm việc ở đâu;
-- một việc cô ấy không làm vào buổi tối.
-
-`audio:en|My name is Lan. I am a student. I study English every day. I usually study after school. My brother Minh works at a bank. He often walks to work. He doesn't work on Sundays. I like coffee, but I don't drink coffee at night.`
-
-```quiz-deck
-p1-cp-m04-listen-01 | single_choice | Lan làm gì mỗi ngày? | She watches TV. | She studies English. | She works at a bank. | She plays football. | 2 | Lan nói “I study English every day.”
-p1-cp-m04-listen-02 | single_choice | Minh làm việc ở đâu? | At a hospital | At a school | At a bank | At home | 3 | Lan nói “My brother Minh works at a bank.”
-p1-cp-m04-listen-03 | single_choice | Minh thường đi làm bằng cách nào? | He walks. | He drives. | He cycles. | He takes a bus. | 1 | Lan nói “He often walks to work.”
-p1-cp-m04-listen-04 | single_choice | Minh có làm việc vào Chủ nhật không? | Có | Không | Chỉ buổi sáng | Không có thông tin | 2 | Lan nói “He doesn't work on Sundays.”
-p1-cp-m04-listen-05 | single_choice | Lan không làm gì vào buổi tối? | Study English | Drink coffee | Eat dinner | Read books | 2 | Lan nói “I don't drink coffee at night.”
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Lan. I am a student. I study English every day. I usually study after school. My brother Minh works at a bank. He often walks to work. He doesn't work on Sundays. I like coffee, but I don't drink coffee at night.
-
-→ Tôi tên là Lan. Tôi là học sinh. Tôi học tiếng Anh mỗi ngày. Tôi thường học sau giờ học. Anh hoặc em trai tôi, Minh, làm việc tại ngân hàng. Anh ấy thường đi bộ đến chỗ làm. Anh ấy không làm việc vào Chủ nhật. Tôi thích cà phê, nhưng tôi không uống cà phê vào buổi tối.
-
-</details>
-
----
-
 ## 4. Thực hành tổng hợp Phase 1
 
 ### Đọc
@@ -401,28 +371,6 @@ Nếu còn nhầm một nhóm cấu trúc, hãy quay lại đúng lesson đó v�
 ---
 
 ## Thực hành tổng hợp Phase 1
-
-### Nghe, rồi đọc
-
-Nghe trước khi mở đoạn văn, ghi lại những thông tin bạn nhận ra. Sau đó mở đoạn văn để đọc và đối chiếu.
-
-`audio:en|My name is Lan. I am a student. I study English every day. My brother works at a bank. He is busy, but he is happy.`
-
-<details>
-<summary>Mở đoạn văn</summary>
-
-> My name is Lan. I am a student. I study English every day. My brother works at a bank. He is busy, but he is happy.
-
-</details>
-
-Không nhìn lại đoạn văn, thử trả lời: Lan là ai? Lan học gì mỗi ngày? Anh hoặc em trai của Lan làm việc ở đâu?
-
-<details>
-<summary>Tự đối chiếu</summary>
-
-Lan là học sinh; cô ấy học tiếng Anh mỗi ngày; anh hoặc em trai làm ở ngân hàng.
-
-</details>
 
 ### Nói và viết
 

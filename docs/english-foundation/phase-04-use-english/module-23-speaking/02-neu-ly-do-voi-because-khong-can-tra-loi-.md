@@ -195,13 +195,3 @@ I also have friendly coworkers.
 m23l1q22 | single_choice | Mục tiêu tốt nhất khi trả lời speaking Foundation là gì? | Nói càng lâu càng tốt | Dùng thật nhiều từ khó | Trả lời rõ rồi thêm lý do và chi tiết khi cần | Luôn nói ít nhất mười câu | 3 | Một câu trả lời ngắn nhưng rõ và có lý do hữu ích hơn câu dài nhưng rời rạc.
 m23l1q23 | single_choice | Do you like your neighborhood? Câu nào vừa đủ rõ và tự nhiên? | Yes. | Yes, I do. I like it because it is quiet and convenient. | Neighborhood because yes. | I neighborhood quiet do. | 2 | Câu trả lời trực tiếp và có lý do rõ ràng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I like this neighborhood because it is quiet.`
-- `audio:en|I cook at home because I want to save money.`
-- `audio:en|I walk every day because it helps me relax.`

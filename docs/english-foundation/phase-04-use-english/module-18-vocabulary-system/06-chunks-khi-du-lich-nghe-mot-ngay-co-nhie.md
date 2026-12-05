@@ -66,27 +66,3 @@ m18l2q35 | typing | Gõ câu từ các từ đã xáo: check in / I'd like to | 
 ```
 
 ---
-
----
-
-## Nghe: một ngày có nhiều ngữ cảnh
-
-Nghe và chú ý đến các chunks. Không cần cố nghe từng từ riêng lẻ.
-
-`audio:en|I start work at eight every morning. Today, I have a meeting at ten. After work, I need to buy a new jacket. I'm looking for something simple and not too expensive. Tomorrow, I'm traveling, so I also need to book a room near the station.`
-
-```quiz-deck
-m18l2q36 | single_choice | Người nói bắt đầu làm việc lúc mấy giờ? | Seven | Eight | Nine | Ten | 2 | Người nói nói start work at eight.
-m18l2q37 | single_choice | Người nói có gì lúc 10 giờ? | A meeting | A doctor's appointment | A bus | A hotel room | 1 | Người nói dùng chunk have a meeting.
-m18l2q38 | single_choice | Người nói đang tìm gì sau giờ làm? | Medicine | A hotel | A jacket | A passport | 3 | Người nói cần mua một chiếc áo khoác mới.
-m18l2q39 | single_choice | Người nói cần làm gì cho chuyến đi ngày mai? | Take a break | See a doctor | Send an email | Book a room | 4 | Người nói cần book a room gần nhà ga.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I start work at eight every morning. Today, I have a meeting at ten. After work, I need to buy a new jacket. I'm looking for something simple and not too expensive. Tomorrow, I'm traveling, so I also need to book a room near the station.
-
-</details>
-
----

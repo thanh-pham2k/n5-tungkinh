@@ -24,9 +24,3 @@ p2-m4-l1-typing-1 | typing | Gõ câu từ các từ đã xáo: happy / wasn't /
 p2-m4-l1-typing-2 | typing | Gõ câu từ các từ đã xáo: were / Where / yesterday / you | Where were you yesterday? | Where + were + you + yesterday?
 p2-m4-l1-typing-3 | typing | Gõ câu từ các từ đã xáo: last year / We / were / in London | We were in London last year. | We + were + in London + last year.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I was very tired yesterday.`

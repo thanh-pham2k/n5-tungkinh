@@ -50,11 +50,3 @@ p2-m6-l2-dialog-extra-8 | typing | Gõ câu từ các từ đã xáo: ask a ques
 p2-m6-l2-dialog-extra-9 | typing | Gõ câu từ các từ đã xáo: don't have to / You / wait / here | You don't have to wait here. | Don't have to diễn tả không bắt buộc.
 p2-m6-l2-dialog-extra-10 | typing | Gõ câu từ các từ đã xáo: must / wear / an ID card / Employees | Employees must wear an ID card. | Must + V1 diễn tả điều bắt buộc.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You should go.`
-- `audio:en|You must go.`
-- `audio:en|You may go.`

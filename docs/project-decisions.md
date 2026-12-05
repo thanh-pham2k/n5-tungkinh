@@ -1,12 +1,12 @@
-TL;DR Next.js + Neobrutalism là nền UI đã được chủ dự án chọn ngày 2026-10-24.
+TL;DR Next.js + Kotoba Cozy Design System (Japanese Cozy Minimalism + Kawaii UI) là nền UI đã được chủ dự án chọn.
 
 # Quyết định dự án
 
-## UI-01: Next.js với Neobrutalism, thay Ant Design
+## UI-01: Next.js với Kotoba Cozy Design System, thay Ant Design / Neobrutalism
 
-- Người quyết định/chịu trách nhiệm sản phẩm: chủ dự án, xác nhận trong chat: “Chuyển sang sử dụng nextjs và neobrutalism”.
-- Phạm vi: toàn bộ frontend trong đợt refactor này và các thay đổi tiếp theo.
-- Lý do: giao diện mobile first theo neobrutalism.com và sample được cung cấp; giữ luồng học hiện có.
+- Người quyết định/chịu trách nhiệm sản phẩm: chủ dự án, cập nhật ngày 2026-12-05 từ Neobrutalism sang **Kotoba Cozy Design System** (Japanese Cozy Minimalism + Kawaii UI Design).
+- Phạm vi: toàn bộ frontend và các thay đổi tiếp theo.
+- Lý do: giao diện mobile first ấm áp, tối giản, dễ thương, tạo cảm giác thư giãn muốn quay lại học mỗi ngày; giữ nguyên luồng học hiện có.
 - Giải pháp: Next.js App Router 16.4.3 + React 19.3.1; component React và CSS token của dự án. Không sử dụng Ant Design hoặc tự thêm thư viện UI khác.
 - Ảnh hưởng: không áp dụng phần Ant Design của UI-01; UI-04 về SSR Ant Design không áp dụng. Các rule accessibility, tách trách nhiệm và contract vẫn áp dụng.
 - Điều kiện xem lại: thay đổi định hướng UI hoặc có nhu cầu component mà lớp hiện tại không đáp ứng.

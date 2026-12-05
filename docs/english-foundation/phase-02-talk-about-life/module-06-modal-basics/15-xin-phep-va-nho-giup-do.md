@@ -73,11 +73,3 @@ p2-m6-l2-request-extra-1 | single_choice | Bạn muốn xin phép mở cửa s�
 p2-m6-l2-request-extra-2 | word_order | Sắp xếp câu nhờ người khác nói chậm hơn. | speak more slowly / Could / you / please | Could you speak more slowly please? | Could you...? dùng để nhờ người khác một cách lịch sự.
 p2-m6-l2-request-extra-3 | typing | Gõ câu từ các từ đã xáo: borrow your pen / Could / I | Could I borrow your pen? | Could I...? dùng để xin phép mượn đồ.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Can I...?`
-- `audio:en|Could I...?`
-- `audio:en|May I...?`

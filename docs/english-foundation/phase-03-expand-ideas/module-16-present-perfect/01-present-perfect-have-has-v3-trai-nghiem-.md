@@ -58,7 +58,6 @@ I / You / We / They
         ↓
        have
 
-
 He / She / It
         ↓
        has
@@ -99,13 +98,13 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `She have finished.`  
+❌ `She have finished.`
 ✅ `She has finished.`
 
-❌ `I have went there.`  
+❌ `I have went there.`
 ✅ `I have gone there.`
 
-❌ `He has ate lunch.`  
+❌ `He has ate lunch.`
 ✅ `He has eaten lunch.`
 
 Sau `have/has`, phải dùng **V3**, không dùng V2.
@@ -180,7 +179,6 @@ So sánh:
 I have visited Singapore.
 → trải nghiệm từ trước đến nay
 
-
 I visited Singapore last year.
 → sự kiện tại thời điểm quá khứ cụ thể
 ```
@@ -194,13 +192,3 @@ perfect-09 | single_choice | Câu nào đúng khi có last year? | I have visite
 perfect-10 | word_order | Sắp xếp thành câu đúng. | been to Singapore / have / We | We have been to Singapore. | Have been to có thể dùng để nói về trải nghiệm đến một nơi.
 perfect-11 | typing | Gõ câu từ các từ đã xáo: tried Japanese food / has / Mia | Mia has tried Japanese food. | Has tried diễn tả trải nghiệm của Mia.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have finished my work.`
-- `audio:en|She has cleaned her room.`
-- `audio:en|We have visited this place.`

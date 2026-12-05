@@ -82,11 +82,3 @@ p2-m6-l2-situation-extra-8 | typing | Gõ câu từ các từ đã xáo: your ph
 p2-m6-l2-situation-extra-9 | typing | Gõ câu từ các từ đã xáo: mustn't / You / park / here | You mustn't park here. | Mustn't diễn tả điều cấm.
 p2-m6-l2-situation-extra-10 | typing | Gõ câu từ các từ đã xáo: doesn't have to / She / work / tomorrow | She doesn't have to work tomorrow. | Doesn't have to diễn tả không bắt buộc.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|May I come in?`
-- `audio:en|Could you open the door?`
-- `audio:en|You should rest.`

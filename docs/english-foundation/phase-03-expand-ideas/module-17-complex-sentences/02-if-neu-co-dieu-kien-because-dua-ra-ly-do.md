@@ -49,10 +49,10 @@ Ví dụ:
 
 Hai từ này khác nhau:
 
-`When I get home, I make dinner.`  
+`When I get home, I make dinner.`
 → Khi tôi về nhà, tôi nấu ăn.
 
-`If I get home early, I make dinner.`  
+`If I get home early, I make dinner.`
 → Nếu tôi về nhà sớm, tôi nấu ăn.
 
 Cách nhớ:
@@ -61,7 +61,6 @@ Cách nhớ:
 when
 → thời gian
 → khi việc xảy ra
-
 
 if
 → điều kiện
@@ -132,7 +131,6 @@ because
 
 I stayed home because I was sick.
 
-
 so
 → giới thiệu KẾT QUẢ
 
@@ -159,13 +157,3 @@ clause-22 | single_choice | Câu nào gần nghĩa nhất với I stayed home be
 clause-23 | word_order | Sắp xếp thành câu đúng. | because I am hungry / I am making lunch | I am making lunch because I am hungry. | Because giới thiệu lý do làm bữa trưa.
 clause-24 | typing | Gõ câu từ các phần đã xáo: Because I was tired / I went to bed early | Because I was tired, I went to bed early. | Mệnh đề because đứng đầu được ngăn bằng dấu phẩy.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|If it rains, I stay home.`
-- `audio:en|If I have time, I cook dinner.`
-- `audio:en|I take the bus if it rains.`

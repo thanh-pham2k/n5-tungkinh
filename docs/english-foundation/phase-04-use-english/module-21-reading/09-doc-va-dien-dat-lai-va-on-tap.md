@@ -174,13 +174,3 @@ m21l2q67 | word_order | Sắp xếp thành câu paraphrase. | to save money / Ma
 m21l2q68 | typing | Gõ câu từ các từ đã xáo: less money / Mark / spends / each month | Mark spends less money each month. | Câu paraphrase ý reduce his monthly expenses.
 m21l2q69 | typing | Gõ câu từ các từ đã xáo: easier / exercising / this makes | This makes exercising easier. | This tham chiếu đến tình huống vừa được mô tả trong đoạn Sarah.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Nina now makes coffee at home to save money.`
-- `audio:en|This small change saves her money.`
-- `audio:en|She spends less money because she makes coffee at home.`

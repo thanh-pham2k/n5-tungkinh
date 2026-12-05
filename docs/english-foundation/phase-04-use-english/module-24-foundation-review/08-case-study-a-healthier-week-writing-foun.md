@@ -10,10 +10,6 @@ Nắm vững và vận dụng **case study — a healthier week & writing founda
 
 ### Bước 1 — Listening
 
-Nghe trước.
-
-`audio:en|I've been very busy recently, so I'm trying to make my daily routine healthier. I now walk to work three days a week because my office is close to my apartment. I also bring lunch from home instead of buying fast food. On weekends, I usually go swimming with a friend.`
-
 ### Luyện tập
 
 ```quiz-deck
@@ -141,41 +137,6 @@ Bài mẫu:
 
 ---
 
-## Listening Foundation
-
-Bạn chưa cần hiểu 100% từng từ.
-
-Bạn nên có thể:
-
-```text id="m24l2ielts01"
-[ ] Hiểu chủ đề chung của đoạn nghe ngắn.
-
-[ ] Tìm được thông tin cụ thể như time, place, number và action.
-
-[ ] Nhận ra khi kế hoạch hoặc thông tin thay đổi.
-
-[ ] Xác định final result.
-
-[ ] Nghe 2–3 lần trước khi cần transcript.
-
-[ ] Không phụ thuộc vào việc dịch từng từ.
-```
-
-### Dấu hiệu cần ôn lại
-
-Nếu bạn thường:
-
-- nghe được từ nhưng không hiểu ý chung;
-- chọn ngay số đầu tiên nghe thấy;
-- bỏ lỡ `but`, `instead`, `so`, `then`;
-- chỉ hiểu khi nhìn transcript;
-
-hãy ôn lại **Listening Foundation**.
-
----
-
----
-
 ## Reading Foundation
 
 Bạn nên có thể:
@@ -243,9 +204,9 @@ Bạn nên có thể:
 
 Nếu thường chỉ nói:
 
-> `Yes.`  
-> `No.`  
-> `At home.`  
+> `Yes.`
+> `No.`
+> `At home.`
 > `Because I like it.`
 
 hãy ôn lại **Speaking Foundation**.
@@ -346,15 +307,6 @@ m24l2review16 | typing | Gõ câu từ các từ đã xáo: for example / after 
 
 ---
 
-## Listening & Daily Routine
-
-- `I usually get up at seven and have breakfast at home.` → Tôi thường dậy lúc 7 giờ và ăn sáng ở nhà.
-- `I normally take the bus to work.` → Tôi thường đi xe buýt đến chỗ làm.
-- `Today, I'm working from home.` → Hôm nay tôi đang làm việc ở nhà.
-- `After work, I'm going to cook dinner.` → Sau giờ làm, tôi định nấu bữa tối.
-
----
-
 ## Reading & Understanding
 
 - `The main idea is about her daily routine.` → Ý chính nói về thói quen hằng ngày của cô ấy.
@@ -383,26 +335,6 @@ m24l2review16 | typing | Gõ câu từ các từ đã xáo: for example / after 
 ---
 
 # Tự kiểm tra cuối bài
-
----
-
-## Listening
-
-Bạn đạt nền tảng nếu có thể:
-
-```text id="m24l2check01"
-LISTEN
-↓
-GIST
-↓
-DETAILS
-↓
-FINAL RESULT
-```
-
-mà không cần hiểu từng từ.
-
----
 
 ---
 
@@ -467,5 +399,3 @@ CHECK
 ```
 
 và tự viết một đoạn **3–5 câu** rõ ràng.
-
----

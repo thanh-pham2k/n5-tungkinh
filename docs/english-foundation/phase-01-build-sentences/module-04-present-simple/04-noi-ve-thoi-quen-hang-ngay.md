@@ -53,11 +53,3 @@ p1-m04-routine-typing-02 | typing | Gõ câu từ các từ đã xáo: at night 
 p1-m04-review-mcq-01 | single_choice | Chọn câu diễn tả thói quen. | I drink coffee every morning. | I am drinking coffee now. | I drank coffee yesterday. | I will drink coffee tomorrow. | 1 | Every morning cho biết đây là thói quen nên dùng hiện tại đơn.
 p1-m04-review-mcq-02 | single_choice | Điền “We ___ English every day.” | studies | study | studying | studied | 2 | We dùng động từ nguyên mẫu study.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I often drink coffee in the morning.`
-- `audio:en|Tom often watches TV after dinner.`
-- `audio:en|I usually get up at 7 a.m.`

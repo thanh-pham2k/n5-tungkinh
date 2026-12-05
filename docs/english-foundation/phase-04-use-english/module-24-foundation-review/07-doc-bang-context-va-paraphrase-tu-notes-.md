@@ -299,11 +299,3 @@ m24l2q23 | typing | Gõ câu từ các từ đã xáo: after dinner / for thirty
 ---
 
 # Phần V — Tình huống tích hợp bốn kỹ năng
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The supermarket is close to my apartment.`
-- `audio:en|The supermarket is near her home.`
-- `audio:en|Do you exercise regularly?`

@@ -75,12 +75,12 @@ Trong câu:
 
 ### Lỗi thường gặp
 
-❌ `a room small`  
+❌ `a room small`
 ✅ `a small room`
 
 Trong tiếng Anh, khi tính từ trực tiếp mô tả danh từ, tính từ thường đứng **trước danh từ**.
 
-❌ `a beautiful`  
+❌ `a beautiful`
 ✅ `a beautiful park`
 
 `Beautiful` là tính từ. Khi dùng theo cấu trúc này, cần có danh từ phía sau.
@@ -96,13 +96,3 @@ adj-10 | word_order | Sắp xếp thành câu đúng. | has / a new laptop / My 
 adj-11 | typing | Gõ câu từ các từ đã xáo: a beautiful park / This / is | This is a beautiful park. | Beautiful đứng trước danh từ park.
 adj-12 | typing | Gõ câu từ các từ đã xáo: works in / He / a busy office | He works in a busy office. | Busy đứng trước office để mô tả văn phòng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Lan is friendly.`
-- `audio:en|My room is small.`
-- `audio:en|This park is beautiful.`

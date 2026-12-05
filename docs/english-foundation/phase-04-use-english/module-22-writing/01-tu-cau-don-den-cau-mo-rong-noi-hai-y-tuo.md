@@ -87,7 +87,7 @@ Ví dụ:
 
 Có thể nối:
 
-> **I drink coffee and eat breakfast.**  
+> **I drink coffee and eat breakfast.**
 > Tôi uống cà phê và ăn sáng.
 
 Hai hành động có cùng chủ ngữ `I`, nên không cần lặp lại `I`.
@@ -103,7 +103,7 @@ Hai hành động có cùng chủ ngữ `I`, nên không cần lặp lại `I`.
 
 `and` cũng có thể nối hai ý:
 
-> **I work at home, and my brother works at an office.**  
+> **I work at home, and my brother works at an office.**
 > Tôi làm việc ở nhà, và anh/em trai tôi làm việc tại văn phòng.
 
 ### Lỗi thường gặp
@@ -141,7 +141,7 @@ Idea 1 + but + Idea 2
 
 ### Ví dụ
 
-> **The apartment is small, but it is comfortable.**  
+> **The apartment is small, but it is comfortable.**
 > Căn hộ nhỏ nhưng thoải mái.
 
 Hai ý:
@@ -186,13 +186,3 @@ m22l1q10 | single_choice | Câu nào diễn đạt sự tương phản? | I boug
 m22l1q11 | word_order | Sắp xếp thành câu hoàn chỉnh. | it's expensive / I like this phone / but | I like this phone, but it's expensive. | But thể hiện sự tương phản giữa thích sản phẩm và giá cao.
 m22l1q12 | typing | Gõ câu từ các từ đã xáo: but / the hotel is old / the rooms are clean | The hotel is old, but the rooms are clean. | But nối hai ý tương phản.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She studies.`
-- `audio:en|She studies English.`
-- `audio:en|She studies English every evening.`

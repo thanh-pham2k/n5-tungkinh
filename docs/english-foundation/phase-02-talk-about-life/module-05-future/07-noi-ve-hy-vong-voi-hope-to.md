@@ -55,11 +55,3 @@ p2-m5-l2-hope-extra-3 | word_order | Sắp xếp câu diễn tả hy vọng tìm
 p2-m5-l2-hope-extra-4 | word_order | Sắp xếp câu nói về hy vọng trong tương lai. | to meet / We / again / hope | We hope to meet again. | Hope to + meet diễn tả hy vọng gặp lại.
 p2-m5-l2-hope-extra-5 | typing | Gõ câu từ các từ đã xáo: next month / hopes to / visit / her grandparents / She | She hopes to visit her grandparents next month. | Hopes to visit diễn tả hy vọng thực hiện chuyến thăm.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I hope to travel next year.`
-- `audio:en|We hope to see you soon.`
-- `audio:en|She hopes to find a new job.`

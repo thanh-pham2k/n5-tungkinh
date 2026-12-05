@@ -33,7 +33,7 @@ Trong mẫu cơ bản, `already` đứng sau `have/has` và trước V3.
 
 ### Tình huống thực tế
 
-A: `Do you want some food?`  
+A: `Do you want some food?`
 B: `No, thanks. I have already eaten.`
 
 → Việc ăn đã xảy ra và kết quả hiện tại là **không cần ăn nữa**.
@@ -97,12 +97,10 @@ already
 
 I have already finished.
 
-
 yet
 → hỏi đã hoàn thành chưa
 
 Have you finished yet?
-
 
 not ... yet
 → chưa hoàn thành
@@ -128,13 +126,3 @@ perfect-30 | single_choice | Câu nào nói việc đã hoàn thành? | I haven'
 perfect-31 | word_order | Sắp xếp thành câu đúng. | yet / Have you / finished your work | Have you finished your work yet? | Yet thường đứng cuối câu hỏi.
 perfect-32 | typing | Gõ câu từ các từ đã xáo: yet / hasn't arrived / Anna | Anna hasn't arrived yet. | Yet đứng cuối câu phủ định trong mẫu cơ bản.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have already eaten.`
-- `audio:en|She has already finished her work.`
-- `audio:en|We have already booked the hotel.`

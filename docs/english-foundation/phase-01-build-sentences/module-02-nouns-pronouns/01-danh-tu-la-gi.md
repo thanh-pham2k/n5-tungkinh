@@ -68,13 +68,3 @@ m2-l1-noun-order-02 | word_order | Sắp xếp thành câu hoàn chỉnh. | the 
 m2-l1-noun-typing-01 | typing | Gõ câu từ các từ đã xáo: a doctor / see / They | They see a doctor. | A doctor là cụm danh từ chỉ người.
 m2-l1-noun-typing-02 | typing | Gõ câu từ các từ đã xáo: a city / visit / We | We visit a city. | A city là cụm danh từ chỉ nơi chốn.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She reads a book.`
-- `audio:en|We visit the park.`
-- `audio:en|They see a doctor.`

@@ -62,11 +62,3 @@ p2-m6-l2-neg-extra-3 | word_order | Sắp xếp câu diễn tả khả năng kh�
 p2-m6-l2-neg-extra-4 | word_order | Sắp xếp câu dự đoán phủ định. | tomorrow / may not / be / Anna / available | Anna may not be available tomorrow. | May not + be diễn tả khả năng không có mặt hoặc không rảnh.
 p2-m6-l2-neg-extra-5 | typing | Gõ câu từ các từ đã xáo: on time / arrive / might not / The bus | The bus might not arrive on time. | Might not + V1 diễn tả khả năng xe buýt không đến đúng giờ.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I might not come tonight.`
-- `audio:en|Tom may not be at home.`
-- `audio:en|We might not finish today.`

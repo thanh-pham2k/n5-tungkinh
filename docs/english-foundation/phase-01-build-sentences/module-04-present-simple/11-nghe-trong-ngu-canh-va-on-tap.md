@@ -6,30 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe và đọc trong ngữ cảnh
-
-`audio:en|Hi, I'm Tom. I work at a small office. I don't work on Sundays. My sister Anna works at a hospital. She doesn't work on Saturdays. Do I like coffee? Yes, I do. I drink coffee every morning. Does Anna like coffee? No, she doesn't. She usually drinks tea.`
-
-```quiz-deck
-p1-m04-listen2-mcq-01 | single_choice | Tom có làm việc vào Chủ nhật không? | Có | Không | Chỉ buổi sáng | Không có thông tin | 2 | Tom nói “I don't work on Sundays.”
-p1-m04-listen2-mcq-02 | single_choice | Anna làm việc ở đâu? | At a school | At home | At a hospital | At a shop | 3 | Tom nói “My sister Anna works at a hospital.”
-p1-m04-listen2-mcq-03 | single_choice | Anna có làm việc vào thứ Bảy không? | Có | Không | Chỉ buổi chiều | Không có thông tin | 2 | Tom nói “She doesn't work on Saturdays.”
-p1-m04-listen2-mcq-04 | single_choice | Tom có thích cà phê không? | Có | Không | Chỉ đôi khi | Không có thông tin | 1 | Tom trả lời “Yes, I do.”
-p1-m04-listen2-mcq-05 | single_choice | Anna thường uống gì? | Coffee | Milk | Water | Tea | 4 | Tom nói “She usually drinks tea.”
-p1-m04-listen2-mcq-06 | single_choice | Tại sao dùng “doesn't work” thay vì “doesn't works”? | Vì sau doesn't dùng động từ nguyên mẫu | Vì work luôn không có s | Vì Anna là số nhiều | Vì đây là quá khứ | 1 | Sau doesn't, động từ chính trở về dạng nguyên mẫu work.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Tom. I work at a small office. I don't work on Sundays. My sister Anna works at a hospital. She doesn't work on Saturdays. Do I like coffee? Yes, I do. I drink coffee every morning. Does Anna like coffee? No, she doesn't. She usually drinks tea.
-
-→ Xin chào, tôi là Tom. Tôi làm việc tại một văn phòng nhỏ. Tôi không làm việc vào Chủ nhật. Chị hoặc em gái tôi, Anna, làm việc tại một bệnh viện. Cô ấy không làm việc vào thứ Bảy. Tôi có thích cà phê không? Có. Tôi uống cà phê mỗi sáng. Anna có thích cà phê không? Không. Cô ấy thường uống trà.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

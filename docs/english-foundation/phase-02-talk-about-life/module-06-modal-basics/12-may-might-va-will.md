@@ -67,11 +67,3 @@ p2-m6-l2-compare-extra-3 | word_order | Sắp xếp câu thể hiện dự đoá
 p2-m6-l2-compare-extra-4 | word_order | Sắp xếp câu diễn tả khả năng chưa chắc chắn. | join us / might / Tom / later | Tom might join us later. | Might + V1 thể hiện khả năng.
 p2-m6-l2-compare-extra-5 | typing | Gõ câu từ các từ đã xáo: will / I think / tomorrow / rain / it | I think it will rain tomorrow. | I think + will dùng cho dự đoán tương lai.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Is Anna coming to the party?`
-- `audio:en|She might come.`
-- `audio:en|I think she'll come.`

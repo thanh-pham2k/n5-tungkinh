@@ -358,13 +358,3 @@ m22l2q55 | typing | Gõ câu từ các từ đã xáo: because / I study English
 m22l2q56 | typing | Gõ câu từ các từ đã xáo: so / the supermarket is nearby / I usually walk there | The supermarket is nearby, so I usually walk there. | So nối tình huống với kết quả.
 m22l2q57 | typing | Gõ câu từ các từ đã xáo: but / my neighborhood is busy / I like living there | My neighborhood is busy, but I like living there. | But thể hiện tương phản.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I like having a simple morning routine.`
-- `audio:en|I get up at seven and eat breakfast at home.`
-- `audio:en|I usually enjoy having a quiet weekend.`

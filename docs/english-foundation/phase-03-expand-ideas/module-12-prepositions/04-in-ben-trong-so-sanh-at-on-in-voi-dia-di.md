@@ -27,7 +27,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `My keys are on my bag.`  
+❌ `My keys are on my bag.`
 ✅ `My keys are in my bag.`
 
 Nếu chìa khóa ở **bên trong túi**, dùng `in`.
@@ -90,13 +90,3 @@ tp-46 | single_choice | Chọn câu đúng. | The books are on the table. | The 
 tp-47 | word_order | Sắp xếp thành câu đúng. | in the kitchen / is / My mother | My mother is in the kitchen. | In diễn tả vị trí bên trong căn bếp.
 tp-48 | typing | Gõ câu từ các từ đã xáo: at the station / We / are | We are at the station. | At dùng để nói vị trí tại một điểm.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is in the kitchen.`
-- `audio:en|My keys are in my bag.`
-- `audio:en|The children are in the car.`

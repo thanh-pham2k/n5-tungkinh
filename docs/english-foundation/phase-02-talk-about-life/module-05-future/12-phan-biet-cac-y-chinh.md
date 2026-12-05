@@ -66,11 +66,3 @@ p2-m5-l2-context-typing-1 | typing | Gõ câu từ các từ đã xáo: tomorrow
 p2-m5-l2-context-extra-1 | single_choice | Bạn thấy bạn mình đang mang túi nặng. Bạn muốn hỏi trước xem họ có cần giúp không. Chọn câu phù hợp nhất. | I plan to carry your bag. | I hope to carry your bag. | Shall we carry your bag? | Shall I carry your bag? | 4 | Shall I dùng để hỏi xem người nghe có muốn mình giúp không.
 p2-m5-l2-context-extra-2 | typing | Bạn muốn rủ bạn mình cùng uống cà phê. Gõ câu từ các từ đã xáo: coffee / have / Shall / we / some | Shall we have some coffee? | Shall we dùng để rủ hai bên cùng làm một việc.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I plan to visit Da Nang next month.`
-- `audio:en|I hope to see my old friends there.`
-- `audio:en|I'll call you when I arrive.`

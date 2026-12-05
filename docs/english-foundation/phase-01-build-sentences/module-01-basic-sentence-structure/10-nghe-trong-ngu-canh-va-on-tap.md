@@ -6,32 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-Nghe đoạn giới thiệu ngắn:
-
-`audio:en|Hi, I am Anna. I am a student. My father is an engineer. My mother is a teacher. My parents are busy today. My brother is tired, but I am happy.`
-
-```quiz-deck
-l2-listen-mcq-01 | single_choice | Anna là gì? | A teacher | A student | An engineer | A developer | 2 | Anna nói “I am a student.”
-l2-listen-mcq-02 | single_choice | Bố của Anna làm nghề gì? | Teacher | Student | Engineer | Doctor | 3 | Anna nói “My father is an engineer.”
-l2-listen-mcq-03 | single_choice | Mẹ của Anna làm nghề gì? | Teacher | Engineer | Student | Developer | 1 | Anna nói “My mother is a teacher.”
-l2-listen-mcq-04 | single_choice | Bố mẹ của Anna hôm nay như thế nào? | Happy | Tired | Busy | Quiet | 3 | Anna nói “My parents are busy today.”
-l2-listen-mcq-05 | single_choice | Ai đang mệt? | Anna | Anna's brother | Anna's mother | Anna's father | 2 | Anna nói “My brother is tired.”
-l2-listen-mcq-06 | single_choice | Từ nào là tính từ trong “My parents are busy today”? | parents | are | busy | today | 3 | Busy là tính từ mô tả trạng thái của bố mẹ Anna.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I am Anna. I am a student. My father is an engineer. My mother is a teacher. My parents are busy today. My brother is tired, but I am happy.
-
-→ Xin chào, tôi là Anna. Tôi là học sinh. Bố tôi là kỹ sư. Mẹ tôi là giáo viên. Hôm nay bố mẹ tôi bận. Em trai tôi mệt, nhưng tôi vui.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

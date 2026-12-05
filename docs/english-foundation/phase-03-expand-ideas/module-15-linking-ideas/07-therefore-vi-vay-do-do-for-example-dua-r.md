@@ -22,16 +22,16 @@ Lý do. Therefore, kết quả.
 
 Ví dụ:
 
-- `I was tired. Therefore, I went to bed early.`  
+- `I was tired. Therefore, I went to bed early.`
   → Tôi mệt. Vì vậy, tôi đi ngủ sớm.
 
-- `The bus was late. Therefore, I took a taxi.`  
+- `The bus was late. Therefore, I took a taxi.`
   → Xe buýt đến muộn. Vì vậy, tôi đi taxi.
 
-- `The phone was too expensive. Therefore, I didn't buy it.`  
+- `The phone was too expensive. Therefore, I didn't buy it.`
   → Điện thoại quá đắt. Vì vậy, tôi không mua.
 
-- `My office is near my house. Therefore, I walk to work.`  
+- `My office is near my house. Therefore, I walk to work.`
   → Văn phòng gần nhà. Vì vậy, tôi đi bộ đi làm.
 
 ### Dấu câu cơ bản
@@ -102,16 +102,16 @@ Mẫu cơ bản:
 
 Ví dụ:
 
-`I like outdoor activities. For example, I often walk in the park.`  
+`I like outdoor activities. For example, I often walk in the park.`
 → Tôi thích các hoạt động ngoài trời. Ví dụ, tôi thường đi bộ trong công viên.
 
-`I eat healthy food. For example, I eat vegetables and fruit every day.`  
+`I eat healthy food. For example, I eat vegetables and fruit every day.`
 → Tôi ăn thực phẩm lành mạnh. Ví dụ, tôi ăn rau và trái cây mỗi ngày.
 
-`There are many useful things in this shop. For example, you can buy notebooks and pens.`  
+`There are many useful things in this shop. For example, you can buy notebooks and pens.`
 → Có nhiều đồ hữu ích trong cửa hàng này. Ví dụ, bạn có thể mua sổ và bút.
 
-`I use English at work. For example, I read emails in English.`  
+`I use English at work. For example, I read emails in English.`
 → Tôi dùng tiếng Anh trong công việc. Ví dụ, tôi đọc email bằng tiếng Anh.
 
 ### Dấu câu cơ bản
@@ -143,13 +143,3 @@ develop-18 | single_choice | Câu nào dùng For example đúng mục đích? | 
 develop-19 | word_order | Sắp xếp thành hai câu đúng. | For example, I eat apples every day. / I like fruit. | I like fruit. For example, I eat apples every day. | Câu thứ hai đưa ra ví dụ cụ thể cho fruit.
 develop-20 | typing | Gõ hai câu từ các phần đã xáo: For example, I read English emails. / I use English at work. | I use English at work. For example, I read English emails. | Đọc email tiếng Anh là ví dụ cụ thể cho việc dùng tiếng Anh ở nơi làm việc.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I was tired. Therefore, I went to bed early.`
-- `audio:en|The bus was late. Therefore, I took a taxi.`
-- `audio:en|The phone was too expensive. Therefore, I didn't buy it.`

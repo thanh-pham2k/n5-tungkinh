@@ -171,13 +171,3 @@ m24l1q08 | single_choice | Câu nào nói về kế hoạch cuối tuần? | I'm
 m24l1q09 | word_order | Sắp xếp thành câu đang diễn ra. | dinner / is cooking / she / now | She is cooking dinner now. | Cấu trúc là subject + be + V-ing.
 m24l1q10 | typing | Gõ câu từ các từ đã xáo: yesterday / at home / I / worked | I worked at home yesterday. | Yesterday xác định hành động thuộc quá khứ.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She studies.`
-- `audio:en|They live here.`
-- `audio:en|I study English every evening.`

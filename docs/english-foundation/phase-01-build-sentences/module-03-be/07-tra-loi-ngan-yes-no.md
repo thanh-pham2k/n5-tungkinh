@@ -91,11 +91,3 @@ p1-m03-answer-typing-01 | typing | Gõ câu từ các từ đã xáo: are / Yes 
 p1-m03-review2-mcq-01 | single_choice | Chuyển “You are ready.” thành câu hỏi. | Is you ready? | Are you ready? | Do you ready? | You are ready? | 2 | Đưa are lên trước chủ ngữ you.
 p1-m03-review2-mcq-02 | single_choice | Điền “___ she busy?” | Are | Is | Am | Does | 2 | She đi với is.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Yes, she is.`
-- `audio:en|Yes, they are.`
-- `audio:en|No, she isn't.`

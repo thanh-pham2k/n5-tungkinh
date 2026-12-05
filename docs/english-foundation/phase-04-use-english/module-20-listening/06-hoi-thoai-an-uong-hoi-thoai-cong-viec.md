@@ -29,29 +29,6 @@ Anything else?
 That's all, thanks.
 ```
 
-### Nghe
-
-`audio:en|A: Hi. What can I get for you? B: I'd like a chicken sandwich and a coffee, please. A: Would you like a small or large coffee? B: A large one, please. A: Anything else? B: No, that's all. Thanks.`
-
-```quiz-deck
-m20l2q13 | single_choice | B gọi món gì? | A chicken sandwich | A salad | A pizza | A hamburger | 1 | B gọi a chicken sandwich.
-m20l2q14 | single_choice | B gọi đồ uống gì? | Tea | Juice | Coffee | Water | 3 | B nói and a coffee, please.
-m20l2q15 | single_choice | B chọn đồ uống size nào? | Small | Medium | Large | Không chọn size | 3 | B trả lời A large one, please.
-m20l2q16 | single_choice | B có gọi thêm món không? | Yes | No | B gọi thêm nước | Không rõ | 2 | B nói No, that's all.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-A: Hi. What can I get for you?  
-B: I'd like a chicken sandwich and a coffee, please.  
-A: Would you like a small or large coffee?  
-B: A large one, please.  
-A: Anything else?  
-B: No, that's all. Thanks.
-
-</details>
-
 ### Chú ý chunks
 
 Không cần xử lý:
@@ -94,28 +71,6 @@ Available or busy?
 Final time?
 ```
 
-### Nghe
-
-`audio:en|A: Are you free for a meeting tomorrow morning? B: Yes, but I have another meeting at nine. A: How about ten thirty? B: Ten thirty works for me. A: Great. Let's meet in Meeting Room Two.`
-
-```quiz-deck
-m20l2q21 | single_choice | Hai người đang sắp xếp việc gì? | Lunch | A meeting | A trip | A phone call | 2 | Họ đang sắp xếp một cuộc họp.
-m20l2q22 | single_choice | Tại sao 9 giờ không phù hợp với B? | B starts work at nine. | B has another meeting. | B is going home. | B has a doctor's appointment. | 2 | B nói I have another meeting at nine.
-m20l2q23 | single_choice | Hai người cuối cùng chọn giờ nào? | 9:00 | 9:30 | 10:00 | 10:30 | 4 | B đồng ý với ten thirty.
-m20l2q24 | single_choice | Họ sẽ gặp nhau ở đâu? | Meeting Room One | Meeting Room Two | A cafe | B's office | 2 | A nói Let's meet in Meeting Room Two.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-A: Are you free for a meeting tomorrow morning?  
-B: Yes, but I have another meeting at nine.  
-A: How about ten thirty?  
-B: Ten thirty works for me.  
-A: Great. Let's meet in Meeting Room Two.
-
-</details>
-
 ### Thông tin ban đầu và quyết định cuối
 
 Đừng chọn ngay số đầu tiên bạn nghe thấy.
@@ -147,8 +102,6 @@ Chúng thường giúp bạn nhận ra kế hoạch đang thay đổi.
 
 ### Luyện tập
 
-`audio:en|A: Can we meet at two? B: I'm busy at two. Is three okay? A: Yes, three is fine.`
-
 ```quiz-deck
 m20l2q25 | single_choice | Thời gian được đề xuất đầu tiên là gì? | One | Two | Three | Four | 2 | A đề xuất at two.
 m20l2q26 | single_choice | Tại sao 2 giờ không phù hợp? | B is busy. | A is busy. | The office is closed. | The meeting is canceled. | 1 | B nói I'm busy at two.
@@ -158,10 +111,8 @@ m20l2q27 | single_choice | Hai người cuối cùng gặp lúc mấy giờ? | O
 <details>
 <summary>Xem transcript</summary>
 
-A: Can we meet at two?  
-B: I'm busy at two. Is three okay?  
+A: Can we meet at two?
+B: I'm busy at two. Is three okay?
 A: Yes, three is fine.
 
 </details>
-
----

@@ -180,13 +180,3 @@ m22l1q36 | single_choice | Tại sao người nói thường đi bộ đi làm? 
 m22l1q37 | single_choice | But trong câu cuối thể hiện điều gì? | Thêm thông tin | Nguyên nhân | Kết quả | Tương phản | 4 | Chuyến đi chỉ mất 15 phút nhưng người nói vẫn rời nhà sớm.
 m22l1q38 | single_choice | Ý chính phù hợp nhất là gì? | The speaker's morning routine | How to make coffee | Public transportation | A difficult job | 1 | Toàn đoạn mô tả thói quen buổi sáng của người nói.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I cook dinner.`
-- `audio:en|I cook dinner every evening.`
-- `audio:en|I cook dinner every evening because I want to eat healthier food.`

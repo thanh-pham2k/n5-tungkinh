@@ -65,11 +65,3 @@ p2-m6-l1-have-extra-2 | single_choice | Chọn câu đúng về nghĩa vụ củ
 p2-m6-l1-have-extra-3 | word_order | Sắp xếp câu nói về nghĩa vụ công việc. | finish / have to / the project / We / today | We have to finish the project today. | We + have to + V1.
 p2-m6-l1-have-extra-4 | typing | Gõ câu từ các từ đã xáo: has to / study / every evening / My brother | My brother has to study every evening. | My brother là số ít nên dùng has to.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have to go to work now.`
-- `audio:en|We have to leave early.`
-- `audio:en|He has to wear a uniform.`

@@ -22,11 +22,3 @@ p2-m4-l3-order-1 | word_order | Sắp xếp thành câu hoàn chỉnh. | went / 
 p2-m4-l2-typing-1 | typing | Gõ câu từ các từ đã xáo: stopped / The bus / suddenly | The bus stopped suddenly. | The bus + stopped (gấp đôi p) + suddenly.
 p2-m4-l3-typing-1 | typing | Gõ câu từ các từ đã xáo: pizza / We / for dinner / ate | We ate pizza for dinner. | We + ate + pizza + for dinner.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I worked yesterday.`
-
-`audio:en|I went to school yesterday.`

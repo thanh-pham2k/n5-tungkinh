@@ -110,13 +110,3 @@ p1-m04-freq-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | cof
 p1-m04-freq-typing-01 | typing | Gõ câu từ các từ đã xáo: breakfast / usually / They / eat / at home | They usually eat breakfast at home. | Usually đứng trước động từ eat.
 p1-m04-freq-typing-02 | typing | Gõ câu từ các từ đã xáo: tired / sometimes / am / I | I am sometimes tired. | Với be, sometimes đứng sau am.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I usually study after work.`
-- `audio:en|I am usually tired after work.`
-- `audio:en|I never drink coffee.`

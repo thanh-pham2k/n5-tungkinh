@@ -6,29 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|Hi, I'm Anna. I'm a student. I'm at home today. My brother Tom is here too. He is tired, but I'm not tired. Our parents aren't at home. They are at work. Tom and I are hungry, but we aren't ready for dinner yet.`
-
-```quiz-deck
-p1-m03-listen-mcq-01 | single_choice | Anna là gì? | A teacher | A student | A doctor | An engineer | 2 | Anna nói “I'm a student.”
-p1-m03-listen-mcq-02 | single_choice | Anna đang ở đâu? | At school | At work | At home | At a hospital | 3 | Anna nói “I'm at home today.”
-p1-m03-listen-mcq-03 | single_choice | Ai đang mệt? | Anna | Tom | Their parents | Everyone | 2 | Anna nói về Tom “He is tired.”
-p1-m03-listen-mcq-04 | single_choice | Bố mẹ của Anna có ở nhà không? | Có | Không | Chỉ mẹ ở nhà | Không có thông tin | 2 | Anna nói “Our parents aren't at home.”
-p1-m03-listen-mcq-05 | single_choice | Anna và Tom đã sẵn sàng ăn tối chưa? | Rồi | Chỉ Anna sẵn sàng | Chỉ Tom sẵn sàng | Chưa | 4 | Anna nói “we aren't ready for dinner yet.”
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Anna. I'm a student. I'm at home today. My brother Tom is here too. He is tired, but I'm not tired. Our parents aren't at home. They are at work. Tom and I are hungry, but we aren't ready for dinner yet.
-
-→ Xin chào, tôi là Anna. Tôi là học sinh. Hôm nay tôi ở nhà. Anh hoặc em trai tôi, Tom, cũng ở đây. Anh ấy mệt, nhưng tôi không mệt. Bố mẹ chúng tôi không ở nhà. Họ đang ở chỗ làm. Tom và tôi đói, nhưng chúng tôi chưa sẵn sàng ăn tối.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

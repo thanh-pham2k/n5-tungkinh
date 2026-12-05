@@ -24,12 +24,12 @@ Bạn có thể dùng:
 
 Ví dụ:
 
-> I have three apples.  
-> There are some eggs in the fridge.  
-> I have some rice at home.  
-> There is some water in the fridge.  
-> I don't have any milk.  
-> I don't have any bananas.  
+> I have three apples.
+> There are some eggs in the fridge.
+> I have some rice at home.
+> There is some water in the fridge.
+> I don't have any milk.
+> I don't have any bananas.
 > I need some milk and some bananas.
 
 ### Tự đối chiếu phần nói
@@ -97,13 +97,3 @@ noun-67 | typing | Gõ câu từ các từ đã xáo: some bread / need / I | I 
 noun-68 | typing | Gõ câu từ các từ đã xáo: three bananas / on the table / There are | There are three bananas on the table. | Bananas là danh từ đếm được số nhiều.
 noun-69 | typing | Gõ câu từ các từ đã xáo: any coffee / at home / There isn't | There isn't any coffee at home. | Coffee không đếm được và any dùng trong câu phủ định.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have some ...`
-- `audio:en|There are some ...`
-- `audio:en|There is some ...`

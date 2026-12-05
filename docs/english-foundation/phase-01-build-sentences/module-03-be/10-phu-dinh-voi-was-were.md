@@ -70,11 +70,3 @@ p1-m03-pastneg-typing-02 | typing | Gõ câu từ các từ đã xáo: at home /
 ```quiz-deck
 p1-m03-review2-mcq-03 | single_choice | Trả lời khẳng định cho “Is he at home?” | Yes, he's. | Yes, he does. | Yes, he is. | Yes, he are. | 3 | Câu trả lời ngắn khẳng định dùng đầy đủ Yes, he is.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|He wasn't here yesterday.`
-- `audio:en|They weren't ready.`
-- `audio:en|She wasn't busy yesterday.`

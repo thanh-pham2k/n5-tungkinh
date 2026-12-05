@@ -38,11 +38,11 @@ Có thể dùng các câu hỏi:
 
 ### Ví dụ
 
-> I have been to Thailand.  
-> I have never traveled alone.  
-> I have tried Japanese food, and I really like it.  
-> I have already finished my work today.  
-> I haven't eaten dinner yet.  
+> I have been to Thailand.
+> I have never traveled alone.
+> I have tried Japanese food, and I really like it.
+> I have already finished my work today.
+> I haven't eaten dinner yet.
 > I have already made plans for this weekend.
 
 ### Tự đối chiếu phần nói
@@ -86,18 +86,14 @@ have/has
     ↓
    V3
 
-
 ever
 → hỏi trải nghiệm
-
 
 never
 → chưa bao giờ
 
-
 already
 → đã... rồi
-
 
 yet
 → chưa / ... chưa?
@@ -137,13 +133,3 @@ perfect-67 | typing | Gõ câu từ các từ đã xáo: never / have / I / trie
 perfect-68 | typing | Gõ câu từ các từ đã xáo: yet / Have you / finished your homework | Have you finished your homework yet? | Yet thường đứng cuối câu hỏi.
 perfect-69 | typing | Gõ câu từ các từ đã xáo: already / have / We / booked the hotel | We have already booked the hotel. | Already cho biết việc đặt khách sạn đã hoàn thành.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Have you ever traveled alone?`
-- `audio:en|Have you ever tried Japanese food?`
-- `audio:en|Have you ever been to another country?`

@@ -121,11 +121,3 @@ p2-m5-l2-time-extra-1 | single_choice | Bạn nói sẽ quay lại sau ba tuần
 p2-m5-l2-time-extra-2 | word_order | Sắp xếp câu nói về thời điểm trong tương lai. | in the future / work abroad / I will | I will work abroad in the future. | In the future diễn tả một thời điểm trong tương lai.
 p2-m5-l2-time-extra-3 | typing | Gõ câu từ các từ đã xáo: later / send / I'll / the email | I'll send the email later. | Later thường đứng cuối câu và diễn tả sau hoặc lát nữa.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I'll see you tomorrow.`
-- `audio:en|I'll call you tomorrow morning.`
-- `audio:en|We're going to travel next month.`

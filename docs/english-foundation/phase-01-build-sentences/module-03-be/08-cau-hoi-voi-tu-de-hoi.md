@@ -86,13 +86,3 @@ p1-m03-wh-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | your 
 p1-m03-wh-typing-01 | typing | Gõ câu từ các từ đã xáo: Tom / Where / is | Where is Tom? | Where hỏi nơi chốn và đứng trước is.
 p1-m03-wh-typing-02 | typing | Gõ câu từ các từ đã xáo: the meeting / When / is | When is the meeting? | When dùng để hỏi thời gian.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Where is she?`
-- `audio:en|How are you?`
-- `audio:en|What is your name?`

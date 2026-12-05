@@ -67,13 +67,3 @@ l2-compare-order-02 | word_order | Sắp xếp thành câu mô tả trạng thá
 l2-compare-typing-01 | typing | Gõ câu từ các từ đã xáo: an engineer / is / My father | My father is an engineer. | Engineer là danh từ chỉ nghề nghiệp và dùng an.
 l2-compare-typing-02 | typing | Gõ câu từ các từ đã xáo: busy / is / My father | My father is busy. | Busy là tính từ mô tả trạng thái.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My mother is a doctor.`
-- `audio:en|My mother is tired.`
-- `audio:en|My father is an engineer.`

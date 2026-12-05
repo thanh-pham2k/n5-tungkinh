@@ -27,13 +27,3 @@ p2-m3-l3-typing-1 | typing | Gõ câu từ các từ đã xáo: listening to mus
 p2-m3-l4-typing-1 | typing | Gõ câu từ các từ đã xáo: She / to visit / Paris / would like | She would like to visit Paris. | She + would like + to visit + Paris.
 p2-m3-l5-typing-1 | typing | Gõ câu từ các từ đã xáo: play football / I / with my friends / love to | I love to play football with my friends. | I + love to play + football + with my friends.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|I like reading books in my free time.`
-
-`audio:en|I would like a cup of tea, please.`
-
-`audio:en|I want to learn to swim. I need to practise more.`

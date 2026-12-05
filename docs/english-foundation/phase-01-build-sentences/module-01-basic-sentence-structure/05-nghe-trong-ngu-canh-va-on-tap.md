@@ -6,31 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-Nghe đoạn ngắn sau:
-
-`audio:en|My name is Anna. I work at home. My brother studies English every evening. My mother likes music. We watch movies together on weekends.`
-
-```quiz-deck
-l1-listen-mcq-01 | single_choice | Anna làm việc ở đâu? | At school | At home | At a hospital | At a restaurant | 2 | Anna nói “I work at home.”
-l1-listen-mcq-02 | single_choice | Anh trai của Anna học gì? | Music | English | Math | History | 2 | Anh trai của Anna studies English.
-l1-listen-mcq-03 | single_choice | Mẹ của Anna thích gì? | Coffee | Books | Music | Movies | 3 | Anna nói “My mother likes music.”
-l1-listen-mcq-04 | single_choice | Trong “My brother studies English.”, English là thành phần nào? | Subject | Verb | Object | Thời gian | 3 | English là đối tượng của hành động studies.
-l1-listen-mcq-05 | single_choice | Câu nào trong bài nghe có mẫu Subject + Verb + Object? | I work at home. | My mother likes music. | My name is Anna. | On weekends. | 2 | My mother là Subject, likes là Verb và music là Object.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Anna. I work at home. My brother studies English every evening. My mother likes music. We watch movies together on weekends.
-
-→ Tôi tên là Anna. Tôi làm việc ở nhà. Anh trai tôi học tiếng Anh mỗi tối. Mẹ tôi thích âm nhạc. Chúng tôi cùng xem phim vào cuối tuần.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

@@ -36,13 +36,13 @@ REASON
 
 Ví dụ:
 
-> **I usually cook at home because I want to eat healthier food.**  
+> **I usually cook at home because I want to eat healthier food.**
 > Tôi thường nấu ăn ở nhà vì tôi muốn ăn lành mạnh hơn.
 
-> **I prefer the train because it is faster.**  
+> **I prefer the train because it is faster.**
 > Tôi thích đi tàu hơn vì nó nhanh hơn.
 
-> **My favorite time of day is the evening because I can relax.**  
+> **My favorite time of day is the evening because I can relax.**
 > Khoảng thời gian tôi thích nhất trong ngày là buổi tối vì tôi có thể thư giãn.
 
 ### Nguyên tắc
@@ -83,24 +83,24 @@ REASON
 
 > **Do you exercise regularly?**
 
-> **Yes, I do. I exercise because it helps me stay healthy.**  
+> **Yes, I do. I exercise because it helps me stay healthy.**
 > Có. Tôi tập thể dục vì nó giúp tôi giữ sức khỏe.
 
 > **Do you usually eat out?**
 
-> **No, I don't. I usually cook at home because it saves money.**  
+> **No, I don't. I usually cook at home because it saves money.**
 > Không. Tôi thường nấu ở nhà vì việc đó tiết kiệm tiền.
 
 ### Với `be`
 
 > **Are you busy in the morning?**
 
-> **Yes, I am. I usually have a lot of work to do.**  
+> **Yes, I am. I usually have a lot of work to do.**
 > Có. Tôi thường có nhiều việc phải làm.
 
 > **Is your neighborhood quiet?**
 
-> **Yes, it is. There isn't much traffic at night.**  
+> **Yes, it is. There isn't much traffic at night.**
 > Có. Ban đêm không có nhiều xe cộ.
 
 ### Không cần dùng `because` trong mọi câu
@@ -241,13 +241,3 @@ m23l1q11 | single_choice | How do you get to work? | At eight. | By bus because 
 m23l1q12 | word_order | Sắp xếp thành câu trả lời cho Where do you usually have lunch? | because it is convenient / at the office / I usually have lunch | I usually have lunch at the office because it is convenient. | Câu trả lời nơi chốn trước rồi bổ sung lý do.
 m23l1q13 | typing | Gõ câu từ các từ đã xáo: after dinner / because I have free time then / I study English | I study English after dinner because I have free time then. | Câu trả lời có thời gian và lý do rõ ràng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Do you like working from home?`
-- `audio:en|Yes, I do.`
-- `audio:en|Yes, I do. I like working from home because it is quiet.`

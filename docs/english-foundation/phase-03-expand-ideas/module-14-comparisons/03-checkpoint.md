@@ -53,7 +53,6 @@ taller than
 cheaper than
 more expensive than
 
-
 1 đối tượng nổi bật trong nhóm
 → the + superlative
 
@@ -131,16 +130,16 @@ Ví dụ:
 
 ### Tránh dùng hai cách cùng lúc
 
-❌ `more taller`  
+❌ `more taller`
 ✅ `taller`
 
-❌ `the most cheapest`  
+❌ `the most cheapest`
 ✅ `the cheapest`
 
-❌ `expensiver`  
+❌ `expensiver`
 ✅ `more expensive`
 
-❌ `the expensivest`  
+❌ `the expensivest`
 ✅ `the most expensive`
 
 ### Kiểm tra nhanh
@@ -177,9 +176,9 @@ Ví dụ:
 
 Không dùng:
 
-❌ `gooder`  
-❌ `the goodest`  
-❌ `badder`  
+❌ `gooder`
+❌ `the goodest`
+❌ `badder`
 ❌ `the baddest`
 
 ### Kiểm tra nhanh
@@ -240,11 +239,9 @@ comparative
 → than
 → taller than Ben
 
-
 superlative + phạm vi
 → in
 → the tallest in the class
-
 
 superlative + nhóm cụ thể
 → of
@@ -261,29 +258,6 @@ cmp-24 | single_choice | Chọn câu đúng. | Anna is taller in Mia. | Anna is 
 cmp-25 | word_order | Sắp xếp thành câu đúng. | of the four / is the cheapest / This bag | This bag is the cheapest of the four. | Of the four chỉ nhóm bốn đối tượng.
 cmp-26 | typing | Gõ câu từ các từ đã xáo: in my family / is the youngest / My sister | My sister is the youngest in my family. | In my family xác định phạm vi của so sánh nhất.
 ```
-
----
-
-## 5. Nghe trong ngữ cảnh
-
-Nghe Alex so sánh ba cách đi làm.
-
-`audio:en|I can go to work by bus, train, or taxi. The bus is cheaper than the train, and it is the cheapest option. The train is faster than the bus and more comfortable. The taxi is the fastest, but it is also the most expensive. For me, the train is the best choice because it is fast, comfortable, and not too expensive.`
-
-```quiz-deck
-cmp-27 | single_choice | Phương tiện nào rẻ nhất? | The bus | The train | The taxi | Cả ba bằng nhau | 1 | Alex nói the bus is the cheapest option.
-cmp-28 | single_choice | Train như thế nào so với bus? | Slower | Faster | More expensive than the taxi | The cheapest | 2 | Alex nói the train is faster than the bus.
-cmp-29 | single_choice | Phương tiện nào nhanh nhất? | The bus | The train | The taxi | Không được đề cập | 3 | Alex nói the taxi is the fastest.
-cmp-30 | single_choice | Phương tiện nào đắt nhất? | The bus | The train | The taxi | Cả ba bằng nhau | 3 | Taxi được mô tả là the most expensive.
-cmp-31 | single_choice | Alex cho rằng phương tiện nào tốt nhất với mình? | The bus | The train | The taxi | Không phương tiện nào | 2 | Alex chọn train vì nhanh, thoải mái và không quá đắt.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I can go to work by bus, train, or taxi. The bus is cheaper than the train, and it is the cheapest option. The train is faster than the bus and more comfortable. The taxi is the fastest, but it is also the most expensive. For me, the train is the best choice because it is fast, comfortable, and not too expensive.
-
-</details>
 
 ---
 
@@ -331,12 +305,12 @@ Bạn có thể dùng:
 
 Ví dụ:
 
-> I am comparing three phones.  
-> Phone A is cheaper than Phone B.  
-> Phone B is faster than Phone A.  
-> Phone C is the most expensive.  
-> It also has the largest screen.  
-> Phone B is better for me than Phone C.  
+> I am comparing three phones.
+> Phone A is cheaper than Phone B.
+> Phone B is faster than Phone A.
+> Phone C is the most expensive.
+> It also has the largest screen.
+> Phone B is better for me than Phone C.
 > Phone B is the best choice for me.
 
 ### Tự đối chiếu phần nói
@@ -381,7 +355,6 @@ Trước khi hoàn thành, kiểm tra:
 bigger than
 cheaper than
 more expensive than
-
 
 1 đối tượng nổi bật trong nhóm
 → the + superlative

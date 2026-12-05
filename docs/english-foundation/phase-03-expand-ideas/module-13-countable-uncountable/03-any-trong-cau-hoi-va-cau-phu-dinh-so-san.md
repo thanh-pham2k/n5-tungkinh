@@ -43,13 +43,11 @@ Khẳng định
 I have some apples.
 We have some milk.
 
-
 Câu hỏi
 → any
 
 Do you have any apples?
 Do we have any milk?
-
 
 Phủ định
 → any
@@ -60,12 +58,12 @@ We don't have any milk.
 
 ### Lỗi thường gặp
 
-❌ `Do you have some apples?`  
+❌ `Do you have some apples?`
 ✅ `Do you have any apples?`
 
 Ở mức Foundation, với câu hỏi thông thường, ưu tiên `any`.
 
-❌ `I don't have some milk.`  
+❌ `I don't have some milk.`
 ✅ `I don't have any milk.`
 
 Với câu phủ định cơ bản, dùng `any`.
@@ -120,13 +118,3 @@ noun-40 | word_order | Sắp xếp thành câu đúng. | some vegetables / We / 
 noun-41 | word_order | Sắp xếp thành câu đúng. | any bread / don't have / I | I don't have any bread. | Câu phủ định dùng any với bread.
 noun-42 | typing | Gõ câu từ các từ đã xáo: any eggs / in the fridge / Are there | Are there any eggs in the fridge? | Câu hỏi dùng any và eggs là danh từ số nhiều.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Do you have any apples?`
-- `audio:en|Are there any eggs in the fridge?`
-- `audio:en|Do we have any milk?`

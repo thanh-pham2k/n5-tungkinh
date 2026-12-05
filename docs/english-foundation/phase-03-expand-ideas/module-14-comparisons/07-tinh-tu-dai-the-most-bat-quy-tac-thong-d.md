@@ -30,13 +30,13 @@ Ví dụ:
 
 ### Không dùng cả `most` và `-est`
 
-❌ `the most cheapest`  
+❌ `the most cheapest`
 ✅ `the cheapest`
 
-❌ `the most tallest`  
+❌ `the most tallest`
 ✅ `the tallest`
 
-❌ `the expensivest`  
+❌ `the expensivest`
 ✅ `the most expensive`
 
 Hãy chọn một cách:
@@ -46,7 +46,6 @@ Tính từ ngắn
 → the + -est
 
 cheap → the cheapest
-
 
 Tính từ dài
 → the most + adjective
@@ -89,7 +88,7 @@ Hai dạng quan trọng nhất ở mức Foundation:
 
 Không dùng:
 
-❌ `the goodest`  
+❌ `the goodest`
 ❌ `the most good`
 
 Dùng:
@@ -106,7 +105,7 @@ Dùng:
 
 Không dùng:
 
-❌ `the baddest`  
+❌ `the baddest`
 ❌ `the most bad`
 
 Dùng:
@@ -123,13 +122,3 @@ sup-24 | single_choice | Hoàn thành câu: This is ___ option of the three. | t
 sup-25 | word_order | Sắp xếp thành câu đúng. | in this area / is the best / This restaurant | This restaurant is the best in this area. | Good chuyển thành the best trong so sánh nhất.
 sup-26 | typing | Gõ câu từ các từ đã xáo: of the three / is the worst / This hotel | This hotel is the worst of the three. | Bad chuyển thành the worst trong so sánh nhất.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|This is the most beautiful park in the city.`
-- `audio:en|That is the most expensive phone in the shop.`
-- `audio:en|This sofa is the most comfortable.`

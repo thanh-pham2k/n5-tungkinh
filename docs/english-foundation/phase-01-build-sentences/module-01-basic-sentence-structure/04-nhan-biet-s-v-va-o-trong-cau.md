@@ -58,11 +58,3 @@ l1-identify-typing-02 | typing | Gõ câu từ các từ đã xáo: dinner / We 
 l1-review-mcq-03 | single_choice | Chủ ngữ trong “The children play outside.” là gì? | The children | play | outside | play outside | 1 | The children là những người thực hiện hành động.
 l1-review-mcq-04 | single_choice | Tân ngữ trong “We drink water.” là gì? | We | drink | water | We drink | 3 | Water là đối tượng của hành động drink.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|They play football after school.`
-- `audio:en|Lisa drinks coffee every morning.`
-- `audio:en|My father works at home.`

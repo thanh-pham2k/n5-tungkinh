@@ -82,13 +82,3 @@ l2-noun-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | student
 l2-noun-typing-01 | typing | Gõ câu từ các từ đã xáo: a developer / is / Lisa | Lisa is a developer. | Lisa là chủ ngữ số ít nên đi với is.
 l2-noun-typing-02 | typing | Gõ câu từ các từ đã xáo: are / We / students | We are students. | We đi với are.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is a teacher.`
-- `audio:en|He is an engineer.`
-- `audio:en|Anna is an artist.`

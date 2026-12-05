@@ -1,4 +1,4 @@
-import YentrShell from '../../components/yentr-shell';
+import AppShell from '../../components/app-shell';
 import Foundation from '../../components/foundation';
 import '../../styles/markdown.css';
 import '../../styles/foundation.css';
@@ -6,8 +6,8 @@ import '../../styles/foundation.css';
 export const metadata = { title: 'English Foundation — Kotoba Lab' };
 export default function FoundationPage() {
   return (
-    <YentrShell currentTab="foundation">
+    <AppShell currentTab="foundation">
       <Foundation />
-    </YentrShell>
+    </AppShell>
   );
 }

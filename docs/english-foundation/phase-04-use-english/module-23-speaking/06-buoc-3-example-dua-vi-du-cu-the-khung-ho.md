@@ -189,13 +189,3 @@ m23l2q22 | single_choice | Thứ tự nào giúp mở rộng câu trả lời t�
 m23l2q23 | single_choice | Có bắt buộc mọi câu trả lời phải đủ bốn phần không? | Có, luôn luôn | Không, chỉ thêm thông tin khi hữu ích | Có, và phải đúng bốn câu | Chỉ khi trả lời Yes/No | 2 | Khung giúp phát triển ý nhưng không nên làm câu trả lời máy móc.
 m23l2q24 | word_order | Sắp xếp thành câu reason. | because it helps me stay healthy / regularly / I exercise | I exercise regularly because it helps me stay healthy. | Câu kết hợp answer với reason.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|For example, ...`
-- `audio:en|How long?`
-- `audio:en|I also like reading before bed.`

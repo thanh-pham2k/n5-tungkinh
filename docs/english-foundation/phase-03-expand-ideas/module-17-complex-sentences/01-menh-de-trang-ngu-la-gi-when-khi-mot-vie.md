@@ -94,7 +94,6 @@ I make dinner when I get home.
 When + clause, main clause.
 → có dấu phẩy
 
-
 Main clause + when + clause.
 → thường không cần dấu phẩy
 ```
@@ -107,7 +106,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `When I finish work I go home.`  
+❌ `When I finish work I go home.`
 Ở bài này, khi mệnh đề `when` đứng đầu, ưu tiên:
 
 ✅ `When I finish work, I go home.`
@@ -122,13 +121,3 @@ clause-10 | word_order | Sắp xếp thành câu đúng. | I drink coffee / When
 clause-11 | word_order | Sắp xếp thành câu đúng. | when I exercise / I listen to music | I listen to music when I exercise. | Khi mệnh đề when đứng sau, thường không cần dấu phẩy.
 clause-12 | typing | Gõ câu từ các phần đã xáo: When I wake up / I drink some water | When I wake up, I drink some water. | When giới thiệu thời gian và mệnh đề đứng đầu được ngăn bằng dấu phẩy.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|When I get home, I take a shower.`
-- `audio:en|If it rains, I stay home.`
-- `audio:en|Although I am tired, I keep working.`

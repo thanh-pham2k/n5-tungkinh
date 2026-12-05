@@ -81,13 +81,3 @@ l2-adj-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | small / 
 l2-adj-typing-01 | typing | Gõ câu từ các từ đã xáo: tired / is / Tom | Tom is tired. | Tom đi với is.
 l2-adj-typing-02 | typing | Gõ câu từ các từ đã xáo: happy / are / We | We are happy. | We đi với are và happy là tính từ.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is happy.`
-- `audio:en|They are busy.`
-- `audio:en|I am tired.`

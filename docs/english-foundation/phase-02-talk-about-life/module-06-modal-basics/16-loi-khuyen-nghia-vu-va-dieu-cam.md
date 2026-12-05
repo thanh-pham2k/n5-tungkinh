@@ -80,11 +80,3 @@ p2-m6-l2-function-extra-1 | single_choice | Một phòng thí nghiệm cấm kh�
 p2-m6-l2-function-extra-2 | word_order | Sắp xếp câu nói về việc không bắt buộc. | today / doesn't have to / work / She | She doesn't have to work today. | Doesn't have to diễn tả không bắt buộc.
 p2-m6-l2-function-extra-3 | typing | Gõ câu từ các từ đã xáo: should / You / drink / more water | You should drink more water. | Should + V1 dùng để đưa lời khuyên.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You should take a break.`
-- `audio:en|You shouldn't stay up late.`
-- `audio:en|We have to be there at 8 AM.`

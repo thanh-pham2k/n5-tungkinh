@@ -60,14 +60,14 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I go at work.`  
+❌ `I go at work.`
 ✅ `I go to work.`
 
 Khi nói về **hướng di chuyển đến một nơi**, thường dùng `to`.
 
 Nhưng có một cụm quan trọng:
 
-❌ `I go to home.`  
+❌ `I go to home.`
 ✅ `I go home.`
 
 Với `home` sau các động từ như `go`, `come`, không dùng `to`.
@@ -114,12 +114,12 @@ Ví dụ:
 
 **With whom? — Với ai?**
 
-> `I have dinner with Anna.`  
+> `I have dinner with Anna.`
 > Tôi ăn tối **với Anna**.
 
 ### Lỗi thường gặp
 
-❌ `I have lunch for my coworkers.`  
+❌ `I have lunch for my coworkers.`
 ✅ `I have lunch with my coworkers.`
 
 Nếu muốn nói **ăn cùng ai**, dùng `with`.
@@ -134,13 +134,3 @@ move-12 | word_order | Sắp xếp thành câu đúng. | with my friends / study
 move-13 | word_order | Sắp xếp thành câu đúng. | with his manager / talks / He | He talks with his manager. | With diễn tả tương tác với một người.
 move-14 | typing | Gõ câu từ các từ đã xáo: with my family / have dinner / I | I have dinner with my family. | With my family nghĩa là cùng gia đình.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I go to work by bus.`
-- `audio:en|She walks to school.`
-- `audio:en|We drive to the supermarket.`

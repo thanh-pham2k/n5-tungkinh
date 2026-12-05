@@ -1,4 +1,4 @@
-# Lesson 4 — Trải nghiệm và kết quả liên quan hiện tại & Nghe trong ngữ cảnh
+# Lesson 4 — Trải nghiệm và kết quả liên quan hiện tại
 
 ## Mục tiêu
 
@@ -51,10 +51,10 @@ Kết quả hiện tại:
 
 So sánh:
 
-`I lost my key yesterday.`  
+`I lost my key yesterday.`
 → tập trung vào sự kiện xảy ra **hôm qua**.
 
-`I have lost my key.`  
+`I have lost my key.`
 → tập trung vào **tình trạng hiện tại**: tôi đang không có chìa khóa.
 
 Một quy tắc đơn giản ở Foundation:
@@ -67,7 +67,6 @@ yesterday
 last night
 last year
 two days ago
-
 
 Không nói thời gian cụ thể
 và quan tâm trải nghiệm/kết quả hiện tại
@@ -84,31 +83,5 @@ perfect-36 | single_choice | Bạn muốn hỏi về trải nghiệm từ trư�
 perfect-37 | word_order | Sắp xếp thành câu đúng. | my key / have lost / I | I have lost my key. | Present Perfect nhấn mạnh kết quả hiện tại của việc mất chìa khóa.
 perfect-38 | typing | Gõ câu từ các từ đã xáo: already / have / We / booked the hotel | We have already booked the hotel. | Already cho biết việc đặt khách sạn đã hoàn thành.
 ```
-
----
-
----
-
-## Nghe trong ngữ cảnh
-
-Nghe Anna và Ben nói về chuyến đi sắp tới.
-
-`audio:en|Anna and Ben are preparing for a trip. Anna has already booked the hotel, but she hasn't bought the train tickets yet. Ben has already packed his bag. He has never visited this city before, so he is excited. Anna has been there twice. She has already seen the main museum, but she has never visited the old castle. They haven't planned every day of the trip yet.`
-
-```quiz-deck
-perfect-39 | single_choice | Anna đã làm việc gì rồi? | She has bought the train tickets. | She has booked the hotel. | She has packed Ben's bag. | She has visited the castle. | 2 | Anna has already booked the hotel.
-perfect-40 | single_choice | Anna chưa làm việc gì? | Book the hotel | Visit the city | Buy the train tickets | See the museum | 3 | She hasn't bought the train tickets yet.
-perfect-41 | single_choice | Ben đã từng đến thành phố này chưa? | Yes, many times. | Yes, once. | No, never. | Không được đề cập. | 3 | Ben has never visited this city before.
-perfect-42 | single_choice | Anna đã từng đến thành phố này chưa? | Yes. | No. | Cô ấy đang ở đó. | Không được đề cập. | 1 | Anna has been there twice.
-perfect-43 | single_choice | Anna chưa từng thăm nơi nào? | The main museum | The old castle | The hotel | The station | 2 | She has never visited the old castle.
-perfect-44 | single_choice | Họ đã lên kế hoạch cho toàn bộ chuyến đi chưa? | Yes, completely. | No, not yet. | They have never traveled. | They finished yesterday. | 2 | They haven't planned every day of the trip yet.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna and Ben are preparing for a trip. Anna has already booked the hotel, but she hasn't bought the train tickets yet. Ben has already packed his bag. He has never visited this city before, so he is excited. Anna has been there twice. She has already seen the main museum, but she has never visited the old castle. They haven't planned every day of the trip yet.
-
-</details>
 
 ---

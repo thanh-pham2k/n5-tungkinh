@@ -73,11 +73,3 @@ p1-m04-answer-typing-02 | typing | Gõ câu từ các từ đã xáo: don't / th
 p1-m04-review2-mcq-02 | single_choice | Điền “It ___ rain every day.” | don't | aren't | doesn't | isn't | 3 | It dùng doesn't với động từ thường rain.
 p1-m04-review2-mcq-03 | single_choice | Điền “We don't ___ meat.” | eats | eating | eat | ate | 3 | Sau don't dùng động từ nguyên mẫu eat.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Yes, I do.`
-- `audio:en|No, I don't.`
-- `audio:en|Yes, she does.`

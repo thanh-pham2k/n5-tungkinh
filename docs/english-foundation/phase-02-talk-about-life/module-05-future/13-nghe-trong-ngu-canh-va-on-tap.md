@@ -6,57 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|Anna: What are your plans for next weekend, Tom? Tom: I plan to visit my parents on Saturday. I hope to stay there until Sunday evening. Anna: That sounds nice. Tom: What about you? Anna: I'm going to stay home. I have a lot of work. Tom: That bag looks heavy. I'll carry it for you. Anna: Thanks. Tom: Shall I put it in your car? Anna: Yes, please. Tom: Shall we have coffee before you leave? Anna: Sure. I have some time.`
-
-```quiz-deck
-p2-m5-l2-listen-1 | single_choice | Tom có kế hoạch làm gì vào thứ Bảy? | Stay home | Visit his parents | Go shopping | Work | 2 | Tom nói I plan to visit my parents on Saturday.
-p2-m5-l2-listen-2 | single_choice | Tom hy vọng ở lại đến khi nào? | Saturday morning | Sunday evening | Next week | Monday morning | 2 | Tom nói I hope to stay there until Sunday evening.
-p2-m5-l2-listen-3 | single_choice | Anna định làm gì? | Travel | Visit Tom | Stay home | Visit her parents | 3 | Anna nói I'm going to stay home.
-p2-m5-l2-listen-4 | single_choice | Tom đề nghị giúp Anna việc gì đầu tiên? | Carry her bag | Buy coffee | Drive her home | Finish her work | 1 | Tom thấy túi nặng và nói I'll carry it for you.
-p2-m5-l2-listen-5 | single_choice | Shall I put it in your car? có chức năng gì? | Lời hứa | Hỏi về quá khứ | Đề nghị giúp đỡ | Nói về thói quen | 3 | Shall I...? được dùng để đề nghị bản thân làm một việc.
-p2-m5-l2-listen-6 | single_choice | Shall we have coffee before you leave? có chức năng gì? | Rủ cùng uống cà phê | Hứa mua cà phê | Hỏi khả năng | Nói về quá khứ | 1 | Shall we...? dùng để gợi ý hoặc rủ cùng làm một việc.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna: What are your plans for next weekend, Tom?
-
-Tom: I plan to visit my parents on Saturday. I hope to stay there until Sunday evening.
-
-Anna: That sounds nice.
-
-Tom: What about you?
-
-Anna: I'm going to stay home. I have a lot of work.
-
-Tom: That bag looks heavy. I'll carry it for you.
-
-Anna: Thanks.
-
-Tom: Shall I put it in your car?
-
-Anna: Yes, please.
-
-Tom: Shall we have coffee before you leave?
-
-Anna: Sure. I have some time.
-
-</details>
-
----
-
-### Luyện tập bổ sung
-
-```quiz-deck
-p2-m5-l2-listen-extra-1 | single_choice | Vì sao Anna dự định ở nhà vào cuối tuần? | She wants to sleep all day. | She has a lot of work. | She is waiting for her parents. | She plans to buy a car. | 2 | Anna nói cô ấy sẽ ở nhà vì có nhiều việc phải làm.
-p2-m5-l2-listen-extra-2 | single_choice | Tom nói I hope to stay there until Sunday evening. Điều này cho thấy gì? | Anh ấy chắc chắn sẽ ở lại một tuần. | Anh ấy đã về nhà vào Chủ nhật. | Anh ấy mong được ở lại đến tối Chủ nhật. | Anh ấy không muốn gặp bố mẹ. | 3 | Hope to thể hiện mong muốn chứ không khẳng định chắc chắn.
-p2-m5-l2-listen-extra-3 | single_choice | Vì sao Tom nói I'll carry it for you? | Anh ấy thấy túi của Anna có vẻ nặng. | Anna yêu cầu Tom mua túi mới. | Tom đã hứa từ tuần trước. | Anna muốn đi du lịch. | 1 | Tom nhận thấy túi nặng và chủ động đề nghị giúp.
-p2-m5-l2-listen-extra-4 | single_choice | Câu Sure. I have some time. của Anna cho biết điều gì? | Anna từ chối lời mời. | Anna muốn về ngay lập tức. | Anna không thích cà phê. | Anna đồng ý uống cà phê trước khi đi. | 4 | Sure cho thấy Anna chấp nhận lời rủ uống cà phê của Tom.
-```
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

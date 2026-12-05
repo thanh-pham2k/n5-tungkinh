@@ -15,8 +15,6 @@ Dùng **want to + động từ nguyên mẫu** để nói điều muốn làm; d
 - *I want to learn to swim.* (Tôi muốn học bơi.)
 - *I need to practise more.* (Tôi cần luyện tập thêm.)
 
-`audio:en|I want to learn to swim. I need to practise more.`
-
 Tự nói một điều bạn muốn làm và một điều bạn cần làm tuần này.
 
 ### Luyện tập bổ sung

@@ -56,11 +56,3 @@ m2-l1-s-typing-02 | typing | Gõ câu từ các từ đã xáo: three students /
 m2-l1-review-mcq-02 | single_choice | Trong “She reads a book.”, book đóng vai trò gì? | Động từ | Tính từ | Tân ngữ | Chủ ngữ | 3 | A book là cụm danh từ làm tân ngữ.
 m2-l1-review-mcq-03 | single_choice | Chọn dạng số nhiều đúng của “car”. | cares | cars | caries | car | 2 | Car tạo số nhiều bằng cách thêm -s.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have two books.`
-- `audio:en|We need three pens.`
-- `audio:en|The school has many teachers.`

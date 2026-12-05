@@ -37,7 +37,6 @@ COUNTABLE
 a few apples
 a few eggs
 
-
 UNCOUNTABLE
 → a little
 
@@ -64,10 +63,10 @@ So sánh:
 
 ### Lỗi thường gặp
 
-❌ `a little apples`  
+❌ `a little apples`
 ✅ `a few apples`
 
-❌ `a few water`  
+❌ `a few water`
 ✅ `a little water`
 
 ### Luyện tập
@@ -131,7 +130,7 @@ Ví dụ:
 
 **Bước 1:** Xác định danh từ.
 
-`apples` → đếm được  
+`apples` → đếm được
 `water` → không đếm được
 
 **Bước 2:** Xác định ý muốn nói.
@@ -160,13 +159,3 @@ qty-43 | word_order | Sắp xếp thành câu đúng. | a few apples / on the ta
 qty-44 | word_order | Sắp xếp thành câu đúng. | a little water / in the bottle / There is | There is a little water in the bottle. | Water không đếm được nên dùng a little và there is.
 qty-45 | typing | Gõ câu từ các từ đã xáo: a lot of vegetables / every week / buy / We | We buy a lot of vegetables every week. | A lot of dùng được với danh từ đếm được số nhiều.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I need a little water.`
-- `audio:en|There is a little milk in the fridge.`
-- `audio:en|We have a little rice left.`

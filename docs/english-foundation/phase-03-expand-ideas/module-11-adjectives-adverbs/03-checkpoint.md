@@ -91,30 +91,6 @@ cp-20 | typing | Gõ câu từ các từ đã xáo: carefully / My father / driv
 
 ---
 
-## 3. Nghe trong ngữ cảnh
-
-Nghe Emma mô tả công việc và thói quen hằng ngày.
-
-`audio:en|My name is Emma. I work in a small office near my home. My coworkers are friendly, and our office is usually quiet in the morning. I always arrive early. During meetings, I listen carefully and speak clearly. I sometimes have lunch with my coworkers. After work, I usually walk home slowly and relax.`
-
-```quiz-deck id="checkpoint-adj-adv-listening"
-cp-21 | single_choice | Văn phòng của Emma như thế nào? | small | large | new | busy | 1 | Emma nói I work in a small office.
-cp-22 | single_choice | Đồng nghiệp của Emma như thế nào? | quiet | slow | friendly | careful | 3 | Emma nói My coworkers are friendly.
-cp-23 | single_choice | Văn phòng thường như thế nào vào buổi sáng? | busy | quiet | noisy | large | 2 | Emma nói our office is usually quiet in the morning.
-cp-24 | single_choice | Emma lắng nghe như thế nào trong cuộc họp? | carefully | always | friendly | early | 1 | Carefully mô tả cách Emma listens.
-cp-25 | single_choice | Emma luôn làm gì? | Walks home slowly | Has lunch with coworkers | Arrives early | Works at home | 3 | Emma nói I always arrive early.
-cp-26 | single_choice | Câu nào trong bài nghe có trạng từ chỉ cách thức? | My coworkers are friendly. | I always arrive early. | I listen carefully. | Our office is usually quiet. | 3 | Carefully cho biết hành động listen diễn ra như thế nào.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Emma. I work in a small office near my home. My coworkers are friendly, and our office is usually quiet in the morning. I always arrive early. During meetings, I listen carefully and speak clearly. I sometimes have lunch with my coworkers. After work, I usually walk home slowly and relax.
-
-</details>
-
----
-
 ## 4. Đọc và áp dụng
 
 Đọc đoạn sau:
@@ -149,11 +125,11 @@ Bạn có thể dùng các mẫu:
 
 Ví dụ:
 
-> I live in a small apartment.  
-> My neighborhood is quiet.  
-> I usually get up at seven.  
-> I often cook breakfast at home.  
-> I work carefully.  
+> I live in a small apartment.
+> My neighborhood is quiet.
+> I usually get up at seven.
+> I often cook breakfast at home.
+> I work carefully.
 > I usually walk home slowly.
 
 ### Tự đối chiếu phần nói

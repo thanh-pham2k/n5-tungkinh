@@ -53,13 +53,3 @@ m18l2q56 | typing | Gõ câu từ các từ đã xáo: today / a headache / I / 
 m18l2q57 | typing | Gõ câu từ các từ đã xáo: by card / can I / pay | Can I pay by card? | Đây là câu hữu ích khi thanh toán.
 m18l2q58 | typing | Gõ câu từ các từ đã xáo: tomorrow / a bus / we need to / catch | We need to catch a bus tomorrow. | Catch a bus là collocation thường dùng khi di chuyển.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a meeting this afternoon.`
-- `audio:en|You should see a doctor.`
-- `audio:en|I'm looking for a T-shirt.`

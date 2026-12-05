@@ -80,9 +80,3 @@ p1-m03-short-typing-02 | typing | Gõ câu từ các từ đã xáo: at home / a
 ```quiz-deck
 p1-m03-review-mcq-01 | single_choice | Điền “I ___ happy.” | is | are | am | be | 3 | I đi với am.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I'm not tired.`

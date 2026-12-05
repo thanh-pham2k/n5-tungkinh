@@ -53,13 +53,3 @@ m2-l1-irregular-order-02 | word_order | Sắp xếp thành câu hoàn chỉnh. |
 m2-l1-irregular-typing-01 | typing | Gõ câu từ các từ đã xáo: two women / see / I | I see two women. | Women là dạng số nhiều của woman.
 m2-l1-irregular-typing-02 | typing | Gõ câu từ các từ đã xáo: two feet / has / The child | The child has two feet. | Feet là dạng số nhiều của foot.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I see two children.`
-- `audio:en|Three people are here.`
-- `audio:en|Two women are doctors.`

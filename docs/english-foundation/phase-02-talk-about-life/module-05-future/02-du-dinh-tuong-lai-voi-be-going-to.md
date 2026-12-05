@@ -10,12 +10,10 @@ Nắm vững và vận dụng **dự định tương lai với be going to** tro
 
 ### Dự định tương lai với be going to
 
-
-
 ### Cấu trúc câu
 
-> **Khẳng định:** `Subject + am / is / are + going to + Verb (nguyên mẫu)`  
-> **Phủ định:** `Subject + am / is / are + not + going to + Verb (nguyên mẫu)`  
+> **Khẳng định:** `Subject + am / is / are + going to + Verb (nguyên mẫu)`
+> **Phủ định:** `Subject + am / is / are + not + going to + Verb (nguyên mẫu)`
 > **Nghi vấn:** `(Wh-word) + am / is / are + Subject + going to + Verb (nguyên mẫu)?`
 
 - *I am going to buy a new laptop next month.* (Tôi dự định mua laptop mới vào tháng tới).
@@ -44,11 +42,3 @@ p2-m5-l1-u2-q08 | typing | Gõ câu từ các từ đã xáo: am going to / I / 
 p2-m5-l1-u2-q09 | typing | Gõ câu từ các từ đã xáo: is going to / My father / buy / a new car | My father is going to buy a new car. | Chủ ngữ số ít dùng is going to.
 p2-m5-l1-u2-q10 | typing | Gõ câu từ các từ đã xáo: Are / they / going to / travel / this summer | Are they going to travel this summer? | Are + they + going to + travel + this summer?
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She is going to study abroad next year.`
-- `audio:en|We aren't going to eat out tonight.`
-- `audio:en|What are you going to do tomorrow?`

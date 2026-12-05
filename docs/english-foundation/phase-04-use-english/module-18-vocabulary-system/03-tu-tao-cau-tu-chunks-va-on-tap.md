@@ -70,13 +70,3 @@ m18l1q36 | typing | Gõ câu từ các từ đã xáo: before work / coffee / I 
 m18l1q37 | typing | Gõ câu từ các từ đã xáo: at 10 / my children / to bed / go | My children go to bed at 10. | Go to bed được dùng như một chunk trong câu hoàn chỉnh.
 m18l1q38 | typing | Gõ câu từ các từ đã xáo: after work / at home / we / have dinner | We have dinner at home after work. | Giữ chunk have dinner rồi thêm nơi chốn và thời gian.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have dinner with my family.`
-- `audio:en|I listen to music after dinner.`
-- `audio:en|I have breakfast at home.`

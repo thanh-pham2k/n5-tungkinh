@@ -83,10 +83,3 @@ m2-l1-number-typing-02 | typing | Gõ câu từ các từ đã xáo: one student
 ```quiz-deck
 m2-l1-review-mcq-01 | single_choice | Từ nào là danh từ chỉ người? | doctor | work | busy | quickly | 1 | Doctor là danh từ chỉ người.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a book.`
-- `audio:en|She is a teacher.`

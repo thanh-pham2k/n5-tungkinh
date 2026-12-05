@@ -1,4 +1,4 @@
-# Lesson 9 — Kết hợp trong lịch trình hằng ngày & Nghe trong ngữ cảnh
+# Lesson 9 — Kết hợp trong lịch trình hằng ngày
 
 ## Mục tiêu
 
@@ -12,19 +12,19 @@ Các giới từ đã học có thể xuất hiện cùng nhau trong một lịc
 
 Ví dụ:
 
-> `I leave home at 7:30 and go to work by bus.`  
+> `I leave home at 7:30 and go to work by bus.`
 > Tôi rời nhà lúc 7 giờ 30 và đi làm bằng xe buýt.
 
-> `I have lunch with my coworkers at noon.`  
+> `I have lunch with my coworkers at noon.`
 > Tôi ăn trưa cùng đồng nghiệp vào buổi trưa.
 
-> `After work, I go to the supermarket.`  
+> `After work, I go to the supermarket.`
 > Sau giờ làm, tôi đi siêu thị.
 
-> `I buy some food for my family.`  
+> `I buy some food for my family.`
 > Tôi mua một ít thức ăn cho gia đình.
 
-> `I go home and have dinner with my family.`  
+> `I go home and have dinner with my family.`
 > Tôi về nhà và ăn tối cùng gia đình.
 
 ### Nhìn toàn bộ mối quan hệ
@@ -57,31 +57,5 @@ move-36 | word_order | Sắp xếp thành câu đúng. | after work / to the sup
 move-37 | typing | Gõ câu từ các từ đã xáo: for my family / at the supermarket / buy food / I | I buy food for my family at the supermarket. | For chỉ người nhận và at chỉ địa điểm.
 move-38 | typing | Gõ câu từ các từ đã xáo: with my family / after work / have dinner / I | I have dinner with my family after work. | With chỉ người cùng ăn và after work chỉ thời gian.
 ```
-
----
-
----
-
-## Nghe trong ngữ cảnh
-
-Nghe Mia nói về một ngày làm việc.
-
-`audio:en|I leave home at seven thirty and walk to the bus stop. I take the bus from my neighborhood to the city center. Before work, I buy coffee for my manager. At noon, I have lunch with my coworkers. After work, I go to the supermarket and buy food for my family. Then I go home and have dinner with my parents.`
-
-```quiz-deck
-move-39 | single_choice | Mia đi đâu sau khi rời nhà? | To the bus stop | To the supermarket | To a restaurant | To school | 1 | Mia nói she walks to the bus stop.
-move-40 | single_choice | Xe buýt đưa Mia từ đâu đến trung tâm thành phố? | From her office | From the supermarket | From her neighborhood | From her school | 3 | Mia nói from my neighborhood to the city center.
-move-41 | single_choice | Mia mua cà phê cho ai? | Her parents | Her manager | Her friend | Her sister | 2 | Mia nói I buy coffee for my manager.
-move-42 | single_choice | Mia ăn trưa với ai? | Her family | Her manager | Her coworkers | Her parents | 3 | Mia nói I have lunch with my coworkers.
-move-43 | single_choice | Mia đi siêu thị khi nào? | Before breakfast | Before work | After work | After dinner | 3 | Mia nói After work, I go to the supermarket.
-move-44 | single_choice | Mia mua thức ăn cho ai? | Her coworkers | Her manager | Her family | Her friends | 3 | Mia nói buy food for my family.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I leave home at seven thirty and walk to the bus stop. I take the bus from my neighborhood to the city center. Before work, I buy coffee for my manager. At noon, I have lunch with my coworkers. After work, I go to the supermarket and buy food for my family. Then I go home and have dinner with my parents.
-
-</details>
 
 ---

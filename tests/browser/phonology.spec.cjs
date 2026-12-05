@@ -1,0 +1,40 @@
+const { test, expect, makeAuthToken } = require('./fixtures.cjs');
+
+test('Phonology is accessible for yentr, opens lessons with quiz, and saves completion', async ({
+  page,
+  context,
+}) => {
+  await context.clearCookies();
+  await context.addCookies([
+    {
+      name: 'kotoba-auth-token',
+      value: makeAuthToken('yentr'),
+      domain: '127.0.0.1',
+      path: '/',
+      httpOnly: true,
+      sameSite: 'Strict',
+    },
+  ]);
+
+  await page.goto('/phonology/');
+  await expect(page.getByRole('heading', { name: 'Âm vị học & Hình thái học' })).toBeVisible();
+  await expect(page.locator('.foundation-lesson')).toHaveCount(19);
+
+  await page.locator('.foundation-lesson').first().click();
+  const reading = page.locator('.course-reading');
+  await expect(reading.locator('.lesson-deck').first()).toBeVisible();
+
+  await reading.getByRole('button', { name: 'Đánh dấu hoàn thành', exact: true }).click();
+  await expect(reading.getByRole('button', { name: 'Bỏ đánh dấu hoàn thành' })).toBeVisible();
+
+  await reading.getByRole('button', { name: '← Danh sách bài học' }).click();
+  await page.reload();
+  await expect(page.getByRole('img', { name: 'Đã hoàn thành' })).toBeVisible();
+});
+
+test('thanhpv is blocked from /phonology/ and phonology catalog API', async ({ page }) => {
+  await page.goto('/phonology/');
+  await expect(page.getByText('Bạn không có quyền xem mục này.')).toBeVisible();
+  const res = await page.request.get('/api/v1/study-catalog/phonology');
+  expect(res.status()).toBe(403);
+});

@@ -141,13 +141,3 @@ relative-77 | typing | Gõ câu từ các phần đã xáo: that has a long batt
 relative-78 | typing | Gõ câu từ các phần đã xáo: For example / I use it every morning | For example, I use it every morning. | For example giới thiệu ví dụ cụ thể.
 relative-79 | typing | Gõ câu từ các phần đã xáo: because it saves me time / This app is useful | This app is useful because it saves me time. | Because giải thích lý do ứng dụng hữu ích.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Who is this person?`
-- `audio:en|What does this person do?`
-- `audio:en|Why do you like or respect this person?`

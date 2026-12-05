@@ -47,8 +47,6 @@ Nghe và nói câu mô tả hành động đang diễn ra:
 
 > **She is reading a book right now.**
 
-`audio:en|She is reading a book right now.`
-
 *Tự đối chiếu:* **She is reading** (đang đọc) + **a book** + **right now**.
 
 ## 4. Ôn lại

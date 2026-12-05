@@ -77,11 +77,3 @@ p2-m6-l2-rule-extra-2 | single_choice | Chọn câu đúng với modal verb must
 p2-m6-l2-rule-extra-3 | word_order | Sắp xếp câu dùng modal verb could. | help / Could / me / you | Could you help me? | Could + subject + V1.
 p2-m6-l2-rule-extra-4 | typing | Gõ câu từ các từ đã xáo: might / arrive / He / late | He might arrive late. | Might + V1, không thêm s hay to.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|You should rest.`
-- `audio:en|She might come.`
-- `audio:en|He can swim.`

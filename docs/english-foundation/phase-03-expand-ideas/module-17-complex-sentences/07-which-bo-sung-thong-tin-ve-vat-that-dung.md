@@ -65,7 +65,7 @@ relative-18 | typing | Gõ câu từ các phần đã xáo: which has a large sc
 
 ### Với người
 
-`I know someone that works here.`  
+`I know someone that works here.`
 → Tôi biết một người làm việc ở đây.
 
 Có thể dùng:
@@ -74,7 +74,7 @@ Có thể dùng:
 
 ### Với vật
 
-`I need a laptop that is easy to carry.`  
+`I need a laptop that is easy to carry.`
 → Tôi cần một chiếc laptop dễ mang theo.
 
 Có thể dùng:
@@ -125,13 +125,3 @@ relative-22 | single_choice | Với người, lựa chọn nào nên ưu tiên �
 relative-23 | word_order | Sắp xếp thành câu đúng. | that helps me study / I use an app | I use an app that helps me study. | That bổ sung thông tin cho app.
 relative-24 | typing | Gõ câu từ các phần đã xáo: that works with Anna / I know a person | I know a person that works with Anna. | That có thể bổ sung thông tin cho người trong mẫu cơ bản này.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a laptop which is very light.`
-- `audio:en|She bought a phone which has a good camera.`
-- `audio:en|We use an app which helps us learn English.`

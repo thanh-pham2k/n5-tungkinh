@@ -87,11 +87,3 @@ m2-l3-the-typing-02 | typing | Gõ câu từ các từ đã xáo: beautiful / Th
 ```quiz-deck
 m2-l3-review-mcq-05 | single_choice | Chọn câu đúng. | This is me book. | This is my book. | This is I book. | This is the my book. | 2 | My là tính từ sở hữu đứng trực tiếp trước book.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The book is new.`
-- `audio:en|The dog is friendly.`
-- `audio:en|The car is red.`

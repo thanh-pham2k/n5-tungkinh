@@ -36,7 +36,7 @@ Anna is taller than Mia.
 
 ### Lỗi thường gặp
 
-❌ `Anna is taller Mia.`  
+❌ `Anna is taller Mia.`
 ✅ `Anna is taller than Mia.`
 
 Khi nêu cả hai đối tượng, cần `than` giữa chúng.
@@ -93,7 +93,7 @@ Chỉ thêm `-r`.
 
 Ví dụ:
 
-`This room is larger than that room.`  
+`This room is larger than that room.`
 → Phòng này lớn hơn phòng kia.
 
 #### Một số tính từ ngắn: gấp đôi phụ âm cuối
@@ -103,7 +103,7 @@ Ví dụ:
 
 Ví dụ:
 
-`This box is bigger than that box.`  
+`This box is bigger than that box.`
 → Cái hộp này lớn hơn cái hộp kia.
 
 #### Tính từ kết thúc bằng phụ âm + `y`
@@ -115,18 +115,18 @@ Ví dụ:
 
 Ví dụ:
 
-`This exercise is easier than the last one.`  
+`This exercise is easier than the last one.`
 → Bài tập này dễ hơn bài trước.
 
 ### Lỗi thường gặp
 
-❌ `big → biger`  
+❌ `big → biger`
 ✅ `big → bigger`
 
-❌ `easy → easyer`  
+❌ `easy → easyer`
 ✅ `easy → easier`
 
-❌ `large → largeer`  
+❌ `large → largeer`
 ✅ `large → larger`
 
 ### Luyện tập
@@ -141,13 +141,3 @@ comp-11 | word_order | Sắp xếp thành câu đúng. | than me / is taller / M
 comp-12 | word_order | Sắp xếp thành câu đúng. | than this one / is bigger / That box | That box is bigger than this one. | Big chuyển thành bigger.
 comp-13 | typing | Gõ câu từ các từ đã xáo: than the last one / is easier / This exercise | This exercise is easier than the last one. | Easy chuyển thành easier.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My room is bigger than your room.`
-- `audio:en|Anna is taller than Mia.`
-- `audio:en|This bag is cheaper than that bag.`

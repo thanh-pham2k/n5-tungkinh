@@ -70,11 +70,3 @@ l1-complete-typing-02 | typing | Gõ câu từ các từ đã xáo: outside / Th
 ```quiz-deck
 l1-review-mcq-01 | single_choice | Chọn câu hoàn chỉnh. | My sister | In the kitchen | My sister cooks. | Every evening | 3 | My sister là chủ ngữ và cooks là động từ.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Tom works every day.`
-- `audio:en|My mother smiles.`
-- `audio:en|I study every evening.`

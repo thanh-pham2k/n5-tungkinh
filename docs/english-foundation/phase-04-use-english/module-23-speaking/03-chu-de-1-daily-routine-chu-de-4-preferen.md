@@ -164,13 +164,3 @@ m23l1q32 | single_choice | Do you prefer the bus or the train? Câu nào tốt n
 m23l1q33 | single_choice | Câu nào đưa ra reason hữu ích thay vì chỉ lặp lại answer? | I like walking because I like walking. | I like walking because it helps me relax. | I like walking because walking. | Walking I like because. | 2 | Reason cần bổ sung thông tin mới.
 m23l1q34 | typing | Gõ câu từ các từ đã xáo: because it is quieter / working at home / I prefer | I prefer working at home because it is quieter. | Câu nêu preference và reason rõ ràng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|What time do you usually get up?`
-- `audio:en|What do you do in the morning?`
-- `audio:en|How do you get to work?`

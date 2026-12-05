@@ -6,71 +6,6 @@ Nắm vững và vận dụng **shadowing câu trả lời mẫu và ôn tập**
 
 ---
 
-## Shadowing câu trả lời mẫu
-
-Nghe và lặp lại theo từng cụm.
-
-`audio:en|I like walking because it helps me relax. For example, I usually walk in the park after work. I also walk with a friend on weekends.`
-
-### Chia thành chunks
-
-```text
-I like walking
-/
-because it helps me relax.
-
-For example,
-/
-I usually walk in the park
-/
-after work.
-
-I also walk with a friend
-/
-on weekends.
-```
-
-### Cách luyện
-
-```text
-1. Listen
-↓
-2. Listen + read
-↓
-3. Repeat each chunk
-↓
-4. Repeat each sentence
-↓
-5. Shadow the whole answer
-↓
-6. Change the information
-```
-
-Sau khi shadow, thay thông tin:
-
-```text
-walking
-→ reading
-
-park
-→ cafe
-
-after work
-→ in the evening
-```
-
-Ví dụ mới:
-
-> **I like reading because it helps me relax. For example, I usually read at a cafe in the evening. I also read before bed.**
-
-Mục tiêu không phải học thuộc câu mẫu.
-
-Mục tiêu là **giữ cấu trúc và thay nội dung bằng thông tin của bạn**.
-
----
-
----
-
 ## Luyện nói — Daily Routine
 
 Câu hỏi:
@@ -350,5 +285,3 @@ m23l2q48 | typing | Gõ câu từ các từ đã xáo: because it is convenient 
 m23l2q49 | typing | Gõ câu từ các từ đã xáo: for example / after dinner / I practice English | For example, I practice English after dinner. | For example giới thiệu một ví dụ.
 m23l2q50 | typing | Gõ câu từ các từ đã xáo: I also / aloud / practice speaking | I also practice speaking aloud. | Also bổ sung một hoạt động liên quan.
 ```
-
----

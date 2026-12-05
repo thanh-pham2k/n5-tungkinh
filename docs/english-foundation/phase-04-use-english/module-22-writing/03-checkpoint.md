@@ -40,7 +40,7 @@ Thêm thông tin:
 
 Thêm lý do:
 
-> **I walk in the park every evening because it helps me relax.**  
+> **I walk in the park every evening because it helps me relax.**
 > Tôi đi bộ trong công viên mỗi tối vì điều đó giúp tôi thư giãn.
 
 Khi nối hai ý, hãy xác định **quan hệ** trước.

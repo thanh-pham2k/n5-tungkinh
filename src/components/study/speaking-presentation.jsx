@@ -220,7 +220,7 @@ export function SpeakingPresentation({ presentation }) {
                   width: '22px',
                   height: '22px',
                   cursor: 'pointer',
-                  accentColor: 'var(--ink, #111)',
+                  accentColor: 'var(--accent-primary)',
                 }}
               />
             </div>
@@ -251,9 +251,9 @@ export function SpeakingPresentation({ presentation }) {
                 style={{
                   width: '56px',
                   padding: '6px 8px',
-                  borderRadius: '8px',
-                  border: '2px solid var(--ink, #111)',
-                  fontWeight: 700,
+                  borderRadius: 'var(--radius-sm)',
+                  border: '1.5px solid var(--line)',
+                  fontWeight: 600,
                   textAlign: 'center',
                 }}
               />
@@ -272,16 +272,14 @@ export function SpeakingPresentation({ presentation }) {
                       alignItems: 'flex-start',
                       gap: '12px',
                       padding: '10px 14px',
-                      borderRadius: '10px',
-                      border: isCurrent
-                        ? '2px solid var(--ink, #111)'
-                        : '1.5px solid rgba(17, 17, 17, 0.14)',
+                      borderRadius: 'var(--radius-md)',
+                      border: isCurrent ? '1.5px solid var(--honey)' : 'var(--border)',
                       background: isCurrent
-                        ? 'var(--accent-soft, #fef08a)'
+                        ? '#fff4df'
                         : isChecked
-                          ? '#ffffff'
-                          : 'rgba(255, 255, 255, 0.45)',
-                      boxShadow: isCurrent ? '3px 3px 0 var(--ink, #111)' : 'none',
+                          ? 'var(--paper)'
+                          : 'rgb(255 255 255 / 0.55)',
+                      boxShadow: isCurrent ? 'var(--shadow)' : 'none',
                       cursor: 'pointer',
                       transition: 'background 0.15s ease, border-color 0.15s ease',
                     }}
@@ -300,13 +298,13 @@ export function SpeakingPresentation({ presentation }) {
                         height: '18px',
                         flexShrink: 0,
                         cursor: 'pointer',
-                        accentColor: 'var(--ink, #111)',
+                        accentColor: 'var(--accent-primary)',
                       }}
                     />
                     <span
                       style={{
                         lineHeight: 1.5,
-                        fontWeight: isCurrent ? 700 : 500,
+                        fontWeight: 400,
                         opacity: isChecked || isCurrent ? 1 : 0.65,
                       }}
                     >

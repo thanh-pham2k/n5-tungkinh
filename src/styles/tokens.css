@@ -1,30 +1,48 @@
 :root {
   color-scheme: light;
-  --canvas: #f8f6ef;
-  --paper: #fffef9;
-  --ink: #20211d;
-  --muted: #66675c;
-  --line: #25251f;
-  --subtle: #e9e7dc;
-  --accent: #ffe34b;
-  --mint: #c9f1da;
-  --lavender: #e5ddfc;
-  --error-bg: #ffe6e0;
-  --error-ink: #8c231d;
-  --success-ink: #164d35;
+  /* Kotoba Cozy Design System — Core Palette */
+  --cream: #fffaf3;
+  --honey: #ffb347;
+  --orange: #ff922b;
+  --sakura: #f5c2c7;
+  --coffee: #3d3028;
+
+  /* Semantic Surface & Ink Tokens */
+  --canvas: var(--cream);
+  --paper: #ffffff;
+  --sidebar-bg: #fff8ee;
+  --ink: var(--coffee);
+  --muted: #756154;
+  --line: #e9d9c8;
+  --line-strong: #d8c0a8;
+  --subtle: #f5ece1;
+  --accent: var(--honey);
+  --accent-primary: #b95111;
+  --accent-primary-hover: #a1440c;
+  --accent-primary-ink: #ffffff;
+  --sakura-soft: #fdf0f1;
+  --mint: #dff3e6;
+  --lavender: #f4e9fb;
+  --error-bg: #fdeae8;
+  --error-ink: #8f2420;
+  --success-ink: #1e563b;
+
+  /* Friendly Typography (system-ui/ui-rounded first for full Vietnamese diacritics) */
   --font-body:
     system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
-    'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+    'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
   --font-display:
-    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
-    'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+    ui-rounded, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, 'Hiragino Maru Gothic ProN', 'Yu Gothic', sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-body: 1rem;
   --text-lg: 1.125rem;
-  --text-title: clamp(1.8rem, 5vw, 2.8rem);
+  --text-title: clamp(1.8rem, 5vw, 2.75rem);
   --text-word: clamp(1.7rem, 5vw, 2.35rem);
+
+  /* Spacing & Layout */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -33,14 +51,97 @@
   --space-6: 1.5rem;
   --space-8: 2rem;
   --space-10: 2.5rem;
-  --border: 2px solid var(--line);
-  --radius: 8px;
-  --radius-sm: 4px;
-  --shadow: 3px 3px 0 var(--line);
-  --shadow-lg: 5px 5px 0 var(--line);
-  --focus-ink: #5934a6;
-  --focus-ring: 3px solid #394be5;
+
+  /* Soft UI Borders, Radii & Shadows */
+  --border: 1px solid var(--line);
+  --radius: 16px;
+  --radius-md: 12px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --shadow: 0 2px 10px rgb(61 48 40 / 0.06), 0 1px 2px rgb(61 48 40 / 0.04);
+  --shadow-md: 0 6px 20px rgb(61 48 40 / 0.08), 0 2px 6px rgb(61 48 40 / 0.04);
+  --shadow-lg: 0 14px 36px rgb(61 48 40 / 0.12), 0 4px 12px rgb(61 48 40 / 0.05);
+
+  /* Accessibility & Interactive */
+  --focus-ink: #b95111;
+  --focus-ring: 3px solid #c9621e;
   --tap-size: 44px;
   --content-width: 900px;
   --sidebar-width: 248px;
+}
+
+:root[data-cozy-theme='sakura'] {
+  --cream: #fff6f8;
+  --honey: #f7b8c6;
+  --orange: #e87a98;
+  --coffee: #422b32;
+  --canvas: #fff6f8;
+  --sidebar-bg: #ffeff3;
+  --ink: #422b32;
+  --muted: #785560;
+  --line: #efd8de;
+  --line-strong: #dfb8c2;
+  --subtle: #fceef2;
+  --accent: #f7b8c6;
+  --accent-primary: #b5385c;
+  --accent-primary-hover: #9a2b4b;
+  --focus-ink: #b5385c;
+  --focus-ring: 3px solid #c94c70;
+}
+
+:root[data-cozy-theme='matcha'] {
+  --cream: #f6fbf6;
+  --honey: #b6e0b8;
+  --orange: #5ea368;
+  --coffee: #26382b;
+  --canvas: #f6fbf6;
+  --sidebar-bg: #eef7ee;
+  --ink: #26382b;
+  --muted: #4f6b56;
+  --line: #d4e6d6;
+  --line-strong: #b6d1b9;
+  --subtle: #ebf5ec;
+  --accent: #b6e0b8;
+  --accent-primary: #2d6f44;
+  --accent-primary-hover: #235936;
+  --focus-ink: #2d6f44;
+  --focus-ring: 3px solid #3c8a56;
+}
+
+:root[data-cozy-theme='sky'] {
+  --cream: #f5f9ff;
+  --honey: #a8d2fa;
+  --orange: #4b94e6;
+  --coffee: #253447;
+  --canvas: #f5f9ff;
+  --sidebar-bg: #edf4ff;
+  --ink: #253447;
+  --muted: #516680;
+  --line: #d5e3f5;
+  --line-strong: #b6cde9;
+  --subtle: #ebf2fc;
+  --accent: #a8d2fa;
+  --accent-primary: #2260a8;
+  --accent-primary-hover: #1a4d89;
+  --focus-ink: #2260a8;
+  --focus-ring: 3px solid #3376c4;
+}
+
+:root[data-cozy-theme='lavender'] {
+  --cream: #faf7ff;
+  --honey: #d3befa;
+  --orange: #8c6ee6;
+  --coffee: #322845;
+  --canvas: #faf7ff;
+  --sidebar-bg: #f4eeff;
+  --ink: #322845;
+  --muted: #62547d;
+  --line: #e2d8f5;
+  --line-strong: #c8b8ea;
+  --subtle: #f1ebfc;
+  --accent: #d3befa;
+  --accent-primary: #6141b8;
+  --accent-primary-hover: #4f329b;
+  --focus-ink: #6141b8;
+  --focus-ring: 3px solid #7655cf;
 }

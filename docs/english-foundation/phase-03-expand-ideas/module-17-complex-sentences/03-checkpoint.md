@@ -51,7 +51,7 @@ Although A, B.
 
 Ví dụ:
 
-> `Although the apartment is small, it is comfortable.`  
+> `Although the apartment is small, it is comfortable.`
 > → Mặc dù căn hộ nhỏ nhưng nó thoải mái.
 
 ### Kiểm tra nhanh
@@ -83,13 +83,13 @@ VẬT
 
 Ví dụ:
 
-> `I have a friend who works at a hospital.`  
+> `I have a friend who works at a hospital.`
 > → Tôi có một người bạn làm việc ở bệnh viện.
 
-> `I use an app which helps me study English.`  
+> `I use an app which helps me study English.`
 > → Tôi dùng một ứng dụng giúp tôi học tiếng Anh.
 
-> `I have a laptop that is easy to carry.`  
+> `I have a laptop that is easy to carry.`
 > → Tôi có một chiếc laptop dễ mang theo.
 
 Không lặp chủ ngữ:
@@ -160,10 +160,6 @@ checkpoint-18 | typing | Gõ câu từ các phần đã xáo: For example / I us
 ---
 
 # 4. Nghe tổng hợp
-
-Nghe Emma nói về công việc và việc học tiếng Anh.
-
-`audio:en|I work for a small company that sells clothes online. My manager is a person who always helps our team. Although my job is sometimes busy, I enjoy it because I learn something new every day. I also study English after work because I sometimes speak with international customers. For example, I answer simple questions in English. If I have free time in the evening, I study for about thirty minutes. English is difficult sometimes, but it is very useful for my work.`
 
 ```quiz-deck
 checkpoint-19 | single_choice | Emma làm việc cho loại công ty nào? | A hospital | A small company that sells clothes online | A school | A restaurant | 2 | Emma nói cô làm cho một công ty nhỏ bán quần áo trực tuyến.
@@ -243,9 +239,9 @@ Giả sử bạn đang chọn giữa hai căn hộ:
 
 Ví dụ:
 
-> `Apartment A is smaller than Apartment B.`  
-> `Apartment B is more expensive than Apartment A.`  
-> `Apartment A is closer to work.`  
+> `Apartment A is smaller than Apartment B.`
+> `Apartment B is more expensive than Apartment A.`
+> `Apartment A is closer to work.`
 > `Apartment B is larger and quieter.`
 
 ### Luyện tập

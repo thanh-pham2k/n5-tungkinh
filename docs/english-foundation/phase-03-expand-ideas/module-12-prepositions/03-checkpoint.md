@@ -129,32 +129,6 @@ prep-22 | typing | Gõ câu từ các từ đã xáo: before class / with my tea
 
 ---
 
-## 3. Nghe trong ngữ cảnh
-
-Nghe Lisa nói về lịch trình một ngày làm việc.
-
-`audio:en|On Monday, I get up at six thirty in the morning. I leave home at seven thirty and walk to the bus stop. I take the bus from my neighborhood to the city center. Before work, I buy coffee for my coworker. I have lunch with my team at noon. After work, I go to the supermarket. I buy some food for my family and go home at six thirty. My phone is usually in my bag, and my keys are on the table at home.`
-
-```quiz-deck id="prep-checkpoint-listening"
-prep-23 | single_choice | Lisa thức dậy khi nào? | At 6:30 | At 7:30 | At noon | At 6:30 in the evening | 1 | Lisa nói I get up at six thirty in the morning.
-prep-24 | single_choice | Lisa đi đâu sau khi rời nhà? | To the supermarket | To the bus stop | To a restaurant | To the station | 2 | Lisa nói she walks to the bus stop.
-prep-25 | single_choice | Xe buýt đưa Lisa từ đâu đến đâu? | From work to home | From the city center to her neighborhood | From her neighborhood to the city center | From the supermarket to work | 3 | Lisa nói from my neighborhood to the city center.
-prep-26 | single_choice | Lisa mua cà phê cho ai? | Her family | Her manager | Her coworker | Her parents | 3 | Lisa nói I buy coffee for my coworker.
-prep-27 | single_choice | Lisa ăn trưa với ai? | Her family | Her team | Her friend | Her parents | 2 | Lisa nói I have lunch with my team.
-prep-28 | single_choice | Lisa đi siêu thị khi nào? | Before breakfast | Before work | After work | After dinner | 3 | Lisa nói After work, I go to the supermarket.
-prep-29 | single_choice | Điện thoại của Lisa thường ở đâu? | On the table | In her bag | At work | On the floor | 2 | Lisa nói My phone is usually in my bag.
-prep-30 | single_choice | Chìa khóa của Lisa ở đâu? | In her bag | At the office | On the table | In the supermarket | 3 | Lisa nói my keys are on the table at home.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-On Monday, I get up at six thirty in the morning. I leave home at seven thirty and walk to the bus stop. I take the bus from my neighborhood to the city center. Before work, I buy coffee for my coworker. I have lunch with my team at noon. After work, I go to the supermarket. I buy some food for my family and go home at six thirty. My phone is usually in my bag, and my keys are on the table at home.
-
-</details>
-
----
-
 ## 4. Đọc trong ngữ cảnh
 
 Đọc đoạn sau:
@@ -190,12 +164,12 @@ Bạn có thể dùng các mẫu:
 
 Ví dụ:
 
-> I get up at seven in the morning.  
-> I go to work at eight.  
-> I walk from home to the bus stop.  
-> I have lunch with my coworkers.  
-> After work, I go to the supermarket.  
-> I buy food for my family.  
+> I get up at seven in the morning.
+> I go to work at eight.
+> I walk from home to the bus stop.
+> I have lunch with my coworkers.
+> After work, I go to the supermarket.
+> I buy food for my family.
 > I go home at six.
 
 ### Tự đối chiếu phần nói

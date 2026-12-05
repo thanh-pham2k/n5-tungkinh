@@ -19,7 +19,7 @@ She works at a hospital.
 
 Có thể nối thành:
 
-> `I have a friend who works at a hospital.`  
+> `I have a friend who works at a hospital.`
 > → Tôi có một người bạn làm việc ở bệnh viện.
 
 Phần `who works at a hospital` bổ sung thông tin cho `a friend`.
@@ -33,7 +33,7 @@ The phone has a good camera.
 
 Có thể nối thành:
 
-> `I bought a phone that has a good camera.`  
+> `I bought a phone that has a good camera.`
 > → Tôi mua một chiếc điện thoại có camera tốt.
 
 Ở mức cơ bản, nhớ:
@@ -107,13 +107,3 @@ relative-10 | single_choice | Hai câu I have a coworker. He helps me a lot. có
 relative-11 | word_order | Sắp xếp thành câu đúng. | who lives next door / I know a woman | I know a woman who lives next door. | Who lives next door bổ sung thông tin về người phụ nữ.
 relative-12 | typing | Gõ câu từ các phần đã xáo: who helped me yesterday / Tom is the person | Tom is the person who helped me yesterday. | Who bổ sung thông tin về Tom.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a friend who works at a hospital.`
-- `audio:en|I bought a phone that has a good camera.`
-- `audio:en|I know a woman who speaks Japanese.`

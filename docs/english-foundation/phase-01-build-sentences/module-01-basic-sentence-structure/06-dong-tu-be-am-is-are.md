@@ -61,11 +61,3 @@ l2-be-typing-02 | typing | Gõ câu từ các từ đã xáo: busy / are / They 
 ```quiz-deck
 l2-review-mcq-01 | single_choice | Điền vào câu “I ___ a student.” | am | is | are | be | 1 | I đi với am.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am busy.`
-- `audio:en|He is tired.`
-- `audio:en|We are happy.`

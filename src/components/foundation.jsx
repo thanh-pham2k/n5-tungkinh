@@ -260,11 +260,7 @@ export default function Foundation({ eviu = false }) {
                   <div className="foundation-module-content">
                     {busy && <Status>Đang tải bài học…</Status>}
                     <Status error>{error}</Status>
-                    {error && (
-                      <button className="button" onClick={load}>
-                        Thử lại
-                      </button>
-                    )}
+                    {error && <Button onClick={load}>Thử lại</Button>}
                     {ordered
                       .filter(
                         (item) => (item.phase || 1) === phase && (item.module || 1) === module,

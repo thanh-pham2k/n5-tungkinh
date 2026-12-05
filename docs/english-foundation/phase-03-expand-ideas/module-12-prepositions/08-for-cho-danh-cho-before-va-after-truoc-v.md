@@ -31,10 +31,10 @@ Hai từ này dễ nhầm.
 
 So sánh:
 
-`I cook dinner with my mother.`  
+`I cook dinner with my mother.`
 → Tôi **cùng mẹ** nấu bữa tối.
 
-`I cook dinner for my mother.`  
+`I cook dinner for my mother.`
 → Tôi nấu bữa tối **cho mẹ**.
 
 Ý nghĩa khác nhau dù câu rất giống nhau.
@@ -43,12 +43,12 @@ So sánh:
 
 Nếu bạn và Tom cùng ăn:
 
-❌ `I have lunch for Tom.`  
+❌ `I have lunch for Tom.`
 ✅ `I have lunch with Tom.`
 
 Nếu bạn mua đồ ăn cho Tom:
 
-❌ `I buy lunch with Tom.`  
+❌ `I buy lunch with Tom.`
 ✅ `I buy lunch for Tom.`
 
 ### Luyện tập
@@ -111,7 +111,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I exercise after the work.`  
+❌ `I exercise after the work.`
 ✅ `I exercise after work.`
 
 Khi nói chung về `work` theo nghĩa giờ làm hoặc công việc hằng ngày, thường không dùng `the`.
@@ -128,13 +128,3 @@ move-28 | word_order | Sắp xếp thành câu đúng. | after work / meet my fr
 move-29 | typing | Gõ câu từ các từ đã xáo: after dinner / usually read / I | I usually read after dinner. | After dinner cho biết việc đọc xảy ra sau bữa tối.
 move-30 | typing | Gõ câu từ các từ đã xáo: before work / drinks coffee / My father | My father drinks coffee before work. | Before work cho biết việc uống cà phê xảy ra trước giờ làm.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|This gift is for you.`
-- `audio:en|I cook dinner for my family.`
-- `audio:en|She buys coffee for her coworker.`

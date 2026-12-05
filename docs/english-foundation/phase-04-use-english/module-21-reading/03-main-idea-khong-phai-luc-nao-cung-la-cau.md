@@ -196,13 +196,3 @@ m21l1q37 | single_choice | Công việc của Mia gồm việc gì? | Cooking an
 m21l1q38 | single_choice | Tại sao Mia đi xe buýt? | She doesn't drive. | The bookstore gives her a bus ticket. | Parking is expensive. | The bus is faster than every other option. | 3 | Đoạn văn nói because parking in the city center is expensive.
 m21l1q39 | single_choice | Tại sao Mia thích công việc mới? | She finishes early. | She likes reading and talking about books. | She gets free books. | She lives near the store. | 2 | Đây là lý do được nêu ở câu cuối.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Paul used to buy lunch near his office.`
-- `audio:en|Paul now brings lunch from home and benefits from the change.`
-- `audio:en|Why does Eric like working from home?`

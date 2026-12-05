@@ -19,7 +19,6 @@ Danh từ là NGƯỜI?
        │
        └── that cũng có thể dùng
 
-
 Danh từ là VẬT?
        │
       YES
@@ -29,13 +28,13 @@ Danh từ là VẬT?
 
 Ví dụ:
 
-`The woman who works here is friendly.`  
+`The woman who works here is friendly.`
 → `woman` = người → `who`
 
-`I have a phone which has two cameras.`  
+`I have a phone which has two cameras.`
 → `phone` = vật → `which`
 
-`I need a bag that is easy to carry.`  
+`I need a bag that is easy to carry.`
 → `bag` = vật → `that`
 
 ### Một lỗi quan trọng
@@ -121,12 +120,3 @@ relative-33 | single_choice | Cách viết nào rõ ràng hơn? | I have a cowor
 relative-34 | word_order | Sắp xếp thành câu đúng. | which helps me organize my work / I use a program | I use a program which helps me organize my work. | Which bổ sung chức năng của program.
 relative-35 | typing | Gõ câu từ các phần đã xáo: who lives near my house / I have a friend | I have a friend who lives near my house. | Who bổ sung thông tin về friend.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a coworker who speaks Japanese. She helps me with Japanese customers.`
-- `audio:en|I use an app that helps me learn English. It is easy to use.`

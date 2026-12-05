@@ -28,16 +28,16 @@ hoặc:
 
 Ví dụ:
 
-- `Although I was tired, I studied English.`  
+- `Although I was tired, I studied English.`
   → Mặc dù tôi mệt, tôi vẫn học tiếng Anh.
 
-- `Although the room is small, it is comfortable.`  
+- `Although the room is small, it is comfortable.`
   → Mặc dù căn phòng nhỏ, nó vẫn thoải mái.
 
-- `I went to work although I was tired.`  
+- `I went to work although I was tired.`
   → Tôi vẫn đi làm mặc dù tôi mệt.
 
-- `She bought the phone although it was expensive.`  
+- `She bought the phone although it was expensive.`
   → Cô ấy mua điện thoại mặc dù nó đắt.
 
 ### Dấu câu cơ bản
@@ -110,16 +110,16 @@ Mẫu cơ bản trong bài này:
 
 Ví dụ:
 
-- `The apartment is small. However, it is comfortable.`  
+- `The apartment is small. However, it is comfortable.`
   → Căn hộ nhỏ. Tuy nhiên, nó thoải mái.
 
-- `The phone is expensive. However, it is very good.`  
+- `The phone is expensive. However, it is very good.`
   → Điện thoại đắt. Tuy nhiên, nó rất tốt.
 
-- `I was tired. However, I finished my work.`  
+- `I was tired. However, I finished my work.`
   → Tôi mệt. Tuy nhiên, tôi đã hoàn thành công việc.
 
-- `The restaurant is far away. However, the food is excellent.`  
+- `The restaurant is far away. However, the food is excellent.`
   → Nhà hàng ở xa. Tuy nhiên, đồ ăn rất ngon.
 
 ### Dấu câu cơ bản
@@ -173,13 +173,3 @@ develop-08 | single_choice | Cặp câu nào thể hiện sự tương phản? |
 develop-09 | word_order | Sắp xếp thành hai câu đúng. | However, it is comfortable. / The apartment is small. | The apartment is small. However, it is comfortable. | However bắt đầu câu thứ hai và giới thiệu ý tương phản.
 develop-10 | typing | Gõ hai câu từ các phần đã xáo: However, I like my job. / My job is busy. | My job is busy. However, I like my job. | However nối ý thứ hai tương phản với ý đầu.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Although I was tired, I studied English.`
-- `audio:en|Although the room is small, it is comfortable.`
-- `audio:en|I went to work although I was tired.`

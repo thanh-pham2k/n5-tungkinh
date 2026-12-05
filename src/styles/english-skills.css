@@ -19,16 +19,27 @@
   min-height: var(--tap-size);
   padding: var(--space-4);
   border: var(--border);
-  background: var(--accent);
+  border-radius: var(--radius);
+  background: #fff5e1;
   box-shadow: var(--shadow);
   text-align: left;
   font: inherit;
   cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.english-skills-item:hover {
+  background: #ffebca;
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
 }
 .english-skills-empty {
   margin-top: var(--space-6);
   padding: var(--space-5);
   border: var(--border);
+  border-radius: var(--radius);
   background: var(--paper);
   box-shadow: var(--shadow);
 }

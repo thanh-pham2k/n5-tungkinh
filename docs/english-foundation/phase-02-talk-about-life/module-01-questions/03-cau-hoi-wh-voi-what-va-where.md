@@ -10,8 +10,6 @@ Nắm vững và vận dụng **câu hỏi wh- với what và where** trong câu
 
 ### Câu hỏi Wh- với What và Where
 
-
-
 ### Ý nghĩa của từ để hỏi
 
 - **What:** Dùng để hỏi về sự vật, đồ vật, tên gọi, nghề nghiệp hoặc hoạt động (*What is this?*, *What do you do?*).
@@ -46,11 +44,3 @@ p2-m1-l2-extra-what-08 | typing | Gõ câu từ các từ đã xáo: this word /
 p2-m1-l2-extra-what-09 | typing | Gõ câu từ các từ đã xáo: the nearest supermarket / Where / is | Where is the nearest supermarket? | Where + is dùng để hỏi vị trí của một địa điểm.
 p2-m1-l2-extra-what-10 | typing | Gõ câu từ các từ đã xáo: your parents / live / do / Where | Where do your parents live? | Your parents là số nhiều nên dùng do.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Where does your mother work?`
-- `audio:en|What is in your bag?`
-- `audio:en|Where does your brother study?`

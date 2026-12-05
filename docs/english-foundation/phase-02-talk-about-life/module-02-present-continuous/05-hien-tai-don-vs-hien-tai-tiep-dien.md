@@ -10,8 +10,6 @@ Nắm vững và vận dụng **hiện tại đơn vs hiện tại tiếp diễn
 
 ### Hiện tại đơn vs Hiện tại tiếp diễn
 
-
-
 ### Bảng so sánh hai thì
 
 | Đặc điểm | Hiện tại đơn (Present Simple) | Hiện tại tiếp diễn (Present Continuous) |
@@ -46,11 +44,3 @@ p2-m2-l2-extra-compare-08 | typing | Gõ câu từ các cụm đã xáo: usually
 p2-m2-l2-extra-compare-09 | typing | Gõ câu từ các cụm đã xáo: am / today / working from home / I | I am working from home today. | Today diễn tả tình huống tạm thời trong ngữ cảnh này.
 p2-m2-l2-extra-compare-10 | typing | Gõ câu từ các cụm đã xáo: doesn't / understand / He / the question | He doesn't understand the question. | Understand là động từ chỉ trạng thái, dùng hiện tại đơn trong ngữ cảnh này.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|My father watches TV every evening.`
-- `audio:en|The children are playing outside right now.`
-- `audio:en|She loves this song.`

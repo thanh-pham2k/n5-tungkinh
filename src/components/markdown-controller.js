@@ -323,6 +323,7 @@ export function initializeMarkdown({
         }
         container.append(feedback);
         const dots = el('div', undefined, 'lesson-dots');
+        let activeDot = null;
         quizzes.forEach((item, index) => {
           const isAnswered = answers[item.id] !== undefined;
           const isItemCorrect = isAnswered && correctAnswer(item);
@@ -338,7 +339,10 @@ export function initializeMarkdown({
             'aria-label',
             `Câu ${index + 1}${isAnswered ? (isItemCorrect ? ', đúng' : ', sai') : ''}`,
           );
-          if (index === current) dot.setAttribute('aria-current', 'step');
+          if (index === current) {
+            dot.setAttribute('aria-current', 'step');
+            activeDot = dot;
+          }
           dots.append(dot);
         });
         const nav = el('div', undefined, 'lesson-deck-nav');
@@ -360,6 +364,12 @@ export function initializeMarkdown({
           }),
         );
         container.append(dots, nav);
+        if (activeDot && dots.scrollWidth > dots.clientWidth) {
+          dots.scrollLeft = Math.max(
+            0,
+            activeDot.offsetLeft - dots.clientWidth / 2 + activeDot.offsetWidth / 2,
+          );
+        }
       }
       if (focus) title.focus({ preventScroll: true });
     }

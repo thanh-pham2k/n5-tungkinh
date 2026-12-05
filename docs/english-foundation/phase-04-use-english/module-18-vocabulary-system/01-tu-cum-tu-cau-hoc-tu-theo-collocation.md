@@ -141,13 +141,3 @@ m18l1q10 | word_order | Sắp xếp thành câu hoàn chỉnh. | after dinner / 
 m18l1q11 | word_order | Sắp xếp thành câu hoàn chỉnh. | before work / a shower / I take | I take a shower before work. | Take a shower có nghĩa là tắm.
 m18l1q12 | typing | Gõ câu từ các từ đã xáo: at home / to music / we listen | We listen to music at home. | Listen to music là cụm cần ghi nhớ như một đơn vị.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have breakfast at 7.`
-- `audio:en|I drink coffee in the morning.`
-- `audio:en|I go to work at 8.`

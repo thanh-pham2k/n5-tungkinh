@@ -93,13 +93,3 @@ p1-m04-habit-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | ev
 p1-m04-habit-typing-01 | typing | Gõ câu từ các từ đã xáo: on Sundays / football / play / They | They play football on Sundays. | They dùng động từ nguyên mẫu play.
 p1-m04-habit-typing-02 | typing | Gõ câu từ các từ đã xáo: every day / English / study / We | We study English every day. | Every day diễn tả thói quen thường xuyên.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I work every day.`
-- `audio:en|They study English.`
-- `audio:en|We work every day.`

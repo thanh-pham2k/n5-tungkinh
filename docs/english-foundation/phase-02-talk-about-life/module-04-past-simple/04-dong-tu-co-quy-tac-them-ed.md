@@ -10,8 +10,6 @@ Nắm vững và vận dụng **động từ có quy tắc thêm -ed** trong câ
 
 ### Động từ có quy tắc thêm -ed
 
-
-
 ### Quy tắc biến đổi chính tả đuôi -ed
 
 Phần lớn các động từ trong tiếng Anh chuyển sang quá khứ bằng cách thêm **-ed**:
@@ -53,11 +51,3 @@ p2-m4-l2-u1-q08 | typing | Gõ câu từ các từ đã xáo: watched / a movie 
 p2-m4-l2-u1-q09 | typing | Gõ câu từ các từ đã xáo: studied / English / yesterday / My sister | My sister studied English yesterday. | Study đổi y thành ied.
 p2-m4-l2-u1-q10 | typing | Gõ câu từ các từ đã xáo: smiled / at me / She | She smiled at me. | Smile kết thúc bằng e nên thêm d.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I cleaned my room yesterday.`
-- `audio:en|They lived in Hanoi last year.`
-- `audio:en|We played football last weekend.`

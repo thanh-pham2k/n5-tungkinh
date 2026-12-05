@@ -24,13 +24,3 @@ adv-55 | typing | Gõ câu từ các từ đã xáo: often / We / eat lunch toge
 adv-56 | typing | Gõ câu từ các từ đã xáo: is / usually / My neighborhood / quiet at night | My neighborhood is usually quiet at night. | Với is, usually đứng sau is.
 adv-57 | typing | Gõ câu từ các từ đã xáo: carefully / drives / My father | My father drives carefully. | Carefully là trạng từ mô tả cách lái xe.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She reads the instructions carefully.`
-- `audio:en|My brother usually takes the bus.`
-- `audio:en|This supermarket is always busy.`

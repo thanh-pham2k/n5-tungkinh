@@ -56,14 +56,14 @@ have/has been
 
 Dùng `How long` để hỏi khoảng thời gian:
 
-`How long have you lived here?`  
+`How long have you lived here?`
 → Bạn đã sống ở đây bao lâu?
 
 `I have lived here for five years.`
 
 ---
 
-`How long has Anna worked here?`  
+`How long has Anna worked here?`
 → Anna đã làm ở đây bao lâu?
 
 `She has worked here since 2023.`
@@ -131,12 +131,12 @@ I visited Singapore last year.
 
 So sánh:
 
-`I have visited Singapore.`  
+`I have visited Singapore.`
 → Tôi đã từng đến Singapore.
 
 Không nói **khi nào**.
 
-`I visited Singapore last year.`  
+`I visited Singapore last year.`
 → Tôi đến Singapore năm ngoái.
 
 Có thời gian quá khứ rõ ràng.
@@ -167,13 +167,3 @@ duration-22 | single_choice | Câu nào nói về trải nghiệm mà không nó
 duration-23 | word_order | Sắp xếp thành câu đúng. | last year / visited Japan / I | I visited Japan last year. | Last year đi với Past Simple trong ngữ cảnh này.
 duration-24 | typing | Gõ câu từ các từ đã xáo: yesterday / finished the report / Anna | Anna finished the report yesterday. | Yesterday cho biết hành động xảy ra tại thời điểm quá khứ đã kết thúc.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I visited Japan last year.`
-- `audio:en|She started this job in 2023.`
-- `audio:en|We moved here two years ago.`

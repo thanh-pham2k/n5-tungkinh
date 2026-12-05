@@ -69,11 +69,3 @@ m2-l1-y-typing-02 | typing | Gõ câu từ các từ đã xáo: three days / nee
 m2-l1-review-mcq-06 | single_choice | Chọn dạng số nhiều đúng của “boy”. | boys | boies | boyes | bois | 1 | Boy có nguyên âm trước y nên chỉ thêm -s.
 m2-l1-review-mcq-07 | single_choice | Chọn dạng số nhiều đúng của “man”. | mans | mens | men | manes | 3 | Man có dạng số nhiều bất quy tắc men.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|We visit three cities.`
-- `audio:en|I see two boys.`
-- `audio:en|She sees two babies.`

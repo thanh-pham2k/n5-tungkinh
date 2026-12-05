@@ -196,13 +196,3 @@ m21l2q34 | single_choice | Tại sao Maya muốn cuối tuần thư giãn? | She
 m21l2q35 | single_choice | Câu nào paraphrase Maya wanted a relaxing weekend? | Maya wanted to work all weekend. | Maya wanted some time to rest. | Maya wanted to travel for work. | Maya wanted to go shopping. | 2 | Time to rest giữ nguyên ý chính của relaxing weekend.
 m21l2q36 | single_choice | Ý chính của đoạn là gì? | Maya spent a quiet weekend recovering from a busy week | Maya started a new job | Maya visited a new city | Maya exercised all weekend | 1 | Các chi tiết đều mô tả cách Maya nghỉ ngơi sau một tuần bận rộn.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Why doesn't Sam need to take a bus to work?`
-- `audio:en|Because he lives close to his workplace.`
-- `audio:en|The store closes at nine every weekday.`

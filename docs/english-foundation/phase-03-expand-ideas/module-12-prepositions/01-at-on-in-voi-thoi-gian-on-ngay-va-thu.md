@@ -42,7 +42,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I start work in 8:00.`  
+❌ `I start work in 8:00.`
 ✅ `I start work at 8:00.`
 
 Với **giờ cụ thể**, dùng `at`.
@@ -87,7 +87,7 @@ Trong câu:
 
 ### Lỗi thường gặp
 
-❌ `I work at Monday.`  
+❌ `I work at Monday.`
 ✅ `I work on Monday.`
 
 Với **thứ hoặc ngày**, dùng `on`.
@@ -113,13 +113,3 @@ tp-11 | word_order | Sắp xếp thành câu đúng. | on Monday / starts / My n
 tp-12 | word_order | Sắp xếp thành câu đúng. | on Friday evening / We / have dinner together | We have dinner together on Friday evening. | Dùng on khi nói về một buổi của ngày cụ thể.
 tp-13 | typing | Gõ câu từ các từ đã xáo: on Wednesday / I / work from home | I work from home on Wednesday. | On đứng trước thứ trong tuần.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|We have lunch at noon.`
-- `audio:en|I usually read at night.`
-- `audio:en|I have English class on Monday.`

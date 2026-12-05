@@ -24,17 +24,17 @@ Ví dụ:
 
 `and` cũng có thể nối hai hành động:
 
-`I get up at seven and have breakfast.`  
+`I get up at seven and have breakfast.`
 → Tôi thức dậy lúc 7 giờ và ăn sáng.
 
 ### Lỗi thường gặp
 
 Không cần lặp lại chủ ngữ nếu hai hành động có cùng chủ ngữ.
 
-`I get up at seven and I have breakfast.`  
+`I get up at seven and I have breakfast.`
 → Đúng, nhưng có thể viết gọn hơn.
 
-`I get up at seven and have breakfast.`  
+`I get up at seven and have breakfast.`
 → Tự nhiên và ngắn gọn hơn.
 
 ### Luyện tập
@@ -69,20 +69,20 @@ Ví dụ:
 
 So sánh:
 
-`The room is large and comfortable.`  
+`The room is large and comfortable.`
 → Hai đặc điểm cùng bổ sung thông tin.
 
-`The room is small, but comfortable.`  
+`The room is small, but comfortable.`
 → Hai đặc điểm tạo sự tương phản.
 
 ### Lỗi thường gặp
 
 Không dùng `and` nếu ý chính muốn thể hiện sự tương phản.
 
-`The laptop is expensive and I like it.`  
+`The laptop is expensive and I like it.`
 → Chỉ thêm thông tin.
 
-`The laptop is expensive, but I like it.`  
+`The laptop is expensive, but I like it.`
 → Tôi vẫn thích nó mặc dù nó đắt.
 
 ### Luyện tập
@@ -94,13 +94,3 @@ link-08 | single_choice | Câu nào thể hiện sự tương phản? | I have a
 link-09 | word_order | Sắp xếp thành câu đúng. | but it is expensive / This laptop is good | This laptop is good, but it is expensive. | But nối hai ý tương phản về chiếc laptop.
 link-10 | typing | Gõ câu từ các từ đã xáo: but it is far away / The restaurant is good | The restaurant is good, but it is far away. | But thể hiện sự tương phản giữa chất lượng tốt và khoảng cách xa.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I have a laptop and a tablet.`
-- `audio:en|She is friendly and helpful.`
-- `audio:en|I work in the morning and study in the evening.`

@@ -10,8 +10,6 @@ Nắm vững và vận dụng **phân biệt will và be going to** trong câu t
 
 ### Phân biệt will và be going to
 
-
-
 ### Bảng so sánh Will vs Be going to
 
 | Tiêu chí | Will + V (Tương lai đơn) | Be going to + V (Tương lai gần) |
@@ -42,11 +40,3 @@ p2-m5-l1-u3-q08 | typing | Bạn vừa nghe bạn nói đang khát và quyết �
 p2-m5-l1-u3-q09 | typing | Bạn đã lên kế hoạch đi du lịch vào tháng tới. Gõ câu từ các từ đã xáo: next month / We are going to / travel | We are going to travel next month. | Be going to diễn tả dự định đã có từ trước.
 p2-m5-l1-u3-q10 | typing | Bạn thấy một người đang mất thăng bằng. Gõ câu từ các từ đã xáo: is going to / He / fall | He is going to fall. | Be going to diễn tả dự đoán dựa trên dấu hiệu hiện tại.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I'll call a taxi now.`
-- `audio:en|I'm going to study English tonight.`
-- `audio:en|I think she will be successful.`

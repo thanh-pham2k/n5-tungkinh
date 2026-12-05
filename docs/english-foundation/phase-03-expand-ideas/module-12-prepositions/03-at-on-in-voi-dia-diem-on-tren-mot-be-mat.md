@@ -45,7 +45,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `I am at the home.`  
+❌ `I am at the home.`
 ✅ `I am at home.`
 
 Cụm thông dụng là `at home`, không dùng `the`.
@@ -83,7 +83,7 @@ Ví dụ:
 
 ### Lỗi thường gặp
 
-❌ `My phone is in the table.`  
+❌ `My phone is in the table.`
 ✅ `My phone is on the table.`
 
 Điện thoại nằm **trên bề mặt** bàn nên dùng `on`.
@@ -97,13 +97,3 @@ tp-35 | single_choice | Hoàn thành câu: Your bag is ___ the floor. | in | at 
 tp-36 | word_order | Sắp xếp thành câu đúng. | are / on the shelf / The books | The books are on the shelf. | Sách nằm trên bề mặt kệ nên dùng on.
 tp-37 | typing | Gõ câu từ các từ đã xáo: on my desk / is / My laptop | My laptop is on my desk. | Dùng on để chỉ vị trí trên bề mặt.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am at home now.`
-- `audio:en|My sister is at work.`
-- `audio:en|We are waiting at the bus stop.`

@@ -329,97 +329,7 @@ m23cpq22 | typing | Gõ câu từ các từ đã xáo: for about thirty minutes 
 
 ---
 
-## 6. Nghe và nhận diện cấu trúc câu trả lời
-
-Nghe trước khi mở transcript.
-
-`audio:en|I enjoy cooking at home because it helps me relax after work. For example, I often cook chicken and vegetables for dinner. I also like trying simple new recipes on weekends.`
-
-Nghe và tìm:
-
-```text
-Answer:
-?
-
-Reason:
-?
-
-Example:
-?
-
-Extra information:
-?
-```
-
-### Kiểm tra
-
-```quiz-deck
-m23cpq23 | single_choice | Người nói thích làm gì? | Cooking at home | Eating at restaurants | Driving | Shopping | 1 | Câu đầu cho biết người nói thích nấu ăn ở nhà.
-m23cpq24 | single_choice | Tại sao người nói thích hoạt động đó? | It helps the speaker relax after work. | It is part of the speaker's job. | The restaurant is nearby. | The speaker dislikes food. | 1 | Because giới thiệu lý do giúp thư giãn sau giờ làm.
-m23cpq25 | single_choice | Example nào được đưa ra? | Cooking chicken and vegetables for dinner | Walking to work | Reading English emails | Drinking coffee | 1 | Người nói dùng bữa tối với chicken and vegetables làm ví dụ.
-m23cpq26 | single_choice | Extra information nào được thêm? | Trying simple new recipes on weekends | Working every weekend | Buying a new kitchen | Eating breakfast outside | 1 | Câu cuối bổ sung một hoạt động liên quan đến cooking.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I enjoy cooking at home because it helps me relax after work. For example, I often cook chicken and vegetables for dinner. I also like trying simple new recipes on weekends.
-
-</details>
-
-### Cấu trúc
-
-```text
-ANSWER
-I enjoy cooking at home.
-
-↓
-
-REASON
-It helps me relax.
-
-↓
-
-EXAMPLE
-Chicken and vegetables for dinner.
-
-↓
-
-EXTRA
-New recipes on weekends.
-```
-
----
-
-## 7. Nghe một câu trả lời có tương phản
-
-Nghe trước.
-
-`audio:en|I prefer working from home because it is quiet and I can focus better. For example, I don't spend time traveling to the office in the morning. I sometimes miss talking with my coworkers, but I still prefer working at home.`
-
-### Luyện tập
-
-```quiz-deck
-m23cpq27 | single_choice | Người nói thích làm việc ở đâu hơn? | At home | At a cafe | On a train | At a restaurant | 1 | Người nói nói trực tiếp I prefer working from home.
-m23cpq28 | single_choice | Hai lý do chính là gì? | It is quiet and easier to focus. | It is cheaper and larger. | It has better food and coffee. | It is closer to a park. | 1 | Hai lợi ích được nói ngay sau because.
-m23cpq29 | single_choice | Example nào được đưa ra? | The speaker doesn't spend time traveling to the office in the morning. | The speaker exercises every morning. | The speaker cooks at the office. | The speaker takes English classes. | 1 | Đây là ví dụ cụ thể về lợi ích của working from home.
-m23cpq30 | single_choice | But báo hiệu điều gì? | Một ý tương phản | Một reason mới cùng hướng | Một địa điểm | Một thời gian | 1 | Người nói thích làm ở nhà nhưng đôi khi nhớ việc nói chuyện với đồng nghiệp.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-I prefer working from home because it is quiet and I can focus better. For example, I don't spend time traveling to the office in the morning. I sometimes miss talking with my coworkers, but I still prefer working at home.
-
-</details>
-
----
-
 ## 8. Shadowing
-
-Nghe:
-
-`audio:en|I like walking because it helps me relax. For example, I usually walk in the park after work. I also walk with a friend on weekends.`
 
 Chia thành chunks:
 
@@ -905,9 +815,9 @@ Bạn đạt Module 23 nếu có thể chọn một câu hỏi quen thuộc, dà
 
 Nếu thường chỉ trả lời:
 
-> `Yes.`  
-> `No.`  
-> `At home.`  
+> `Yes.`
+> `No.`
+> `At home.`
 > `After work.`
 
 Ôn lại **Lesson 1 — Trả lời và nêu lý do**.

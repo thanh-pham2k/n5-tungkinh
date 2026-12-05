@@ -136,31 +136,6 @@ m2-cp-typing-05 | typing | Gõ câu từ các từ đã xáo: fast / His car / i
 
 ---
 
-## 3. Đọc và nghe trong ngữ cảnh
-
-Đọc đoạn ngắn trước, sau đó nghe lại:
-
-`audio:en|My name is Anna. I live with my family in a small city. My father is an engineer, and my mother is a teacher. I have two brothers. They are students. We have a dog. Its name is Max. The dog is very friendly. My brothers love it.`
-
-```quiz-deck
-m2-cp-context-01 | single_choice | Anna sống ở đâu? | In a hospital | In a small city | In a school | In a park | 2 | Anna nói rằng cô ấy sống in a small city.
-m2-cp-context-02 | single_choice | Trong “My father”, my là loại từ nào? | Đại từ chủ ngữ | Đại từ tân ngữ | Tính từ sở hữu | Mạo từ | 3 | My là tính từ sở hữu đứng trước father.
-m2-cp-context-03 | single_choice | “They” trong “They are students.” thay cho ai? | Anna | Anna's parents | Anna's two brothers | The dog | 3 | They thay cho two brothers.
-m2-cp-context-04 | single_choice | Tại sao dùng “The dog” sau “We have a dog”? | Vì dog là số nhiều | Vì con chó đã được nhắc đến | Vì dog bắt đầu bằng phụ âm | Vì dog là đại từ | 2 | A dog giới thiệu con chó; The dog nhắc lại chính con chó đó.
-m2-cp-context-05 | single_choice | Trong “My brothers love it.”, it thay cho gì? | The city | The dog | Anna | The teacher | 2 | It là đại từ tân ngữ thay cho the dog.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Anna. I live with my family in a small city. My father is an engineer, and my mother is a teacher. I have two brothers. They are students. We have a dog. Its name is Max. The dog is very friendly. My brothers love it.
-
-→ Tôi tên là Anna. Tôi sống cùng gia đình ở một thành phố nhỏ. Bố tôi là kỹ sư và mẹ tôi là giáo viên. Tôi có hai anh hoặc em trai. Họ là học sinh. Chúng tôi có một con chó. Tên của nó là Max. Con chó rất thân thiện. Các anh hoặc em trai của tôi yêu quý nó.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 Phần này tập trung vào việc **phân biệt các kiến thức dễ nhầm**.

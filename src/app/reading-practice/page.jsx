@@ -1,4 +1,4 @@
-import YentrShell from '../../components/yentr-shell';
+import AppShell from '../../components/app-shell';
 import ReadingPractice from '../../components/reading-practice';
 import '../../styles/markdown.css';
 import '../../styles/foundation.css';
@@ -6,8 +6,8 @@ import '../../styles/foundation.css';
 export const metadata = { title: 'Reading Practice — Kotoba Lab' };
 export default function ReadingPracticePage() {
   return (
-    <YentrShell currentTab="reading">
+    <AppShell currentTab="reading">
       <ReadingPractice />
-    </YentrShell>
+    </AppShell>
   );
 }

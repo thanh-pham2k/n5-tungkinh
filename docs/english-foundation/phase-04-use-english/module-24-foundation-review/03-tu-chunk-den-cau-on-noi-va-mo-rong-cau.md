@@ -179,13 +179,3 @@ m24l1q33 | single_choice | Chọn từ: My office is nearby, ___ I usually walk 
 m24l1q34 | word_order | Sắp xếp thành câu hoàn chỉnh. | because it helps me relax / I like walking | I like walking because it helps me relax. | Because nối answer với reason.
 m24l1q35 | typing | Gõ câu từ các từ đã xáo: but / it is comfortable / my apartment is small | My apartment is small, but it is comfortable. | But nối hai ý tương phản.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I take a break.`
-- `audio:en|I take a break after lunch.`
-- `audio:en|I take a break after lunch because I usually feel tired.`

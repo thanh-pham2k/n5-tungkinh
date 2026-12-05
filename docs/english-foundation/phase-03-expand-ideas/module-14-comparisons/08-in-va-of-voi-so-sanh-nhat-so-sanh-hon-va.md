@@ -116,7 +116,6 @@ So sánh 2 đối tượng?
    comparative
    taller than
 
-
 Chọn 1 đối tượng nổi bật
 trong một nhóm?
         │
@@ -128,12 +127,12 @@ trong một nhóm?
 
 ### Lỗi thường gặp
 
-❌ `Tom is the tallest than Ben.`  
+❌ `Tom is the tallest than Ben.`
 ✅ `Tom is taller than Ben.`
 
 Hai người → comparative.
 
-❌ `Tom is taller in the class.`  
+❌ `Tom is taller in the class.`
 ✅ `Tom is the tallest in the class.`
 
 Một người nổi bật trong cả lớp → superlative.
@@ -148,13 +147,3 @@ sup-36 | single_choice | Có bốn điện thoại và Phone D đắt nhất. Ch
 sup-37 | word_order | Sắp xếp thành câu đúng. | than my old laptop / is faster / My new laptop | My new laptop is faster than my old laptop. | Hai laptop được so sánh nên dùng comparative.
 sup-38 | typing | Gõ câu từ các từ đã xáo: in the shop / is the cheapest / This laptop | This laptop is the cheapest in the shop. | Một laptop rẻ nhất trong cửa hàng cần superlative.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Anna is the youngest in her family.`
-- `audio:en|Tom is the tallest in the class.`
-- `audio:en|This is the cheapest phone in the shop.`

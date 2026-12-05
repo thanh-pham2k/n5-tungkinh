@@ -191,13 +191,3 @@ m21l2q44 | single_choice | It trong It gives him more time nói đến gì? | Hi
 m21l2q45 | single_choice | Câu nào paraphrase the shorter trip is much more convenient? | His trip to work is easier now. | His job is more difficult now. | His bicycle is expensive. | His apartment is smaller. | 1 | Easier giữ ý chính của more convenient trong ngữ cảnh này.
 m21l2q46 | single_choice | Daniel có hai lợi ích nào từ việc đi làm ngắn hơn? | More time and lower transportation costs | More meetings and more exercise | A larger office and higher salary | More work and longer mornings | 1 | Hai lợi ích được nêu ở câu cuối.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|The train was crowded.`
-- `audio:en|There were many people on the train.`
-- `audio:en|The train was expensive.`

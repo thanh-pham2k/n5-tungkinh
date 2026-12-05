@@ -129,13 +129,3 @@ m18l2q26 | word_order | Sắp xếp thành câu hoàn chỉnh. | by card / can I
 m18l2q27 | typing | Gõ câu từ các từ đã xáo: this / how much / is | How much is this? | Đây là mẫu câu ngắn để hỏi giá.
 m18l2q28 | typing | Gõ câu từ các từ đã xáo: too expensive / this jacket / is | This jacket is too expensive. | Too expensive có nghĩa là quá đắt.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I feel sick today.`
-- `audio:en|I have a headache.`
-- `audio:en|You should see a doctor.`

@@ -27,13 +27,3 @@ p2-m1-l3-typing-1 | typing | Gõ câu từ các từ đã xáo: do / you / What 
 p2-m1-l4-typing-1 | typing | Gõ câu từ các từ đã xáo: laugh / Why / you / do | Why do you laugh? | Why đứng đầu, theo sau là trợ động từ do, chủ ngữ you và động từ laugh.
 p2-m1-l5-typing-1 | typing | Gõ câu từ các từ đã xáo: are / you / How old | How old are you? | How old đứng đầu hỏi tuổi, theo sau là to be are và chủ ngữ you.
 ```
-
-## Áp dụng
-
-Nghe và đọc thành tiếng các ví dụ; sau đó tự tạo câu tương tự về bản thân.
-
-`audio:en|Where do you live?`
-
-`audio:en|Why do you study English?`
-
-`audio:en|How do you go to work?`

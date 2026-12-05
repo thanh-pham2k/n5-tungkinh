@@ -41,11 +41,3 @@ p2-m4-l2-u2-q08 | typing | Gõ câu từ các từ đã xáo: drank / this morni
 p2-m4-l2-u2-q09 | typing | Gõ câu từ các từ đã xáo: made / a cake / yesterday / My mother | My mother made a cake yesterday. | Make chuyển sang quá khứ là made.
 p2-m4-l2-u2-q10 | typing | Gõ câu từ các từ đã xáo: came / late / to school / He | He came to school late. | Come chuyển sang quá khứ là came.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|We met our teacher yesterday.`
-- `audio:en|They saw a movie last night.`
-- `audio:en|My father bought a new phone yesterday.`

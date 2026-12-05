@@ -6,30 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe và đọc trong ngữ cảnh
-
-`audio:en|Hi, I'm Anna. I work at a small office. I usually get up at seven in the morning. I often drink coffee before work. My brother Tom works at a hospital. He usually starts work at eight. He sometimes walks to work. In the evening, we often eat dinner together. Tom usually watches TV after dinner, but I usually study English.`
-
-```quiz-deck
-p1-m04-listen-mcq-01 | single_choice | Anna thường thức dậy lúc mấy giờ? | At six | At seven | At eight | At nine | 2 | Anna nói “I usually get up at seven in the morning.”
-p1-m04-listen-mcq-02 | single_choice | Anna thường làm gì trước khi đi làm? | Studies English | Watches TV | Drinks coffee | Walks | 3 | Anna nói “I often drink coffee before work.”
-p1-m04-listen-mcq-03 | single_choice | Tom làm việc ở đâu? | At a school | At a hospital | At a shop | At home | 2 | Anna nói “My brother Tom works at a hospital.”
-p1-m04-listen-mcq-04 | single_choice | Tom đôi khi đi làm bằng cách nào? | He walks. | He runs. | He drives. | He cycles. | 1 | Anna nói “He sometimes walks to work.”
-p1-m04-listen-mcq-05 | single_choice | Anna thường làm gì sau bữa tối? | She watches TV. | She works. | She studies English. | She walks. | 3 | Anna nói “I usually study English.”
-p1-m04-listen-mcq-06 | single_choice | Tại sao “Tom works” có -s? | Vì work luôn có -s | Vì Tom tương đương he | Vì câu có hospital | Vì đây là quá khứ | 2 | Tom là ngôi thứ ba số ít nên động từ work thêm -s.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Anna. I work at a small office. I usually get up at seven in the morning. I often drink coffee before work. My brother Tom works at a hospital. He usually starts work at eight. He sometimes walks to work. In the evening, we often eat dinner together. Tom usually watches TV after dinner, but I usually study English.
-
-→ Xin chào, tôi là Anna. Tôi làm việc tại một văn phòng nhỏ. Tôi thường thức dậy lúc 7 giờ sáng. Tôi thường uống cà phê trước khi đi làm. Anh hoặc em trai tôi, Tom, làm việc tại một bệnh viện. Anh ấy thường bắt đầu làm việc lúc 8 giờ. Đôi khi anh ấy đi bộ đến chỗ làm. Buổi tối, chúng tôi thường ăn tối cùng nhau. Tom thường xem TV sau bữa tối, còn tôi thường học tiếng Anh.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

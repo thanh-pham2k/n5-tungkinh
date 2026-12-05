@@ -79,13 +79,3 @@ m2-l2-compare-order-02 | word_order | Sắp xếp thành câu hoàn chỉnh. | t
 m2-l2-compare-typing-01 | typing | Gõ câu từ các từ đã xáo: every day / helps / He / me | He helps me every day. | He là chủ ngữ và me là tân ngữ.
 m2-l2-compare-typing-02 | typing | Gõ câu từ các từ đã xáo: see / They / us | They see us. | They là chủ ngữ và us là tân ngữ.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She likes music.`
-- `audio:en|I know her.`
-- `audio:en|They work here.`

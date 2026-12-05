@@ -119,32 +119,6 @@ cp-typing-08 | typing | Gõ câu từ các từ đã xáo: every morning / coffe
 
 ---
 
-## 3. Nghe và nhận biết cấu trúc
-
-Nghe đoạn ngắn sau:
-
-`audio:en|Hi, I am David. I am a developer. I work at home. My wife is a teacher. She likes music. We are busy today, but we are happy.`
-
-```quiz-deck
-cp-listen-01 | single_choice | David làm nghề gì? | A teacher | A developer | An engineer | A student | 2 | David nói “I am a developer.”
-cp-listen-02 | single_choice | David làm việc ở đâu? | At school | At home | At a hospital | At a shop | 2 | David nói “I work at home.”
-cp-listen-03 | single_choice | Vợ của David làm nghề gì? | A developer | An engineer | A teacher | A student | 3 | David nói “My wife is a teacher.”
-cp-listen-04 | single_choice | Câu “She likes music.” thuộc mẫu nào? | S + V | S + V + O | S + be + Noun | S + be + Adjective | 2 | She là Subject, likes là Verb và music là Object.
-cp-listen-05 | single_choice | Câu “We are busy today.” thuộc mẫu nào? | S + V | S + V + O | S + be + Noun | S + be + Adjective | 4 | Busy là tính từ đứng sau are.
-cp-listen-06 | single_choice | David và vợ cảm thấy thế nào? | Tired | Happy | Sad | Angry | 2 | David nói “We are happy.”
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I am David. I am a developer. I work at home. My wife is a teacher. She likes music. We are busy today, but we are happy.
-
-→ Xin chào, tôi là David. Tôi là lập trình viên. Tôi làm việc ở nhà. Vợ tôi là giáo viên. Cô ấy thích âm nhạc. Hôm nay chúng tôi bận, nhưng chúng tôi vui.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 Hãy xác định **mẫu câu**, không chỉ chọn câu đúng.

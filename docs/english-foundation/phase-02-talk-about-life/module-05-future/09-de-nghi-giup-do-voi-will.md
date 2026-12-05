@@ -61,11 +61,3 @@ p2-m5-l2-offer-extra-3 | word_order | Sắp xếp lời đề nghị giúp đỡ
 p2-m5-l2-offer-extra-4 | word_order | Sắp xếp câu đề nghị mang đồ giúp. | your books / carry / I'll / for you | I'll carry your books for you. | I'll carry diễn tả lời đề nghị giúp mang đồ.
 p2-m5-l2-offer-extra-5 | typing | Gõ câu từ các từ đã xáo: with your homework / help you / I'll | I'll help you with your homework. | I'll + help diễn tả lời đề nghị giúp đỡ.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|That bag looks heavy.`
-- `audio:en|I'll carry it for you.`
-- `audio:en|I'm thirsty.`

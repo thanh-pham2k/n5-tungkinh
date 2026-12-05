@@ -32,11 +32,3 @@ p2-m4-l1-u2-q08 | typing | Gõ câu từ các từ đã xáo: the weather / Was 
 p2-m4-l1-u2-q09 | typing | Gõ câu từ các từ đã xáo: were / Where / your parents / last night | Where were your parents last night? | Where + were + your parents + last night?
 p2-m4-l1-u2-q10 | typing | Gõ câu từ các từ đã xáo: at school / Were / the students / yesterday | Were the students at school yesterday? | Were + chủ ngữ số nhiều + địa điểm + thời gian?
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Were you tired after work?`
-- `audio:en|Where were your friends last Sunday?`
-- `audio:en|Was your mother at the hospital yesterday?`

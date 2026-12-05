@@ -26,14 +26,6 @@ Thông tin quan trọng là **hai vé**.
 
 Người nói muốn làm rõ **hôm nay**, không phải ngày khác.
 
-### Nghe
-
-`audio:en|I need a blue shirt.`
-
-`audio:en|I need two tickets.`
-
-`audio:en|The meeting is today.`
-
 ### Ngữ cảnh quyết định điểm nhấn
 
 Câu hỏi:
@@ -90,16 +82,6 @@ at eight
 
 Không cần cố tạo ra một âm mới. Chỉ cần **tránh dừng không cần thiết giữa hai từ**.
 
-### Nghe
-
-`audio:en|Pick it up.`
-
-`audio:en|Turn it off.`
-
-`audio:en|Take it.`
-
-`audio:en|I start work at eight.`
-
 ### So sánh cách đọc
 
 Tách từng từ:
@@ -147,5 +129,3 @@ m19l2q20 | single_choice | Cụm nào có thể luyện đọc liền mạch? | 
 m19l2q21 | word_order | Sắp xếp thành câu hoàn chỉnh. | at eight / I start / work | I start work at eight. | Có thể luyện nối phần at eight khi đọc.
 m19l2q22 | typing | Gõ câu từ các từ đã xáo: it off / please / turn | Please turn it off. | Khi nói, turn it off có thể được đọc liền mạch.
 ```
-
----

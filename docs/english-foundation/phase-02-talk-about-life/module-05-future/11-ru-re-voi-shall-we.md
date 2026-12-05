@@ -61,11 +61,3 @@ p2-m5-l2-shall-we-extra-3 | word_order | Sắp xếp lời rủ đi mua sắm. |
 p2-m5-l2-shall-we-extra-4 | word_order | Sắp xếp lời rủ đi ăn trưa. | at noon / Shall / meet / we | Shall we meet at noon? | Shall we + meet dùng để gợi ý gặp nhau.
 p2-m5-l2-shall-we-extra-5 | typing | Gõ câu từ các từ đã xáo: together / study English / Shall / we | Shall we study English together? | Shall we dùng để rủ cùng học tiếng Anh.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Shall we go for a walk?`
-- `audio:en|Shall we have lunch together?`
-- `audio:en|Shall we watch a movie tonight?`

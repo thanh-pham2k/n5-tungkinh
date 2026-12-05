@@ -20,7 +20,7 @@ Result / situation + because + reason
 
 ### Ví dụ
 
-> **I walk to work because my office is near my home.**  
+> **I walk to work because my office is near my home.**
 > Tôi đi bộ đi làm vì văn phòng gần nhà.
 
 Phân tích:
@@ -81,7 +81,7 @@ Reason / situation + so + result
 
 ### Ví dụ
 
-> **I was tired, so I went to bed early.**  
+> **I was tired, so I went to bed early.**
 > Tôi mệt nên tôi đi ngủ sớm.
 
 ```text id="m22l1e02"
@@ -199,13 +199,3 @@ m22l1q24 | single_choice | I cleaned the kitchen ___ washed the dishes. | and | 
 m22l1q25 | word_order | Sắp xếp thành câu hoàn chỉnh. | because / the station is nearby / I walk there | I walk there because the station is nearby. | Because giới thiệu lý do.
 m22l1q26 | typing | Gõ câu từ các từ đã xáo: the station is nearby / so / I walk there | The station is nearby, so I walk there. | So giới thiệu kết quả của việc ga ở gần.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I walk to work because my office is near my home.`
-- `audio:en|I study English because I need it for work.`
-- `audio:en|She takes the bus because she doesn't have a car.`

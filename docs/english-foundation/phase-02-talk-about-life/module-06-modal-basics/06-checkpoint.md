@@ -106,43 +106,6 @@ p2-cp-m6-typing-5 | typing | Gõ câu từ các từ đã xáo: me / Can / help 
 
 ---
 
-## 3. Nghe trong ngữ cảnh
-
-Nghe trước khi xem transcript.
-
-`audio:en|Anna: You look tired, Ben. You should take a break. Ben: I know, but I have to finish this report today. Anna: Do you have to stay late? Ben: Maybe. I might stay until seven. Anna: Well, you shouldn't work too late. Ben: You're right. Could you help me with this table? Anna: Sure. But we mustn't change these numbers. They came from the manager. Ben: Okay. Thanks for your help.`
-
-```quiz-deck
-p2-cp-m6-listen-1 | single_choice | Anna khuyên Ben làm gì? | Go home immediately | Take a break | Call the manager | Work faster | 2 | Anna nói You should take a break.
-p2-cp-m6-listen-2 | single_choice | Ben phải hoàn thành việc gì hôm nay? | A presentation | A report | A meeting | A phone call | 2 | Ben nói I have to finish this report today.
-p2-cp-m6-listen-3 | single_choice | Ben có chắc chắn sẽ ở lại đến 7 giờ không? | Có | Không | Anh ấy chắc chắn về lúc 8 giờ | Đoạn hội thoại không đề cập | 2 | Ben dùng might nên đây chỉ là khả năng.
-p2-cp-m6-listen-4 | single_choice | Ben dùng Could you...? để làm gì? | Xin phép về nhà | Nhờ Anna giúp | Đưa lời khuyên | Cấm Anna làm việc | 2 | Could you help me...? là lời nhờ giúp đỡ.
-p2-cp-m6-listen-5 | single_choice | Anna và Ben không được làm gì? | Finish the report | Stay until seven | Change the numbers | Take a break | 3 | Mustn't change diễn tả việc không được phép thay đổi các con số.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Anna: You look tired, Ben. You should take a break.
-
-Ben: I know, but I have to finish this report today.
-
-Anna: Do you have to stay late?
-
-Ben: Maybe. I might stay until seven.
-
-Anna: Well, you shouldn't work too late.
-
-Ben: You're right. Could you help me with this table?
-
-Anna: Sure. But we mustn't change these numbers. They came from the manager.
-
-Ben: Okay. Thanks for your help.
-
-</details>
-
----
-
 ## 4. Ôn tập tổng hợp Modal Basics
 
 ### Chọn cấu trúc từ ý nghĩa
@@ -195,47 +158,6 @@ Bạn cần phân biệt được:
 - Future → kế hoạch hoặc tương lai.
 - Preference → sở thích.
 - Ability → khả năng.
-
----
-
-### Nghe và đọc
-
-Nghe **trước khi mở transcript**.
-
-`audio:en|Hi, I'm Mai. I usually work from home, but today I'm working at the office. Last weekend, I visited my family. We cooked dinner together and watched a movie. Next weekend, I'm going to visit them again. I enjoy cooking with my family, but I can't cook very well. My mother says I should practice more.`
-
-Sau khi nghe, trả lời:
-
-- Mai thường làm việc ở đâu?
-- Hôm nay cô ấy đang làm việc ở đâu?
-- Cuối tuần trước cô ấy đã làm gì?
-- Cuối tuần tới cô ấy dự định làm gì?
-- Mai thích hoạt động nào?
-- Mẹ cô ấy khuyên cô ấy làm gì?
-
-```quiz-deck
-p2-cp-m6-phase2-read-1 | single_choice | Mai thường làm việc ở đâu? | At a restaurant | From home | At school | At a hotel | 2 | Mai nói I usually work from home.
-p2-cp-m6-phase2-read-2 | single_choice | Hôm nay Mai đang làm việc ở đâu? | At home | At the office | At a cafe | At her family's house | 2 | Mai nói today I'm working at the office.
-p2-cp-m6-phase2-read-3 | single_choice | Cuối tuần trước Mai đã làm gì? | She visited her family. | She is visiting her family. | She will work at home. | She has to travel. | 1 | Last weekend là dấu hiệu quá khứ và Mai nói she visited her family.
-p2-cp-m6-phase2-read-4 | single_choice | Kế hoạch cuối tuần tới của Mai là gì? | Work at the office | Buy a house | Visit her family again | Stay at a hotel | 3 | Mai nói I'm going to visit them again.
-p2-cp-m6-phase2-read-5 | single_choice | Mai thích hoạt động nào? | Driving | Cooking with her family | Working late | Running | 2 | Mai nói I enjoy cooking with my family.
-p2-cp-m6-phase2-read-6 | single_choice | Mẹ Mai đưa ra lời khuyên nào? | She should stop cooking. | She should practice more. | She mustn't cook. | She doesn't have to practice. | 2 | Her mother says she should practice more.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Hi, I'm Mai. I usually work from home, but today I'm working at the office.
-
-Last weekend, I visited my family. We cooked dinner together and watched a movie.
-
-Next weekend, I'm going to visit them again.
-
-I enjoy cooking with my family, but I can't cook very well.
-
-My mother says I should practice more.
-
-</details>
 
 ---
 
@@ -420,28 +342,6 @@ Nhìn tình huống và phân biệt được:
 Bạn đạt mục tiêu khi có thể tự nói ngắn **3–5 câu về một chủ đề quen thuộc** như công việc, học tập, cuối tuần, gia đình hoặc sở thích; đồng thời sử dụng đúng thời gian và modal verb cơ bản mà không cần nhìn công thức.
 
 ## Thực hành tổng hợp Phase 2
-
-### Nghe, rồi đọc
-
-Nghe trước khi mở đoạn văn, ghi lại những thông tin bạn nhận ra. Sau đó mở đoạn văn để đọc và đối chiếu.
-
-`audio:en|Hi, I'm Mai. I usually work from home. Today I'm working at the office. Last weekend I visited my family. Next weekend I'm going to visit them again. I enjoy cooking with them, but I can't cook very well.`
-
-<details>
-<summary>Mở đoạn văn</summary>
-
-> Hi, I'm Mai. I usually work from home. Today I'm working at the office. Last weekend I visited my family. Next weekend I'm going to visit them again. I enjoy cooking with them, but I can't cook very well.
-
-</details>
-
-Sau khi nghe hoặc đọc, tự trả lời: Mai thường làm việc ở đâu? Cuối tuần trước cô ấy làm gì? Cuối tuần tới cô ấy dự định làm gì? Cô ấy thích hoạt động nào?
-
-<details>
-<summary>Tự đối chiếu</summary>
-
-Mai thường làm việc ở nhà; cuối tuần trước cô thăm gia đình; cuối tuần tới cô dự định thăm họ lần nữa; cô thích nấu ăn cùng họ.
-
-</details>
 
 ### Nói và viết
 

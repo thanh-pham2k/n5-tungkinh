@@ -141,13 +141,3 @@ m2-l2-obj-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | every
 m2-l2-obj-typing-01 | typing | Gõ câu từ các từ đã xáo: him / calls / The teacher | The teacher calls him. | Him là đại từ tân ngữ.
 m2-l2-obj-typing-02 | typing | Gõ câu từ các từ đã xáo: every day / helps / us / She | She helps us every day. | Us là dạng tân ngữ của We.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I know Tom.`
-- `audio:en|I know him.`
-- `audio:en|The teacher calls Lan.`

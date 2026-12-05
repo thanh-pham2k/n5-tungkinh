@@ -205,13 +205,3 @@ m22l1q57 | typing | Gõ câu từ các từ đã xáo: and / I eat breakfast / d
 m22l1q58 | typing | Gõ câu từ các từ đã xáo: because / she takes the train / it is faster | She takes the train because it is faster. | Phần sau because giải thích lý do.
 m22l1q59 | typing | Gõ câu từ các từ đã xáo: so / we stayed home / it was raining | It was raining, so we stayed home. | Trời mưa là nguyên nhân và ở nhà là kết quả.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Mia wants to be healthier, so she changed her habits.`
-- `audio:en|I walk every morning because I want to stay healthy.`
-- `audio:en|My office is far away, so I take the bus.`

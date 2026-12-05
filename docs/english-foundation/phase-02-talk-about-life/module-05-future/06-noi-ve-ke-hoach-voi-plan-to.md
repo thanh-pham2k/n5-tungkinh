@@ -70,11 +70,3 @@ p2-m5-l2-plan-extra-2 | single_choice | Chọn câu nhấn mạnh một kế ho�
 p2-m5-l2-plan-extra-3 | word_order | Sắp xếp câu nói về kế hoạch học tập. | plans to / improve / his English / He | He plans to improve his English. | He là chủ ngữ số ít nên dùng plans to.
 p2-m5-l2-plan-extra-4 | typing | Gõ câu từ các từ đã xáo: a new job / plan to / find / They | They plan to find a new job. | Plan to + find diễn tả kế hoạch tìm công việc mới.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I plan to visit my friends next week.`
-- `audio:en|We plan to move next year.`
-- `audio:en|She plans to study abroad.`

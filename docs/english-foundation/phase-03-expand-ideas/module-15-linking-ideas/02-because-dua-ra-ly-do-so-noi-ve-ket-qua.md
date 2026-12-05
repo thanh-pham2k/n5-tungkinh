@@ -53,7 +53,7 @@ Trong hội thoại, câu trả lời ngắn bắt đầu bằng `Because...` r�
 
 Không dùng `because` khi phần sau là **kết quả**.
 
-❌ `It was raining because I stayed home.`  
+❌ `It was raining because I stayed home.`
 Câu này có nghĩa: Trời mưa vì tôi ở nhà.
 
 Nếu ý muốn nói **tôi ở nhà vì trời mưa**:
@@ -130,7 +130,6 @@ I stayed home
 because
 it was raining.
 
-
 so
 LÝ DO → KẾT QUẢ
 
@@ -168,13 +167,3 @@ link-20 | single_choice | Câu nào có nghĩa gần với I stayed home because
 link-21 | word_order | Sắp xếp thành câu đúng. | so I took a taxi / The bus was late | The bus was late, so I took a taxi. | So giới thiệu kết quả của việc xe buýt đến muộn.
 link-22 | typing | Gõ câu từ các từ đã xáo: so I went to bed early / I was tired | I was tired, so I went to bed early. | So nối lý do với kết quả.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I am studying English because I need it for work.`
-- `audio:en|She is happy because she has a new job.`
-- `audio:en|I walk to work because my office is near my house.`

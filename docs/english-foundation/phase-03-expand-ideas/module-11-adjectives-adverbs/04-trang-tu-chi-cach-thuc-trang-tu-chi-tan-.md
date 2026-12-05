@@ -48,12 +48,12 @@ Khi động từ có tân ngữ:
 
 ### Lỗi thường gặp
 
-❌ `She speaks slow.`  
+❌ `She speaks slow.`
 ✅ `She speaks slowly.`
 
 `Slow` là tính từ. Khi mô tả cách cô ấy **nói**, dùng trạng từ `slowly`.
 
-❌ `He answered clearly the question.`  
+❌ `He answered clearly the question.`
 ✅ `He answered the question clearly.`
 
 Ở mức Foundation, hãy ưu tiên đặt trạng từ chỉ cách thức **sau tân ngữ**.
@@ -112,12 +112,12 @@ Trạng từ tần suất thường đứng **trước động từ chính**.
 
 ### Lỗi thường gặp
 
-❌ `I go usually to work by bus.`  
+❌ `I go usually to work by bus.`
 ✅ `I usually go to work by bus.`
 
 Ở cấu trúc cơ bản, đặt `usually` trước động từ chính `go`.
 
-❌ `She doesn't never cook.`  
+❌ `She doesn't never cook.`
 ✅ `She never cooks.`
 
 `Never` đã mang nghĩa phủ định, nên không dùng thêm `doesn't` trong cấu trúc này.
@@ -134,13 +134,3 @@ adv-14 | word_order | Sắp xếp thành câu đúng. | calls her parents / She 
 adv-15 | typing | Gõ câu từ các từ đã xáo: sometimes / eat out / They | They sometimes eat out. | Sometimes có thể đứng trước động từ chính eat.
 adv-16 | typing | Gõ câu từ các từ đã xáo: never / I / skip breakfast | I never skip breakfast. | Never đứng trước động từ chính skip.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She speaks slowly.`
-- `audio:en|He works carefully.`
-- `audio:en|Please speak clearly.`

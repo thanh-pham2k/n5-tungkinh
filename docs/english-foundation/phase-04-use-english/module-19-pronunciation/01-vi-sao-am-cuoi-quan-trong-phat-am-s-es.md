@@ -33,14 +33,6 @@ Nếu bỏ âm cuối, người nghe có thể khó nhận ra số nhiều, dạ
 
 Khi luyện nói, đừng cố làm âm cuối thật mạnh. Mục tiêu là **phát âm đủ và rõ**.
 
-### Nghe thử
-
-`audio:en|I have two books.`
-
-`audio:en|She works at home.`
-
-`audio:en|We played tennis yesterday.`
-
 ### Lỗi thường gặp
 
 **Bỏ âm cuối:**
@@ -101,18 +93,6 @@ Ví dụ:
 | books | book + s | `/s/` |
 | laughs | laugh + s | `/s/` |
 
-### Nghe
-
-`audio:en|cups`
-
-`audio:en|cats`
-
-`audio:en|books`
-
-`audio:en|She works at home.`
-
-Chú ý `works`: âm cuối của `work` là `/k/`, nên **-s → /s/**.
-
 ### Ví dụ đời sống
 
 - `I have three cups.` → Tôi có ba cái cốc.
@@ -144,18 +124,6 @@ Ví dụ:
 | rooms | room + s | `/z/` |
 | plays | play + s | `/z/` |
 | lives | live + s | `/z/` |
-
-### Nghe
-
-`audio:en|bags`
-
-`audio:en|phones`
-
-`audio:en|rooms`
-
-`audio:en|She lives near my office.`
-
-Trong `lives`, âm cuối của `live` là hữu thanh, nên **-s → /z/**.
 
 ### Ví dụ đời sống
 
@@ -190,18 +158,6 @@ Ví dụ:
 | watches | `/ɪz/` |
 | changes | `/ɪz/` |
 
-### Nghe
-
-`audio:en|buses`
-
-`audio:en|dishes`
-
-`audio:en|watches`
-
-`audio:en|He watches TV after dinner.`
-
-Chú ý `watch → watches`: từ mới có thêm một âm tiết ở cuối.
-
 ### Ví dụ đời sống
 
 - `She takes two buses to work.` → Cô ấy đi hai chuyến xe buýt để đến chỗ làm.
@@ -223,5 +179,3 @@ m19l1q18 | single_choice | Từ nào có thêm một âm tiết khi thêm đuôi
 m19l1q19 | word_order | Sắp xếp thành câu hoàn chỉnh. | after dinner / he / washes the dishes | He washes the dishes after dinner. | Washes và dishes đều cần giữ rõ phần cuối khi nói.
 m19l1q20 | typing | Gõ câu từ các từ đã xáo: at night / TV / my father / watches | My father watches TV at night. | Watches có đuôi -es đọc là /ɪz/.
 ```
-
----

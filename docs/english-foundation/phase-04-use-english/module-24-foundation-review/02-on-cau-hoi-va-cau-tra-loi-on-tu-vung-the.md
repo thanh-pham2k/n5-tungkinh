@@ -199,13 +199,3 @@ m24l1q20 | single_choice | Cụm nào phù hợp khi đến khách sạn? | chec
 m24l1q21 | word_order | Sắp xếp thành câu hoàn chỉnh. | at ten / have a meeting / I | I have a meeting at ten. | Have a meeting được dùng như một chunk.
 m24l1q22 | typing | Gõ câu từ các từ đã xáo: after lunch / take a break / I usually | I usually take a break after lunch. | Take a break là chunk tự nhiên.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|Do you work from home?`
-- `audio:en|Yes, I do.`
-- `audio:en|Are you busy today?`

@@ -116,14 +116,14 @@ yet
 
 ### Lỗi thường gặp
 
-❌ `Have ever you tried sushi?`  
+❌ `Have ever you tried sushi?`
 ✅ `Have you ever tried sushi?`
 
-❌ `I haven't never been there.`  
+❌ `I haven't never been there.`
 ✅ `I have never been there.`
 
-❌ `I haven't yet eaten.`  
-Ở Foundation, ưu tiên:  
+❌ `I haven't yet eaten.`
+Ở Foundation, ưu tiên:
 ✅ `I haven't eaten yet.`
 
 ### Kiểm tra nhanh
@@ -160,7 +160,7 @@ PAST                         NOW
 
 Ví dụ:
 
-`I have lived here for five years.`  
+`I have lived here for five years.`
 → Tôi đã sống ở đây được năm năm.
 
 ### `since` — từ khi nào?
@@ -173,7 +173,7 @@ Ví dụ:
 
 Ví dụ:
 
-`I have lived here since 2023.`  
+`I have lived here since 2023.`
 → Tôi đã sống ở đây từ năm 2023.
 
 ### Cách nhớ
@@ -182,7 +182,6 @@ Ví dụ:
 for
 → khoảng thời gian
 → for three years
-
 
 since
 → mốc bắt đầu
@@ -231,13 +230,13 @@ Dùng khi:
 
 Ví dụ:
 
-`I have been to Japan.`  
+`I have been to Japan.`
 → Tôi đã từng đến Nhật.
 
-`I have lost my key.`  
+`I have lost my key.`
 → Tôi đã làm mất chìa khóa và hiện không có nó.
 
-`I have worked here for three years.`  
+`I have worked here for three years.`
 → Tôi bắt đầu ba năm trước và hiện vẫn làm ở đây.
 
 ### Past Simple
@@ -273,7 +272,6 @@ I have been to Japan.
 → trải nghiệm
 → không nói khi nào
 
-
 I went to Japan last year.
 → thời điểm quá khứ rõ ràng
 ```
@@ -281,7 +279,6 @@ I went to Japan last year.
 ```text
 I have worked here for three years.
 → hiện vẫn làm ở đây
-
 
 I worked there for three years.
 → công việc đó đã kết thúc
@@ -330,16 +327,16 @@ hỏi chi tiết quá khứ
 
 Ví dụ:
 
-A: `Have you ever been to Thailand?`  
-B: `Yes, I have.`  
-A: `When did you go?`  
+A: `Have you ever been to Thailand?`
+B: `Yes, I have.`
+A: `When did you go?`
 B: `I went there last year.`
 
 Hoặc:
 
-A: `Have you ever tried sushi?`  
-B: `Yes, I have.`  
-A: `Where did you try it?`  
+A: `Have you ever tried sushi?`
+B: `Yes, I have.`
+A: `Where did you try it?`
 B: `I tried it at a Japanese restaurant last month.`
 
 ### Kiểm tra nhanh
@@ -351,30 +348,6 @@ ppcheck-27 | single_choice | A hỏi Have you ever tried sushi? B trả lời Ye
 ppcheck-28 | word_order | Sắp xếp thành câu hỏi đúng. | ever / Have you / traveled alone | Have you ever traveled alone? | Ever dùng để hỏi trải nghiệm từ trước đến nay.
 ppcheck-29 | typing | Gõ câu từ các từ đã xáo: last year / went there / I | I went there last year. | Last year là thời gian quá khứ cụ thể nên dùng Past Simple.
 ```
-
----
-
-## 6. Nghe trong ngữ cảnh
-
-Nghe Mia nói chuyện với Daniel về công việc và du lịch.
-
-`audio:en|Mia has worked at her current company for four years. She started there in 2022. She has already worked with many international customers, but she has never worked abroad. Last year, she traveled to Singapore for a business meeting. It was her first trip there. Daniel has worked with Mia since 2024. He has never been to Singapore, but he has visited Thailand twice. He went there last year and again three months ago. Mia and Daniel haven't traveled together yet.`
-
-```quiz-deck
-ppcheck-30 | single_choice | Mia đã làm ở công ty hiện tại bao lâu? | Since last year | For four years | Three months | For one year | 2 | Mia has worked at her current company for four years.
-ppcheck-31 | single_choice | Mia bắt đầu làm ở đó khi nào? | In 2022 | For four years | Since 2024 | Three months ago | 1 | Mia started there in 2022.
-ppcheck-32 | single_choice | Mia đã từng làm việc ở nước ngoài chưa? | Yes, many times. | Yes, once. | No, never. | Không được đề cập. | 3 | Mia has never worked abroad.
-ppcheck-33 | single_choice | Mia đến Singapore khi nào? | Since 2022 | Last year | For four years | Yet | 2 | Last year là thời điểm chuyến đi xảy ra.
-ppcheck-34 | single_choice | Daniel đã từng đến Singapore chưa? | Yes. | No, never. | Yes, twice. | Không được đề cập. | 2 | Daniel has never been to Singapore.
-ppcheck-35 | single_choice | Mia và Daniel đã từng đi du lịch cùng nhau chưa? | Yes, already. | No, not yet. | Yes, last year. | They travel every year. | 2 | They haven't traveled together yet.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-Mia has worked at her current company for four years. She started there in 2022. She has already worked with many international customers, but she has never worked abroad. Last year, she traveled to Singapore for a business meeting. It was her first trip there. Daniel has worked with Mia since 2024. He has never been to Singapore, but he has visited Thailand twice. He went there last year and again three months ago. Mia and Daniel haven't traveled together yet.
-
-</details>
 
 ---
 
@@ -411,12 +384,12 @@ Có thể dùng:
 
 ### Ví dụ
 
-> I have studied English for several years.  
-> I started learning English at school.  
-> I have never studied abroad.  
-> I have tried food from many countries.  
-> I have already finished my main work today.  
-> I haven't eaten dinner yet.  
+> I have studied English for several years.
+> I started learning English at school.
+> I have never studied abroad.
+> I have tried food from many countries.
+> I have already finished my main work today.
+> I haven't eaten dinner yet.
 > I have lived in this city for four years.
 
 ### Tự đối chiếu phần nói
@@ -562,7 +535,6 @@ PRESENT PERFECT
     ├── for + khoảng thời gian
     └── since + mốc bắt đầu
 
-
 PAST SIMPLE
 │
 ├── việc đã kết thúc
@@ -597,20 +569,17 @@ ever
 never
 → chưa bao giờ
 
-
 already
 → đã... rồi
 
 yet
 → chưa / ... chưa?
 
-
 for
 → bao lâu?
 
 since
 → từ khi nào?
-
 
 Have you ever...?
 → hỏi trải nghiệm

@@ -8,6 +8,7 @@ import { publishCompactFoundation } from './foundation-compact-publish.mjs';
 import { loadEviuCatalog } from './eviu-catalog.mjs';
 import { loadFrenchCatalog } from './french-catalog.mjs';
 import { loadFrenchTaxiCatalog } from './french-taxi-catalog.mjs';
+import { loadPhonologyCatalog } from './phonology-catalog.mjs';
 import { loadReadingPracticeCatalog } from './reading-practice-catalog.mjs';
 import { publishFoundation } from './foundation-publish.mjs';
 await mkdir('.migration-artifacts', { recursive: true });
@@ -33,8 +34,10 @@ const catalog = {
   'english-foundation': [...(await loadFoundationCatalog()), ...(await loadPhase2Catalog())],
   french: await loadFrenchCatalog(),
   'french-taxi': await loadFrenchTaxiCatalog(),
+  phonology: await loadPhonologyCatalog(),
   'reading-practice': await loadReadingPracticeCatalog(),
   'visual-samples': JSON.parse(await readFile('database/seed/visual-samples.json', 'utf8')),
+  'tab-config': JSON.parse(await readFile('database/seed/tab-config.json', 'utf8')),
 };
 const isLocalPreview = process.env.KOTOBA_LOCAL_PREVIEW === '1';
 await db.batch(

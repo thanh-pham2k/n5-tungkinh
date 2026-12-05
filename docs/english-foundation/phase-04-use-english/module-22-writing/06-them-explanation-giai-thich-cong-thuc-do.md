@@ -201,13 +201,3 @@ m22l2q21 | single_choice | Trong đoạn Learning English, tại sao người vi
 m22l2q22 | single_choice | Vocabulary, reading và speaking có vai trò gì? | Main idea | Examples of study activities | Reasons to stop studying | Unrelated details | 2 | Đây là các ví dụ cụ thể về hoạt động học.
 m22l2q23 | word_order | Sắp xếp thành câu phù hợp làm main idea. | every day / I study English | I study English every day. | Đây là câu chính để phát triển bằng lý do và ví dụ.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|I like working from home.`
-- `audio:en|It saves me time.`
-- `audio:en|I don't need to travel to the office every morning.`

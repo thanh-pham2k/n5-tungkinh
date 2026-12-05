@@ -74,13 +74,3 @@ p1-m04-neg-order-03 | word_order | Sắp xếp thành câu hoàn chỉnh. | on S
 p1-m04-neg-typing-01 | typing | Gõ câu từ các từ đã xáo: meat / eat / don't / We | We don't eat meat. | We dùng don't + động từ nguyên mẫu eat.
 p1-m04-neg-typing-02 | typing | Gõ câu từ các từ đã xáo: coffee / doesn't / Lan / drink | Lan doesn't drink coffee. | Lan tương đương she nên dùng doesn't.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|She doesn't work here.`
-- `audio:en|They don't drink coffee.`
-- `audio:en|Tom doesn't work on Sundays.`

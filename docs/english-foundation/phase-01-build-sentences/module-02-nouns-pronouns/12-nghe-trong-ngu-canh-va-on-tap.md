@@ -6,29 +6,6 @@ Nắm vững và vận dụng **nghe trong ngữ cảnh và ôn tập** trong c�
 
 ---
 
-## Nghe trong ngữ cảnh
-
-`audio:en|My name is Anna. I work with Tom. He is a developer. I see him every day. Lisa works with us too. She is very friendly. Tom and I often help her. We are a good team.`
-
-```quiz-deck
-m2-l2-listen-mcq-01 | single_choice | Anna làm việc với ai? | Lisa | Tom | Her teacher | Her brother | 2 | Anna nói “I work with Tom.”
-m2-l2-listen-mcq-02 | single_choice | Tom được thay bằng đại từ chủ ngữ nào? | She | It | He | They | 3 | Tom là nam giới số ít nên dùng He.
-m2-l2-listen-mcq-03 | single_choice | Trong “I see him every day.”, him thay cho ai? | Anna | Lisa | Tom | Anna và Lisa | 3 | Him thay cho Tom.
-m2-l2-listen-mcq-04 | single_choice | Trong “Lisa works with us too.”, us là loại đại từ nào? | Đại từ chủ ngữ | Đại từ tân ngữ | Danh từ | Tính từ | 2 | Us là đại từ tân ngữ đứng sau with.
-m2-l2-listen-mcq-05 | single_choice | Trong “We are a good team.”, We thay cho ai? | Chỉ Anna | Chỉ Tom | Tom và Anna | Chỉ Lisa | 3 | Trong ngữ cảnh này We chỉ Tom và Anna.
-```
-
-<details>
-<summary>Xem transcript</summary>
-
-My name is Anna. I work with Tom. He is a developer. I see him every day. Lisa works with us too. She is very friendly. Tom and I often help her. We are a good team.
-
-→ Tôi tên là Anna. Tôi làm việc với Tom. Anh ấy là lập trình viên. Tôi gặp anh ấy mỗi ngày. Lisa cũng làm việc với chúng tôi. Cô ấy rất thân thiện. Tom và tôi thường giúp cô ấy. Chúng tôi là một đội tốt.
-
-</details>
-
----
-
 ## Ôn tập tổng hợp
 
 ```quiz-deck

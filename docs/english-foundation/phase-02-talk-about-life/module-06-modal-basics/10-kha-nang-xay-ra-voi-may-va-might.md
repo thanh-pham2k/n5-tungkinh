@@ -67,11 +67,3 @@ p2-m6-l2-poss-extra-1 | single_choice | Bạn không chắc bạn mình có tham
 p2-m6-l2-poss-extra-2 | word_order | Sắp xếp câu dự đoán chưa chắc chắn. | tomorrow / may / arrive / The package | The package may arrive tomorrow. | May + arrive diễn tả khả năng gói hàng sẽ đến.
 p2-m6-l2-poss-extra-3 | typing | Gõ câu từ các từ đã xáo: be / might / at school / They | They might be at school. | Sau might dùng V1 be.
 ```
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|It might rain this afternoon.`
-- `audio:en|She may be at the library.`
-- `audio:en|Tom might come tonight.`

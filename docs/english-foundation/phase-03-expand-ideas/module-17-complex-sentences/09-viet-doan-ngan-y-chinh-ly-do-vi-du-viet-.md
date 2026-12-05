@@ -142,12 +142,3 @@ relative-45 | single_choice | Câu nào không phù hợp với đoạn văn v�
 relative-46 | word_order | Sắp xếp thành câu đúng. | that is easy to carry / I have a laptop | I have a laptop that is easy to carry. | That bổ sung thông tin liên quan đến laptop.
 relative-47 | typing | Gõ câu từ các phần đã xáo: because I work online / My laptop is important | My laptop is important because I work online. | Because giải thích lý do laptop quan trọng.
 ```
-
----
-
-## Nghe và nhắc lại
-
-Nghe và đọc thành tiếng các câu mẫu sau:
-
-- `audio:en|For example,...`
-- `audio:en|My laptop is useful. I like pizza. My laptop is light. My brother lives in Canada.`
