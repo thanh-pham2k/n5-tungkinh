@@ -8,6 +8,7 @@ import { readCatalog, studyRequest } from '../services/study-library-client';
 import { formatReviewTime } from '../services/review-time';
 import { EVIU_PHASES, eviuPosition } from '../services/eviu-layout';
 import StreakBanner from './study/streak-banner';
+import { SpeakingPresentation } from './study/speaking-presentation';
 
 function normalizeCatalog(catalog) {
   if (typeof catalog === 'string') {
@@ -146,6 +147,7 @@ export default function Foundation({ eviu = false }) {
             ← Danh sách bài học
           </Button>
           <h2 className="course-reading-title">{selected.title}</h2>
+          {selected.presentation && <SpeakingPresentation presentation={selected.presentation} />}
           <MarkdownWorkspace
             key={selected.id}
             foundation={selected}
@@ -197,6 +199,7 @@ export default function Foundation({ eviu = false }) {
                   'Past Simple',
                   'Future',
                   'Modal Basics',
+                  { module: 'extra', eyebrow: 'EXTRA', name: 'Speaking Presentation' },
                 ],
               },
               {
@@ -241,13 +244,15 @@ export default function Foundation({ eviu = false }) {
               </span>
               <span className="foundation-phase-icon" aria-hidden="true" />
             </summary>
-            {names.map((name, index) => {
-              const module = index + startModule;
+            {names.map((entry, index) => {
+              const module = typeof entry === 'string' ? index + startModule : entry.module;
+              const eyebrow = typeof entry === 'string' ? `MODULE ${module}` : entry.eyebrow;
+              const name = typeof entry === 'string' ? entry : entry.name;
               return (
                 <details className="foundation-module" key={module}>
                   <summary className="foundation-module-toggle">
                     <span>
-                      <span className="eyebrow">MODULE {module}</span>
+                      <span className="eyebrow">{eyebrow}</span>
                       <span className="foundation-module-name">{name}</span>
                       {latest &&
                         (latest.phase || 1) === phase &&

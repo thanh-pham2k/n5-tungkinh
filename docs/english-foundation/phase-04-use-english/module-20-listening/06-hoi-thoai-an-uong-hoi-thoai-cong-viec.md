@@ -48,6 +48,12 @@ that's all
 
 ### Luyện tập
 
+Đọc đoạn hội thoại sau:
+
+> A: Can we meet at two?
+> B: I'm busy at two. Is three okay?
+> A: Yes, three is fine.
+
 ```quiz-deck
 m20l2q17 | single_choice | Chunk nào phù hợp khi gọi món lịch sự? | I'd like... | I work... | I start... | I'm late... | 1 | I'd like... là cách thông dụng để yêu cầu hoặc gọi món lịch sự.
 m20l2q18 | single_choice | That's all thường mang nghĩa gì trong tình huống gọi món? | Tôi muốn đổi món | Tôi không hiểu | Chỉ vậy thôi | Món này quá đắt | 3 | That's all cho biết người nói không gọi thêm.
@@ -102,17 +108,14 @@ Chúng thường giúp bạn nhận ra kế hoạch đang thay đổi.
 
 ### Luyện tập
 
+Đọc đoạn hội thoại sau:
+
+> A: Can we meet at two?
+> B: I'm busy at two. Is three okay?
+> A: Yes, three is fine.
+
 ```quiz-deck
 m20l2q25 | single_choice | Thời gian được đề xuất đầu tiên là gì? | One | Two | Three | Four | 2 | A đề xuất at two.
 m20l2q26 | single_choice | Tại sao 2 giờ không phù hợp? | B is busy. | A is busy. | The office is closed. | The meeting is canceled. | 1 | B nói I'm busy at two.
 m20l2q27 | single_choice | Hai người cuối cùng gặp lúc mấy giờ? | One | Two | Three | Four | 3 | A đồng ý với three.
 ```
-
-<details>
-<summary>Xem transcript</summary>
-
-A: Can we meet at two?
-B: I'm busy at two. Is three okay?
-A: Yes, three is fine.
-
-</details>

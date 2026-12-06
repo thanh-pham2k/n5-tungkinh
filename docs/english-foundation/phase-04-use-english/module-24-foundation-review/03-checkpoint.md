@@ -584,21 +584,18 @@ Bài mẫu:
 
 ## Case Study — A New Routine
 
+Đọc:
+
+> **I recently changed my morning routine because I wanted to feel less tired at work. I now get up at six thirty and have breakfast at home. I leave home at seven thirty and walk to the office. The walk takes about twenty minutes, and I usually arrive before eight.**
+
 ### Kiểm tra
 
 ```quiz-deck
 m24cpq28 | single_choice | Tại sao người nói thay đổi morning routine? | To feel less tired at work | To move to another city | To buy breakfast | To find another job | 1 | Người nói muốn bớt mệt tại nơi làm việc.
-m24cpq29 | single_choice | Người nói thức dậy lúc mấy giờ? | 6:00 | 6:30 | 7:00 | 7:30 | 2 | Đoạn nghe nói get up at six thirty.
+m24cpq29 | single_choice | Người nói thức dậy lúc mấy giờ? | 6:00 | 6:30 | 7:00 | 7:30 | 2 | Đoạn văn nói get up at six thirty.
 m24cpq30 | single_choice | Người nói đi làm bằng cách nào? | By bus | By train | On foot | By car | 3 | Người nói walk to the office.
 m24cpq31 | single_choice | Việc đi bộ mất bao lâu? | Ten minutes | Fifteen minutes | Twenty minutes | Thirty minutes | 3 | The walk takes about twenty minutes.
 ```
-
-<details>
-<summary>Xem transcript</summary>
-
-I recently changed my morning routine because I wanted to feel less tired at work. I now get up at six thirty and have breakfast at home. I leave home at seven thirty and walk to the office. The walk takes about twenty minutes, and I usually arrive before eight.
-
-</details>
 
 ---
 

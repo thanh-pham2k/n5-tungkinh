@@ -7,7 +7,7 @@
   margin-top: var(--space-8);
 }
 .foundation-phase {
-  margin-top: var(--space-6);
+  margin-top: var(--space-4);
 }
 .foundation-phase-toggle,
 .foundation-module-toggle {
@@ -16,7 +16,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-4);
+  padding: var(--space-3) var(--space-4);
   border: var(--border);
   border-radius: var(--radius);
   background: var(--paper);
@@ -49,17 +49,22 @@
   transform: rotate(225deg) translate(-2px, -1px);
 }
 .foundation-module {
-  margin-top: var(--space-6);
+  margin-top: var(--space-3);
+  margin-left: var(--space-4);
+}
+.foundation-module-toggle {
+  padding: 10px 14px;
+  font-size: 1rem;
 }
 .foundation-module-toggle .eyebrow,
 .foundation-module-name {
   display: block;
 }
 .foundation-module-name {
-  margin-top: var(--space-2);
+  margin-top: 2px;
 }
 .foundation-module-content {
-  padding: var(--space-4) 0 0;
+  padding: var(--space-3) 0 0;
 }
 .foundation-latest {
   display: flex;
@@ -91,18 +96,18 @@
     var(--shadow);
 }
 .foundation-lesson.is-latest {
-  padding-left: calc(var(--space-4) + 6px);
+  padding-left: 20px;
 }
 .foundation-lesson {
   width: 100%;
-  min-height: 64px;
+  min-height: var(--tap-size);
   display: flex;
   align-items: center;
   justify-content: space-between;
   text-align: left;
   text-decoration: none;
   color: inherit;
-  padding: var(--space-4);
+  padding: 10px 14px;
   border: var(--border);
   border-radius: var(--radius);
   background: #fff5e1;
@@ -152,7 +157,7 @@
   margin-left: var(--space-3);
 }
 .foundation-lesson + .foundation-lesson {
-  margin-top: var(--space-3);
+  margin-top: var(--space-2);
 }
 .foundation-page > dialog {
   width: min(960px, calc(100vw - 24px));
@@ -335,4 +340,12 @@
   font-size: var(--text-sm);
   font-weight: 600;
   color: var(--muted);
+}
+.foundation-page .speaking-presentation {
+  background: var(--paper);
+  border: var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow);
+  margin-bottom: var(--space-5);
 }

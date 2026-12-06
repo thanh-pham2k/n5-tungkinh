@@ -49,52 +49,39 @@ Không chọn một đáp án chỉ vì bạn nghe thấy từ hoặc con số �
 
 Trong hội thoại thực tế, thông tin đầu tiên chưa chắc là đáp án cuối cùng.
 
-Hãy nghe cả đoạn.
+Hãy đọc cả đoạn.
 
-### Audio 1
+### Đoạn 1
 
-### Audio 2
+> A: Can we meet at two?
+> B: Sorry, I'm busy at two. How about three thirty?
+> A: Three thirty is fine.
 
-### Audio 3
+### Đoạn 2
+
+> A: Are you taking the eight o'clock train?
+> B: No. That train is full. I'm taking the nine fifteen train instead.
+
+### Đoạn 3
+
+> A: Do you want the blue jacket?
+> B: I like it, but it's too expensive. I'll take the black one.
 
 ```quiz-deck
-m20cpq13 | single_choice | Trong Audio 1, thời gian được đề xuất đầu tiên là gì? | 1:00 | 2:00 | 3:00 | 3:30 | 2 | A đề xuất gặp lúc two.
+m20cpq13 | single_choice | Trong Đoạn 1, thời gian được đề xuất đầu tiên là gì? | 1:00 | 2:00 | 3:00 | 3:30 | 2 | A đề xuất gặp lúc two.
 m20cpq14 | single_choice | Cuối cùng họ sẽ gặp lúc mấy giờ? | 2:00 | 2:30 | 3:00 | 3:30 | 4 | B đề xuất three thirty và A đồng ý.
 m20cpq15 | single_choice | Tại sao 2 giờ không phù hợp? | A is busy. | B is busy. | The office is closed. | The meeting is canceled. | 2 | B nói I'm busy at two.
-m20cpq16 | single_choice | Trong Audio 2, B thực sự sẽ đi chuyến nào? | 8:00 | 8:15 | 9:00 | 9:15 | 4 | B nói I'm taking the nine fifteen train instead.
+m20cpq16 | single_choice | Trong Đoạn 2, B thực sự sẽ đi chuyến nào? | 8:00 | 8:15 | 9:00 | 9:15 | 4 | B nói I'm taking the nine fifteen train instead.
 m20cpq17 | single_choice | Tại sao B đổi chuyến tàu? | It is too slow. | It is too expensive. | The first train is full. | The station is closed. | 3 | B nói That train is full.
-m20cpq18 | single_choice | Trong Audio 3, người mua cuối cùng chọn màu gì? | Blue | Black | White | Green | 2 | Người mua thích màu xanh nhưng cuối cùng chọn chiếc màu đen.
+m20cpq18 | single_choice | Trong Đoạn 3, người mua cuối cùng chọn màu gì? | Blue | Black | White | Green | 2 | Người mua thích màu xanh nhưng cuối cùng chọn chiếc màu đen.
 m20cpq19 | single_choice | Tại sao người mua không chọn áo xanh? | It is too small. | It is too big. | It is too expensive. | It is the wrong color. | 3 | Người nói nói it's too expensive.
 ```
-
-<details>
-<summary>Xem transcript</summary>
-
-Audio 1:
-
-A: Can we meet at two?
-B: Sorry, I'm busy at two. How about three thirty?
-A: Three thirty is fine.
-
-Audio 2:
-
-A: Are you taking the eight o'clock train?
-B: No. That train is full. I'm taking the nine fifteen train instead.
-
-Audio 3:
-
-A: Do you want the blue jacket?
-B: I like it, but it's too expensive. I'll take the black one.
-
-</details>
 
 ---
 
 ## 8. Shadowing ngắn
 
 Sau khi đã hiểu nội dung, chọn câu ngắn để shadow.
-
-### Audio
 
 ### Chia theo chunks
 
@@ -130,21 +117,32 @@ Khi tự đối chiếu, kiểm tra:
 
 ## Ôn tập tổng hợp
 
-### Audio 1
+### Đoạn 1
 
-### Audio 2
+> A: I'd like two coffees, please.
+> B: Small or large?
+> A: One small and one large, please.
 
-### Audio 3
+### Đoạn 2
+
+> A: Can we meet at four?
+> B: I'm working until four thirty. How about five?
+> A: Five works for me.
+
+### Đoạn 3
+
+> A: Are you taking the bus to the airport?
+> B: I was going to, but the bus is too slow. I'm taking the train instead. It leaves at seven twenty.
 
 ```quiz-deck
-m20cpq39 | single_choice | Trong Audio 1, khách gọi bao nhiêu ly cà phê? | One | Two | Three | Four | 2 | Khách nói two coffees.
+m20cpq39 | single_choice | Trong Đoạn 1, khách gọi bao nhiêu ly cà phê? | One | Two | Three | Four | 2 | Khách nói two coffees.
 m20cpq40 | single_choice | Khách chọn size nào? | Two small | Two large | One small and one large | One medium and one large | 3 | Khách nói one small and one large.
-m20cpq41 | single_choice | Trong Audio 2, thời gian được đề xuất đầu tiên là gì? | 4:00 | 4:30 | 5:00 | 5:30 | 1 | A đề xuất gặp lúc four.
+m20cpq41 | single_choice | Trong Đoạn 2, thời gian được đề xuất đầu tiên là gì? | 4:00 | 4:30 | 5:00 | 5:30 | 1 | A đề xuất gặp lúc four.
 m20cpq42 | single_choice | Tại sao 4 giờ không phù hợp? | B has a meeting. | B is working until 4:30. | A is busy. | The office is closed. | 2 | B nói I'm working until four thirty.
 m20cpq43 | single_choice | Hai người cuối cùng sẽ gặp lúc mấy giờ? | 4:00 | 4:30 | 5:00 | 5:30 | 3 | B đề xuất five và A đồng ý.
-m20cpq44 | single_choice | Trong Audio 3, phương tiện ban đầu là gì? | Train | Taxi | Bus | Car | 3 | B ban đầu định đi bus.
+m20cpq44 | single_choice | Trong Đoạn 3, phương tiện ban đầu là gì? | Train | Taxi | Bus | Car | 3 | B ban đầu định đi bus.
 m20cpq45 | single_choice | Cuối cùng B chọn phương tiện nào? | Bus | Train | Taxi | Car | 2 | B nói I'm taking the train instead.
-m20cpq46 | single_choice | Tàu khởi hành lúc mấy giờ? | 7:00 | 7:15 | 7:20 | 7:30 | 3 | Audio nói It leaves at seven twenty.
+m20cpq46 | single_choice | Tàu khởi hành lúc mấy giờ? | 7:00 | 7:15 | 7:20 | 7:30 | 3 | Đoạn văn nói It leaves at seven twenty.
 m20cpq47 | single_choice | Khi nghe lần đầu, mục tiêu phù hợp nhất là gì? | Hiểu từng từ | Xác định tình huống và ý chính | Ghi lại transcript | Dịch sang tiếng Việt | 2 | Lượt đầu nên tập trung vào gist.
 m20cpq48 | single_choice | Khi nghe but hoặc instead, bạn nên chú ý điều gì? | Cách đánh vần | Khả năng thông tin hoặc kế hoạch thay đổi | Chỉ từ đứng trước | Chỉ con số đầu tiên | 2 | Những từ này thường báo hiệu thay đổi hoặc lựa chọn khác.
 m20cpq49 | single_choice | Nếu bỏ lỡ một từ nhưng vẫn theo được hội thoại, nên làm gì? | Dừng ngay | Tiếp tục nghe | Mở transcript ngay | Bỏ bài | 2 | Không cần hiểu từng từ để theo được ý chính.
@@ -156,28 +154,6 @@ m20cpq54 | typing | Gõ câu từ các từ đã xáo: until four thirty / I'm w
 m20cpq55 | typing | Gõ câu từ các từ đã xáo: at seven twenty / the train leaves | The train leaves at seven twenty. | Câu chứa thông tin cụ thể về thời gian.
 m20cpq56 | typing | Gõ câu từ các từ đã xáo: one small / one large / I'd like / and | I'd like one small and one large. | Câu diễn đạt hai lựa chọn về kích cỡ.
 ```
-
-<details>
-<summary>Xem transcript các audio ôn tập</summary>
-
-Audio 1:
-
-A: I'd like two coffees, please.
-B: Small or large?
-A: One small and one large, please.
-
-Audio 2:
-
-A: Can we meet at four?
-B: I'm working until four thirty. How about five?
-A: Five works for me.
-
-Audio 3:
-
-A: Are you taking the bus to the airport?
-B: I was going to, but the bus is too slow. I'm taking the train instead. It leaves at seven twenty.
-
-</details>
 
 ---
 

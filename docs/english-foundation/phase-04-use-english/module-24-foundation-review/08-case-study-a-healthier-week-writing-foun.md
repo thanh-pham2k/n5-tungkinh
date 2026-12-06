@@ -8,23 +8,20 @@ Nắm vững và vận dụng **case study — a healthier week & writing founda
 
 ## Case Study — A Healthier Week
 
-### Bước 1 — Listening
+### Bước 1 — Đọc đoạn 1
+
+Đọc:
+
+> **I've been very busy recently, so I'm trying to make my daily routine healthier. I now walk to work three days a week because my office is close to my apartment. I also bring lunch from home instead of buying fast food. On weekends, I usually go swimming with a friend.**
 
 ### Luyện tập
 
 ```quiz-deck
 m24l2q24 | single_choice | Người nói đang cố thay đổi điều gì? | Daily routine | Job | Apartment | Friend | 1 | Người nói muốn làm daily routine healthier.
-m24l2q25 | single_choice | Người nói đi bộ đến chỗ làm bao nhiêu ngày mỗi tuần? | One | Two | Three | Seven | 3 | Đoạn nghe nói three days a week.
+m24l2q25 | single_choice | Người nói đi bộ đến chỗ làm bao nhiêu ngày mỗi tuần? | One | Two | Three | Seven | 3 | Đoạn văn nói three days a week.
 m24l2q26 | single_choice | Tại sao người nói có thể đi bộ đến chỗ làm? | The office is close to the apartment. | The bus is expensive. | The speaker has no car. | The office moved yesterday. | 1 | Because giới thiệu lý do là office ở gần apartment.
 m24l2q27 | single_choice | Người nói thường làm gì vào cuối tuần? | Goes swimming | Works from home | Buys fast food | Takes a train | 1 | Câu cuối nói người nói usually goes swimming.
 ```
-
-<details>
-<summary>Xem transcript</summary>
-
-I've been very busy recently, so I'm trying to make my daily routine healthier. I now walk to work three days a week because my office is close to my apartment. I also bring lunch from home instead of buying fast food. On weekends, I usually go swimming with a friend.
-
-</details>
 
 ---
 

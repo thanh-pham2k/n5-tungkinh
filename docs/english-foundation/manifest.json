@@ -1106,6 +1106,49 @@
     "file": "phase-02-talk-about-life/module-06-modal-basics/06-checkpoint.md"
   },
   {
+    "id": "p2-extra-speaking-01",
+    "phase": 2,
+    "module": "extra",
+    "label": "Extra 1",
+    "title": "My Daily Life & Plans — Speaking Presentation",
+    "file": "phase-02-talk-about-life/extra/01-my-daily-life-speaking.md",
+    "presentation": {
+      "videoUrl": "/media/speaking/phase2-my-daily-life.webm",
+      "sentences": [
+        {
+          "text": "Mornings usually start early for me, reviewing my English notes before work.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s01.wav",
+          "keywords": ["start early", "reviewing my English notes"]
+        },
+        {
+          "text": "Right now, at my desk, I am practicing speaking out loud.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s02.wav",
+          "keywords": ["at my desk", "practicing speaking out loud"]
+        },
+        {
+          "text": "Last weekend was great—I went out for dinner with my girlfriend.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s03.wav",
+          "keywords": ["Last weekend", "went out for dinner"]
+        },
+        {
+          "text": "Looking ahead to next weekend, a busy work stretch is coming up, covering both my main job and creating social media content.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s04.wav",
+          "keywords": ["busy work stretch", "main job", "social media content"]
+        },
+        {
+          "text": "Learning new things is something I really enjoy, and cooking simple meals on my own comes pretty easily too.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s05.wav",
+          "keywords": ["Learning new things", "cooking simple meals"]
+        },
+        {
+          "text": "To sound more natural, daily speaking practice is something I should make time for.",
+          "audioUrl": "/media/speaking/phase2-my-daily-life/s06.wav",
+          "keywords": ["sound more natural", "daily speaking practice"]
+        }
+      ]
+    }
+  },
+  {
     "id": "p3-m11-u01",
     "phase": 3,
     "module": 11,

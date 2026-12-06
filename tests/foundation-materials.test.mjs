@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import {
   loadAllFoundationPhases,
   loadFoundationCatalog,
@@ -23,8 +24,9 @@ function verifyLessons(lessons, expectedCount) {
       .filter((block) => block.type === 'deck')
       .flatMap((block) => block.quizzes);
     const isCheckpoint = lesson.id.includes('checkpoint');
+    const isExtra = lesson.module === 'extra';
     if (isCheckpoint) assert.ok(quizzes.length >= 30, lesson.id);
-    else assert.ok(quizzes.length >= 10, lesson.id);
+    else if (!isExtra) assert.ok(quizzes.length >= 10, lesson.id);
     for (const deck of blocks.filter((block) => block.type === 'deck')) {
       const types = deck.quizzes.map((quiz) => quiz.type);
       const order = ['single_choice', 'word_order', 'typing'];
@@ -78,7 +80,7 @@ test('Foundation Phase 1 lessons contain valid ordered quizzes and no audio prom
 
 test('Foundation Phase 2 lessons contain valid ordered quizzes and no audio prompts', async () => {
   const lessons = await loadPhase2Catalog();
-  verifyLessons(lessons, 68);
+  verifyLessons(lessons, 69);
 });
 
 test('Foundation Phase 3 lessons contain valid ordered quizzes and no audio prompts', async () => {
@@ -166,5 +168,43 @@ test('all Phase 1 split lessons focus on one unit with objective and practice de
     const decks = blocks.filter((block) => block.type === 'deck');
     assert.ok(decks.length >= 1, `${lesson.id} should have at least 1 deck`);
     assert.ok(lesson.source.includes('## Mục tiêu'), `${lesson.id} has objective heading`);
+  }
+});
+
+test('all Foundation lessons show reading passages directly without hidden transcripts or empty Audio headings', async () => {
+  const lessons = await loadAllFoundationPhases();
+  for (const lesson of lessons) {
+    assert.doesNotMatch(
+      lesson.source,
+      /<summary>[^<]*transcript/i,
+      `${lesson.id} should not hide transcripts`,
+    );
+    assert.doesNotMatch(
+      lesson.source,
+      /^###\s*Audio\b/im,
+      `${lesson.id} should not leave empty Audio headings`,
+    );
+  }
+  const m6Checkpoint = lessons.find((item) => item.id === 'p2-m6-checkpoint');
+  assert.ok(m6Checkpoint, 'p2-m6-checkpoint exists');
+  const passageIdx = m6Checkpoint.source.indexOf("Hi, I'm Mai.");
+  const quizIdx = m6Checkpoint.source.indexOf('p2-cp-m6-extra-read-1');
+  assert.ok(
+    passageIdx !== -1 && passageIdx < quizIdx,
+    'p2-m6-checkpoint shows Mai passage before quiz',
+  );
+});
+
+test('Phase 2 extra speaking presentation includes video, 6 sentences, and local media files', async () => {
+  const lessons = await loadPhase2Catalog();
+  const extra = lessons.find((item) => item.id === 'p2-extra-speaking-01');
+  assert.ok(extra, 'p2-extra-speaking-01 exists');
+  assert.equal(extra.module, 'extra');
+  assert.ok(extra.presentation?.videoUrl, 'has videoUrl');
+  assert.equal(extra.presentation.sentences.length, 6);
+  assert.ok(existsSync(`public${extra.presentation.videoUrl}`), 'webm video exists');
+  for (const sentence of extra.presentation.sentences) {
+    assert.ok(sentence.audioUrl, 'sentence has audioUrl');
+    assert.ok(existsSync(`public${sentence.audioUrl}`), `${sentence.audioUrl} exists`);
   }
 });

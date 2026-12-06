@@ -17,7 +17,7 @@ const normalized = (value) =>
 test('split lessons cover all 50 previous Phase 1-4 lessons and have usable exercises without audio', async () => {
   const manifest = JSON.parse(await readFile(`${draftPath}/manifest.json`, 'utf8'));
   const active = (await loadAllFoundationPhases()).filter(
-    (item) => !item.id.includes('checkpoint'),
+    (item) => !item.id.includes('checkpoint') && item.module !== 'extra',
   );
   const splitEntries = manifest.filter((item) => item.splitFrom);
   assert.equal(splitEntries.length, 234);

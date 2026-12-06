@@ -161,6 +161,12 @@ Bạn cần phân biệt được:
 
 ---
 
+### Đọc trong ngữ cảnh
+
+Đọc đoạn văn sau và trả lời các câu hỏi bên dưới:
+
+> Hi, I'm Mai. I usually work from home, but today I'm working at the office. Last weekend, I visited my family. We cooked dinner together and watched a movie. Next weekend, I'm going to visit them again. I enjoy cooking with my family, but I can't cook very well. My mother says I should practice more.
+
 ### Luyện tập bổ sung
 
 ```quiz-deck
@@ -309,7 +315,7 @@ Và nhớ:
 ### Tiêu chí tự đánh giá Phase 2
 
 **1. Đọc:**
-Trả lời đúng ít nhất **5/6 câu** về Mai mà không cần mở transcript.
+Trả lời đúng ít nhất **5/6 câu** về Mai dựa trên đoạn đọc.
 
 **2. Nghe:**
 Nghe audio khi chưa xem transcript và ghi lại được ít nhất **3–4 thông tin chính**.
