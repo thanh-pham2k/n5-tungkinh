@@ -97,52 +97,52 @@ export function SpeakingQuestions({ active }) {
   }, [active, topic, restored]);
   return (
     <div className="study-panel">
-      <SavedLessons
-        tool="speaking"
-        onLoad={(record) => {
-          library.restore(record);
-          setRestored(record.parsed);
-        }}
-      />
-      <Status error>{library.error}</Status>
-      <p className="intro">
-        Chọn một chủ đề và luyện nói thành tiếng. Bộ câu hỏi tự biên soạn để luyện tập.
-      </p>
-      <Status error>{error}</Status>
-      <div className="filter-grid">
-        <label className="field">
-          Chủ đề · ngày học
-          <select
-            value={index}
-            onChange={(e) => {
-              setRestored(null);
-              setIndex(Number(e.target.value));
-            }}
-          >
-            {topics.map((topic, index) => (
-              <option value={index} key={index}>
-                {topic.date} · {topic.topic}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="field">
-          Phần thi
-          <select value={part} onChange={(e) => setPart(e.target.value)}>
-            <option value="">Tất cả phần</option>
-            <option value="1">Part 1 · Cá nhân</option>
-            <option value="2">Part 2 · Cue card</option>
-            <option value="3">Part 3 · Thảo luận</option>
-          </select>
-        </label>
+      <div className="speaking-setup">
+        <SavedLessons
+          tool="speaking"
+          onLoad={(record) => {
+            library.restore(record);
+            setRestored(record.parsed);
+          }}
+        />
+        <Status error>{library.error}</Status>
+        <p className="intro">Năm chủ đề công việc. Chọn một mục và luyện nói thành tiếng.</p>
+        <Status error>{error}</Status>
+        <div className="filter-grid">
+          <label className="field">
+            Chủ đề
+            <select
+              value={index}
+              onChange={(e) => {
+                setRestored(null);
+                setIndex(Number(e.target.value));
+              }}
+            >
+              {topics.map((topic, index) => (
+                <option value={index} key={index}>
+                  {topic.date} · {topic.topic}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="field">
+            Phần thi
+            <select value={part} onChange={(e) => setPart(e.target.value)}>
+              <option value="">Tất cả phần</option>
+              <option value="1">Part 1 · Cá nhân</option>
+              <option value="2">Part 2 · Cue card</option>
+              <option value="3">Part 3 · Thảo luận</option>
+            </select>
+          </label>
+        </div>
+        {!data && !error ? (
+          <Status>Đang tải câu hỏi…</Status>
+        ) : (
+          <p className="helper">
+            {questions.length} mục · {topic?.topic}
+          </p>
+        )}
       </div>
-      {!data && !error ? (
-        <Status>Đang tải câu hỏi…</Status>
-      ) : (
-        <p className="helper">
-          {questions.length} mục · {topic?.topic}
-        </p>
-      )}
       <details className="more-actions">
         <summary>Cách luyện từng Part</summary>
         <p>

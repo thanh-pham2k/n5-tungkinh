@@ -117,9 +117,9 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: var(--space-4);
-  margin-bottom: var(--space-6);
-  padding: var(--space-2) var(--space-4) var(--space-3) 0;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  padding: var(--space-1) 0 0;
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -128,18 +128,21 @@
   z-index: 1;
   min-width: 0;
 }
+.page-heading:has(.cozy-scenic-accent) > div:first-child {
+  padding-inline-end: clamp(108px, 32%, 200px);
+}
 .page-heading .eyebrow {
   margin-bottom: var(--space-2);
 }
 .heading-dot {
   color: var(--orange);
 }
-.cozy-scenic-accent {
+.page-heading > .cozy-scenic-accent {
   position: absolute;
   right: 0;
   top: -6px;
-  width: 240px;
-  max-width: 55%;
+  width: 220px;
+  max-width: 46%;
   pointer-events: none;
   z-index: 0;
   opacity: 0.72;
@@ -335,6 +338,16 @@
   border-radius: var(--radius-sm);
   padding: var(--space-3);
 }
+.speaking-setup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.speaking-setup .saved-lessons,
+.speaking-setup .intro,
+.speaking-setup .helper {
+  margin: 0;
+}
 .speaking-card h2 {
   font-size: 1.3rem;
   margin-block: var(--space-4);
@@ -444,9 +457,9 @@ body:has(.answer-field textarea:focus) .study-actions {
   #study-content {
     padding: var(--space-8);
   }
-  .cozy-scenic-accent {
-    width: 260px;
-    max-width: none;
+  .page-heading > .cozy-scenic-accent {
+    width: 240px;
+    max-width: 42%;
     opacity: 0.95;
   }
   .page-stamp {
