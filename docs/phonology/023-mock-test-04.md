@@ -11,6 +11,16 @@
 - [Bài 05 – Hạt nhân và cấu trúc âm tiết](#phon-06)
 - [Bài 04 – Ký hiệu trọng âm](#phon-05)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Dấu /ˈ/ và /ˌ/ biểu thị gì? | /ˈ/ đánh dấu trọng âm chính còn /ˌ/ đánh dấu trọng âm phụ. Dấu đứng trước âm tiết được nhấn.
+*Window* /ˈwɪndəʊ/ có mấy âm tiết, nhấn ở đâu? | 2 âm tiết, nhấn âm tiết 1.
+*Arrive* /əˈraɪv/ có mấy âm tiết, nhấn ở đâu? | 2 âm tiết, nhấn âm tiết 2.
+*Tomorrow* /təˈmɒrəʊ/ có mấy âm tiết, nhấn ở đâu? | 3 âm tiết, nhấn âm tiết 2.
+*Afternoon* /ˌɑːftəˈnuːn/ có mấy âm tiết, nhấn ở đâu? | 3 âm tiết, trọng âm chính ở âm tiết 3, trọng âm phụ ở âm tiết 1.
+```
+
 ## Luyện tập
 
 Chọn số âm tiết và vị trí trọng âm chính.

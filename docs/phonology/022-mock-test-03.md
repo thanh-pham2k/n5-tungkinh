@@ -10,6 +10,16 @@
 
 - [Bài 03 – Phương thức cấu âm](#phon-03)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Âm cuối của *back* và *bag* có cùng phương thức cấu âm không? | Có. /k/ và /ɡ/ đều là âm tắc (plosives).
+Âm cuối của *safe* và *save* thuộc nhóm nào? | /f/ và /v/ đều là âm xát (fricatives).
+Âm cuối của *room* và *ring* thuộc nhóm nào? | /m/ và /ŋ/ đều là âm mũi (nasals).
+Âm cuối của *match* và *page* thuộc nhóm nào? | /tʃ/ và /dʒ/ đều là âm tắc-xát (affricates).
+*Feel* và *feed* có cùng phương thức cấu âm ở cuối không? | Khác. /l/ là âm tiếp cận bên còn /d/ là âm tắc.
+```
+
 ## Luyện tập
 
 Chọn Same (S) hoặc Different (D) kèm cách cấu âm theo thứ tự hai từ.

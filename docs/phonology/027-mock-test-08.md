@@ -11,6 +11,16 @@
 - [Bài 11 – Biến thể hình vị](#phon-14)
 - [Bài 04 – So sánh các từ đồng âm](#phon-05)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Nêu hai mục từ có phiên âm /tuː/. | {two} — số hai, {too} — cũng, quá.
+Nêu hai mục từ có phiên âm /bluː/. | {blue} — màu xanh lam, {blow} — dạng quá khứ *blew*.
+Nêu hai mục từ có phiên âm /hɪə/ theo cách phát âm Anh–Anh của bộ bài. | {hear} — nghe, {here} — ở đây.
+Nêu hai mục từ có phiên âm /naɪt/. | {night} — ban đêm, {knight} — hiệp sĩ.
+Vì sao /siː/ có thể ứng với cả {see} và {sea}? | Cùng dạng phát âm, khác nghĩa nên là hai hình vị khác nhau.
+```
+
 ## Luyện tập
 
 Chọn hai hình vị có thể cùng được thể hiện bằng phiên âm đã cho.

@@ -11,6 +11,16 @@
 
 - [Bài 13 – Phân loại từ và phân biệt từ ghép với cụm từ](#phon-17)
 
+## Thẻ ôn nhanh
+
+```flipcard
+*Chair* thuộc S, CX, CP hay GS? | **S** (simple) — một hình vị.
+*Fearless* thuộc S, CX, CP hay GS? | **CX** (complex) — *fear + -less*.
+*Lighthouse* thuộc S, CX, CP hay GS? | **CP** (compound) — *light + house* tạo một đơn vị từ vựng.
+*The bright light* thuộc S, CX, CP hay GS? | **GS** (grammatical structure) — cụm danh từ gồm nhiều từ độc lập.
+Vì sao *ice cream* vẫn có thể là CP dù viết cách? | Hai thành phần cùng gọi tên một đơn vị từ vựng. Khoảng trắng không quyết định loại từ.
+```
+
 ## Luyện tập
 
 Chọn S, CX, CP hoặc GS cho mỗi mục.

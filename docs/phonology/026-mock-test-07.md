@@ -11,6 +11,16 @@
 - [Bài 08 – Hình vị](#phon-10)
 - [Bài 12 – Cách tách thành tố của từ](#phon-15)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Root và base khác nhau thế nào? | Root là gốc của từ còn base là dạng mà phụ tố đang xét gắn vào. Một base có thể đã chứa phụ tố.
+*Painful* gồm mấy hình vị? Base của *-ful* là gì? | 2 hình vị — *pain + -ful*. Base là *pain*.
+*Painters* gồm mấy hình vị? Base của *-s* là gì? | 3 hình vị — *paint + -er + -s*. Base là *painter*.
+*Rereading* gồm mấy hình vị? Base của *-ing* là gì? | 3 hình vị — *re- + read + -ing*. Base là *reread*.
+*Darkness* gồm mấy hình vị? Base của *-ness* là gì? | 2 hình vị — *dark + -ness*. Base là *dark*.
+```
+
 ## Luyện tập
 
 Chọn số hình vị và base mà phụ tố trong ngoặc gắn vào.

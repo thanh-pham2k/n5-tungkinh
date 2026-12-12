@@ -11,6 +11,16 @@
 - [Bài 05 – Cấu trúc âm tiết và phụ âm âm tiết](#phon-06)
 - [Bài 04 – Âm vị và cặp tối thiểu](#phon-05)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Phụ âm âm tiết là gì? | Phụ âm làm hạt nhân của âm tiết. Ví dụ [l̩] trong *little*.
+Dấu [ ̩ ] dưới phụ âm có nghĩa gì? | Phụ âm đó có tính âm tiết. Ví dụ [n̩] trong *button*.
+Âm vị là gì? | Đơn vị âm thanh có chức năng phân biệt nghĩa.
+Cặp tối thiểu cần thỏa điều kiện nào? | Hai từ khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
+*Pin* và *bin* chứng minh điều gì? | /p/ và /b/ là hai âm vị khác nhau trong tiếng Anh.
+```
+
 ## Luyện tập
 
 Chọn đáp án đúng nhất.

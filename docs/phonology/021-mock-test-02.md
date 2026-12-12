@@ -12,6 +12,16 @@
 - [Bài 02 – Nguyên âm và nguyên âm đôi](#phon-02)
 - [Bài 03 – Phụ âm và âm tắc-xát](#phon-03)
 
+## Thẻ ôn nhanh
+
+```flipcard
+*Graph* /ɡrɑːf/ có mấy âm vị? | 4 âm vị — /ɡ/ + /r/ + /ɑː/ + /f/. Hai chữ *ph* biểu thị một âm /f/.
+*Chin* /tʃɪn/ có mấy âm vị? | 3 âm vị — /tʃ/ + /ɪ/ + /n/. /tʃ/ là một âm tắc-xát.
+*Time* /taɪm/ có mấy âm vị? | 3 âm vị — /t/ + /aɪ/ + /m/. /aɪ/ là một nguyên âm đôi.
+*Fix* /fɪks/ có mấy âm vị? | 4 âm vị — /f/ + /ɪ/ + /k/ + /s/. Chữ *x* biểu thị hai âm.
+*Wrist* /rɪst/ có mấy âm vị? | 4 âm vị — /r/ + /ɪ/ + /s/ + /t/. Chữ *w* không phát âm.
+```
+
 ## Luyện tập
 
 Chọn cặp số âm vị và phiên âm đúng.

@@ -19,7 +19,11 @@ test('Phonology catalog contains 29 distinct valid lessons in the agreed order',
     Array(10).fill(6),
   );
   const questionCounts = practice.map(({ source }) => {
-    const [theory, deck] = parser.parse(source);
+    const [theory, flashcards, quizHeading, deck] = parser.parse(source);
+    assert.match(theory.content, /## Thẻ ôn nhanh/);
+    assert.equal(flashcards.type, 'flipcards');
+    assert.ok(flashcards.cards.length >= 5);
+    assert.match(quizHeading.content, /## Luyện tập/);
     assert.match(theory.content, /## Tóm tắt lý thuyết/);
     assert.equal(deck.type, 'deck');
     return deck.quizzes.length;

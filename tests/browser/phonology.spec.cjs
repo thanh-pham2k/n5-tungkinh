@@ -37,6 +37,13 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
   const reading = page.locator('.course-reading');
   await practiceToggle.click();
   await practice.getByRole('button', { name: /Dạng 1 –/ }).click();
+  const cards = reading.getByRole('region', { name: 'Bộ flipcard' });
+  const card = cards.locator('.flipcard-face');
+  await expect(card).toContainText('Phụ âm âm tiết là gì?');
+  await card.click();
+  await expect(card).toContainText('Phụ âm làm hạt nhân của âm tiết.');
+  await cards.getByRole('button', { name: 'Tiếp →' }).click();
+  await expect(card).toContainText('dưới phụ âm có nghĩa gì?');
   const related = reading.getByRole('link', { name: /Bài 05 – Cấu trúc âm tiết/ });
   await expect(related).toBeVisible();
   await related.click();

@@ -11,6 +11,22 @@
 
 - [Bài 14 – Các quá trình tạo từ](#phon-18)
 
+## Thẻ ôn nhanh
+
+```flipcard
+AC — *radar* minh họa quá trình nào? | **Acronymy** — lấy các chữ cái đầu của *radio detection and ranging* và đọc như một từ.
+AN — *sandwich* minh họa quá trình nào? | **Antonomasia** — từ tên riêng hoặc tước hiệu, ở đây là *Earl of Sandwich*.
+BF — *editor* → *edit* minh họa quá trình nào? | **Back-formation** — bỏ phần được xem là phụ tố để tạo từ mới.
+BL — *smoke* + *fog* → *smog* minh họa quá trình nào? | **Blending** — hòa trộn các phần của hai từ nguồn.
+BO — *piano* minh họa quá trình nào? | **Borrowing** — tiếp nhận một từ từ ngôn ngữ khác, ở đây là tiếng Ý.
+CL — *laboratory* → *lab* minh họa quá trình nào? | **Clipping** — rút ngắn từ và giữ nghĩa cơ bản.
+CO — *rain* + *coat* → *raincoat* minh họa quá trình nào? | **Compounding** — ghép các dạng từ tự do.
+DE — *kind* → *kindness* minh họa quá trình nào? | **Derivation** — thêm phụ tố phái sinh để tạo từ mới.
+EC — *buzz* minh họa quá trình nào? | **Echoism** — tạo từ bằng cách mô phỏng âm thanh.
+IN — *Kodak* minh họa quá trình nào? | **Invention** — sáng tạo tên từ mới.
+RE — *tick-tock* minh họa quá trình nào? | **Reduplication** — lặp mẫu âm với sự biến đổi nguyên âm.
+```
+
 ## Luyện tập
 
 Chọn mã tương ứng với quá trình tạo từ.

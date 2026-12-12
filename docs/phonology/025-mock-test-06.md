@@ -10,6 +10,16 @@
 - [Bài 10 – Phụ tố phái sinh](#phon-13)
 - [Bài 09 – Phụ tố biến tố](#phon-11)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Phụ tố phái sinh có chức năng gì? | Tạo từ mới. Có thể đổi nghĩa, từ loại hoặc cả hai.
+Phụ tố biến tố có chức năng gì? | Tạo dạng ngữ pháp của từ. Ví dụ *-s* chỉ số nhiều trong *pens*.
+*-ness* trong *sadness* là loại phụ tố nào? | Phái sinh. Nó tạo danh từ từ tính từ *sad*.
+*re-* trong *reread* là loại phụ tố nào? | Phái sinh. Nó thêm nghĩa “đọc lại” và giữ từ loại động từ.
+*-ed* trong *walked* là loại phụ tố nào? | Biến tố. Trong *She walked home*, nó đánh dấu thì quá khứ.
+```
+
 ## Luyện tập
 
 Chọn đáp án đúng nhất.

@@ -10,6 +10,16 @@
 
 - [Bài 04 – Cặp tối thiểu](#phon-05)
 
+## Thẻ ôn nhanh
+
+```flipcard
+Đổi /p/ thành /b/ trong *pack* /pæk/. | *Back* /bæk/.
+Đổi /ɪ/ thành /iː/ trong *bit* /bɪt/. | *Beat* /biːt/.
+Đổi /s/ thành /ʃ/ trong *sell* /sel/. | *Shell* /ʃel/.
+Đổi /f/ thành /v/ trong *fine* /faɪn/. | *Vine* /vaɪn/.
+*See* /siː/ và *sea* /siː/ có phải cặp tối thiểu không? | Hai từ đồng âm nên không tạo cặp tối thiểu.
+```
+
 ## Luyện tập
 
 Chọn từ điền vào chỗ trống để tạo cặp tối thiểu theo hai âm cho sẵn.
