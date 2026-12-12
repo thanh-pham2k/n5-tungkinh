@@ -22,14 +22,16 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
   const phases = page.locator('.foundation-phase');
   const firstPhase = phases.first();
   const toggle = firstPhase.locator('summary');
+  const practice = phases.filter({ hasText: 'Phần 6: Luyện đề mẫu' });
+  const practiceToggle = practice.locator('summary');
   for (const width of [390, 1280]) {
     await page.setViewportSize({ width, height: 844 });
     await expect(page.locator('.foundation-phase[open]')).toHaveCount(0);
     await expect(page.locator('.foundation-lesson:visible')).toHaveCount(0);
-    await toggle.click();
-    await expect(page.locator('.foundation-lesson:visible')).toHaveCount(5);
-    await expect(firstPhase.getByRole('button', { name: /Dạng 3 –/ })).toBeVisible();
-    await toggle.press('Enter');
+    await practiceToggle.click();
+    await expect(page.locator('.foundation-lesson:visible')).toHaveCount(10);
+    await expect(practice.getByRole('button', { name: /Dạng 1 –/ })).toBeVisible();
+    await practiceToggle.press('Enter');
     await expect(page.locator('.foundation-lesson:visible')).toHaveCount(0);
   }
   await toggle.click();

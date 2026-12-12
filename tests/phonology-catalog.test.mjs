@@ -16,7 +16,7 @@ test('Phonology catalog contains 29 distinct valid lessons in the agreed order',
   const practice = lessons.slice(19);
   assert.deepEqual(
     practice.map(({ phase }) => phase),
-    [2, 2, 1, 2, 2, 4, 3, 4, 5, 5],
+    Array(10).fill(6),
   );
   const questionCounts = practice.map(({ source }) => {
     const [theory, deck] = parser.parse(source);

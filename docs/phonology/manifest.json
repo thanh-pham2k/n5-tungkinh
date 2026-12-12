@@ -134,70 +134,70 @@
   },
   {
     "id": "phon-20",
-    "phase": 2,
+    "phase": 6,
     "order": 20,
     "title": "Dạng 1 – Phụ âm âm tiết, âm vị và cặp tối thiểu",
     "file": "020-mock-test-01.md"
   },
   {
     "id": "phon-21",
-    "phase": 2,
+    "phase": 6,
     "order": 21,
     "title": "Dạng 2 – Đếm âm vị và viết IPA",
     "file": "021-mock-test-02.md"
   },
   {
     "id": "phon-22",
-    "phase": 1,
+    "phase": 6,
     "order": 22,
     "title": "Dạng 3 – Cách cấu âm của phụ âm cuối",
     "file": "022-mock-test-03.md"
   },
   {
     "id": "phon-23",
-    "phase": 2,
+    "phase": 6,
     "order": 23,
     "title": "Dạng 4 – Âm tiết và trọng âm chính",
     "file": "023-mock-test-04.md"
   },
   {
     "id": "phon-24",
-    "phase": 2,
+    "phase": 6,
     "order": 24,
     "title": "Dạng 5 – Điền từ tạo cặp tối thiểu",
     "file": "024-mock-test-05.md"
   },
   {
     "id": "phon-25",
-    "phase": 4,
+    "phase": 6,
     "order": 25,
     "title": "Dạng 6 – Nhận diện phụ tố phái sinh và biến tố",
     "file": "025-mock-test-06.md"
   },
   {
     "id": "phon-26",
-    "phase": 3,
+    "phase": 6,
     "order": 26,
     "title": "Dạng 7 – Đếm hình vị và xác định base",
     "file": "026-mock-test-07.md"
   },
   {
     "id": "phon-27",
-    "phase": 4,
+    "phase": 6,
     "order": 27,
     "title": "Dạng 8 – Hình vị có dạng đồng âm",
     "file": "027-mock-test-08.md"
   },
   {
     "id": "phon-28",
-    "phase": 5,
+    "phase": 6,
     "order": 28,
     "title": "Dạng 9 – Phân loại từ và cụm từ",
     "file": "028-mock-test-09.md"
   },
   {
     "id": "phon-29",
-    "phase": 5,
+    "phase": 6,
     "order": 29,
     "title": "Dạng 10 – Quá trình tạo từ",
     "file": "029-mock-test-10.md"

@@ -107,6 +107,7 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
       title: 'Phần 4: Phụ tố phái sinh, Biến thể hình vị & IC Cuts (Bài 10–12 + Ôn tập)',
     },
     { phase: 5, title: 'Phần 5: Phân loại từ & Quá trình cấu tạo từ (Bài 13–14 + Ôn tập)' },
+    { phase: 6, title: 'Phần 6: Luyện đề mẫu (10 dạng · 200 câu)' },
   ];
 
   return (
