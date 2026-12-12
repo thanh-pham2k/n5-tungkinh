@@ -13,11 +13,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-Đổi /p/ thành /b/ trong *pack* /pæk/. | *Back* /bæk/.
-Đổi /ɪ/ thành /iː/ trong *bit* /bɪt/. | *Beat* /biːt/.
-Đổi /s/ thành /ʃ/ trong *sell* /sel/. | *Shell* /ʃel/.
-Đổi /f/ thành /v/ trong *fine* /faɪn/. | *Vine* /vaɪn/.
-*See* /siː/ và *sea* /siː/ có phải cặp tối thiểu không? | Hai từ đồng âm nên không tạo cặp tối thiểu.
+Replace /p/ with /b/ in *pack* /pæk/.<br><em>Đổi /p/ thành /b/ trong *pack* /pæk/.</em> | *Back* /bæk/.
+Replace /ɪ/ with /iː/ in *bit* /bɪt/.<br><em>Đổi /ɪ/ thành /iː/ trong *bit* /bɪt/.</em> | *Beat* /biːt/.
+Replace /s/ with /ʃ/ in *sell* /sel/.<br><em>Đổi /s/ thành /ʃ/ trong *sell* /sel/.</em> | *Shell* /ʃel/.
+Replace /f/ with /v/ in *fine* /faɪn/.<br><em>Đổi /f/ thành /v/ trong *fine* /faɪn/.</em> | *Vine* /vaɪn/.
+Do *see* /siː/ and *sea* /siː/ form a minimal pair?<br><em>*See* /siː/ và *sea* /siː/ có phải cặp tối thiểu không?</em> | Hai từ đồng âm nên không tạo cặp tối thiểu.
 ```
 
 ## Luyện tập

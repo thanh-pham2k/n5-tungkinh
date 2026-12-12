@@ -14,11 +14,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-Root và base khác nhau thế nào? | Root là gốc của từ còn base là dạng mà phụ tố đang xét gắn vào. Một base có thể đã chứa phụ tố.
-*Painful* gồm mấy hình vị? Base của *-ful* là gì? | 2 hình vị — *pain + -ful*. Base là *pain*.
-*Painters* gồm mấy hình vị? Base của *-s* là gì? | 3 hình vị — *paint + -er + -s*. Base là *painter*.
-*Rereading* gồm mấy hình vị? Base của *-ing* là gì? | 3 hình vị — *re- + read + -ing*. Base là *reread*.
-*Darkness* gồm mấy hình vị? Base của *-ness* là gì? | 2 hình vị — *dark + -ness*. Base là *dark*.
+What is the difference between a root and a base?<br><em>Root và base khác nhau thế nào?</em> | Root là gốc của từ còn base là dạng mà phụ tố đang xét gắn vào. Một base có thể đã chứa phụ tố.
+How many morphemes are in *painful*? What is the base for *-ful*?<br><em>*Painful* gồm mấy hình vị? Base của *-ful* là gì?</em> | 2 hình vị — *pain + -ful*. Base là *pain*.
+How many morphemes are in *painters*? What is the base for *-s*?<br><em>*Painters* gồm mấy hình vị? Base của *-s* là gì?</em> | 3 hình vị — *paint + -er + -s*. Base là *painter*.
+How many morphemes are in *rereading*? What is the base for *-ing*?<br><em>*Rereading* gồm mấy hình vị? Base của *-ing* là gì?</em> | 3 hình vị — *re- + read + -ing*. Base là *reread*.
+How many morphemes are in *darkness*? What is the base for *-ness*?<br><em>*Darkness* gồm mấy hình vị? Base của *-ness* là gì?</em> | 2 hình vị — *dark + -ness*. Base là *dark*.
 ```
 
 ## Luyện tập

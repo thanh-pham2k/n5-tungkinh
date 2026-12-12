@@ -13,11 +13,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-Âm cuối của *back* và *bag* có cùng phương thức cấu âm không? | Có. /k/ và /ɡ/ đều là âm tắc (plosives).
-Âm cuối của *safe* và *save* thuộc nhóm nào? | /f/ và /v/ đều là âm xát (fricatives).
-Âm cuối của *room* và *ring* thuộc nhóm nào? | /m/ và /ŋ/ đều là âm mũi (nasals).
-Âm cuối của *match* và *page* thuộc nhóm nào? | /tʃ/ và /dʒ/ đều là âm tắc-xát (affricates).
-*Feel* và *feed* có cùng phương thức cấu âm ở cuối không? | Khác. /l/ là âm tiếp cận bên còn /d/ là âm tắc.
+Do the final consonants in *back* and *bag* have the same manner of articulation?<br><em>Âm cuối của *back* và *bag* có cùng phương thức cấu âm không?</em> | Có. /k/ và /ɡ/ đều là âm tắc (plosives).
+What is the manner of articulation of the final consonants in *safe* and *save*?<br><em>Âm cuối của *safe* và *save* thuộc nhóm nào?</em> | /f/ và /v/ đều là âm xát (fricatives).
+What is the manner of articulation of the final consonants in *room* and *ring*?<br><em>Âm cuối của *room* và *ring* thuộc nhóm nào?</em> | /m/ và /ŋ/ đều là âm mũi (nasals).
+What is the manner of articulation of the final consonants in *match* and *page*?<br><em>Âm cuối của *match* và *page* thuộc nhóm nào?</em> | /tʃ/ và /dʒ/ đều là âm tắc-xát (affricates).
+Do the final consonants in *feel* and *feed* have the same manner of articulation?<br><em>*Feel* và *feed* có cùng phương thức cấu âm ở cuối không?</em> | Khác. /l/ là âm tiếp cận bên còn /d/ là âm tắc.
 ```
 
 ## Luyện tập
