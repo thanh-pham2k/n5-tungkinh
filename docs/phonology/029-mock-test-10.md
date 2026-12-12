@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-**AC** dùng chữ cái đầu (*NATO*), **AN** xuất phát từ tên riêng (*sandwich*), **BF** bỏ phần được xem là phụ tố để tạo từ mới (*editor → edit*), **BL** hòa trộn các phần của từ (*brunch*), **BO** vay mượn (*piano*), **CL** rút gọn (*laboratory → lab*), **CO** ghép từ (*toothpaste*), **DE** thêm phụ tố (*kindness*), **EC** mô phỏng âm thanh (*buzz*), **IN** sáng tạo từ mới (*Kodak*), và **RE** lặp âm (*zigzag*).
+- **CO** ghép từ (*toothpaste*), **DE** thêm phụ tố (*kindness*), **BL** hòa trộn các phần của từ (*brunch*).
+- **CL** rút gọn từ (*laboratory → lab*), **BF** bỏ phần được xem là phụ tố để tạo từ mới (*editor → edit*), **AC** dùng chữ cái đầu (*NATO*).
+- **BO** vay mượn (*piano*), **AN** dùng tên riêng (*sandwich*), **IN** sáng tạo từ mới (*Kodak*).
+- **EC** mô phỏng âm thanh (*buzz*), **RE** lặp âm (*zigzag*).
+
+### Xem thêm
+
+- [Bài 14 – Các quá trình tạo từ](#phon-18)
 
 ## Luyện tập
 

@@ -2,7 +2,13 @@
 
 ## Tóm tắt lý thuyết
 
-Phụ tố phái sinh tạo từ mới và có thể đổi từ loại, như *teach* → *teacher*, hoặc đổi nghĩa, như *happy* → *unhappy*. Phụ tố biến tố biểu thị thông tin ngữ pháp, như số nhiều *-s* trong *books*.
+- **Phụ tố phái sinh** tạo từ mới. Nó có thể đổi từ loại (*teach* → *teacher*) hoặc đổi nghĩa (*happy* → *unhappy*).
+- **Phụ tố biến tố** biểu thị thông tin ngữ pháp. Ví dụ *-s* trong *books* biểu thị số nhiều.
+
+### Xem thêm
+
+- [Bài 10 – Phụ tố phái sinh](#phon-13)
+- [Bài 09 – Phụ tố biến tố](#phon-11)
 
 ## Luyện tập
 

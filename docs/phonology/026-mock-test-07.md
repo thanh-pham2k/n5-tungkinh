@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-Hình vị là đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp. **Base** là phần mà phụ tố đang xét gắn vào. Với *teachers*, có ba hình vị (*teach + -er + -s*) và base của *-s* là *teacher*. Đọc kỹ phụ tố trong ngoặc trước khi chọn.
+- **Hình vị** là đơn vị nhỏ nhất mang nghĩa hoặc chức năng ngữ pháp.
+- **Base** là phần mà phụ tố đang xét gắn vào. Đọc kỹ phụ tố trong ngoặc trước khi chọn.
+- **Ví dụ** *teachers* gồm ba hình vị (*teach + -er + -s*). Base của *-s* là *teacher*.
+
+### Xem thêm
+
+- [Bài 08 – Hình vị](#phon-10)
+- [Bài 12 – Cách tách thành tố của từ](#phon-15)
 
 ## Luyện tập
 

@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-Phụ âm âm tiết có thể làm hạt nhân của một âm tiết, như [l̩] trong *little* hoặc [n̩] trong *button*. Dấu nhỏ dưới phụ âm biểu thị tính âm tiết. Âm vị là đơn vị âm thanh có thể phân biệt nghĩa, như /p/ và /b/ trong *pin* và *bin*.
+- **Phụ âm âm tiết** có thể làm hạt nhân của một âm tiết. Ví dụ [l̩] trong *little* và [n̩] trong *button*. Dấu nhỏ dưới phụ âm cho biết phụ âm đó có tính âm tiết.
+- **Âm vị** là đơn vị âm thanh có thể phân biệt nghĩa. Ví dụ /p/ và /b/ trong *pin* và *bin*.
+- **Cặp tối thiểu** gồm hai từ khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
+
+### Xem thêm
+
+- [Bài 05 – Cấu trúc âm tiết và phụ âm âm tiết](#phon-06)
+- [Bài 04 – Âm vị và cặp tối thiểu](#phon-05)
 
 ## Luyện tập
 

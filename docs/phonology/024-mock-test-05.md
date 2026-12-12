@@ -2,7 +2,13 @@
 
 ## Tóm tắt lý thuyết
 
-Hai từ tạo thành cặp tối thiểu khi chúng chỉ khác một âm vị tại cùng vị trí, như *pin* /pɪn/ và *bin* /bɪn/. Đối chiếu âm trong phiên âm rồi đọc lại câu để kiểm tra từ điền có phù hợp ngữ cảnh.
+- **So sánh cách phát âm.** Hai từ tạo thành cặp tối thiểu khi khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
+- **Đối chiếu cặp âm cho sẵn.** Ví dụ *pin* /pɪn/ và *bin* /bɪn/ khác /p/ và /b/ ở đầu từ.
+- **Đọc lại câu** để kiểm tra từ điền có phù hợp ngữ cảnh.
+
+### Xem thêm
+
+- [Bài 04 – Cặp tối thiểu](#phon-05)
 
 ## Luyện tập
 

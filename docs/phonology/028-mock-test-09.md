@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-**S** (simple) có một hình vị, như *book*. **CX** (complex) chứa phụ tố, như *kindness*. **CP** (compound) kết hợp các dạng từ tự do thành một đơn vị từ vựng, như *notebook*. **GS** (grammatical structure) là một cụm theo cú pháp, như *the old book*.
+- **S — Simple.** Một hình vị, như *book*.
+- **CX — Complex.** Chứa phụ tố, như *kindness*.
+- **CP — Compound.** Kết hợp các dạng từ tự do thành một đơn vị từ vựng, như *notebook*.
+- **GS — Grammatical structure.** Cụm từ kết hợp theo cú pháp, như *the old book*.
+
+### Xem thêm
+
+- [Bài 13 – Phân loại từ và phân biệt từ ghép với cụm từ](#phon-17)
 
 ## Luyện tập
 

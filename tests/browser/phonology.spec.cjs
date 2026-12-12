@@ -34,10 +34,21 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
     await practiceToggle.press('Enter');
     await expect(page.locator('.foundation-lesson:visible')).toHaveCount(0);
   }
-  await toggle.click();
-
-  await page.locator('.foundation-lesson').first().click();
   const reading = page.locator('.course-reading');
+  await practiceToggle.click();
+  await practice.getByRole('button', { name: /Dạng 1 –/ }).click();
+  const related = reading.getByRole('link', { name: /Bài 05 – Cấu trúc âm tiết/ });
+  await expect(related).toBeVisible();
+  await related.click();
+  await expect(
+    reading.getByRole('heading', { name: /05 – The English Syllable/ }).first(),
+  ).toBeVisible();
+  await page.goBack();
+  await expect(related).toBeVisible();
+  await reading.getByRole('button', { name: '← Danh sách bài học' }).click();
+
+  await toggle.click();
+  await page.locator('.foundation-lesson').first().click();
   await expect(reading.locator('.lesson-deck').first()).toBeVisible();
   await expect(reading.getByText('bị dính CSS do copy từ giao diện ChatGPT')).toHaveCount(0);
   await expect(reading.locator('.mermaid-card svg').first()).toBeVisible();

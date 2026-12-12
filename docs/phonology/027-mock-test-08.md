@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-Một dạng phát âm có thể tương ứng với các hình vị khác nhau. Ví dụ /siː/ có thể là {see} hoặc {sea}. Cũng có trường hợp một dạng biến tố trùng âm với từ khác, như *flew* của {fly} và *flu*.
+- **Cùng phát âm, khác hình vị.** Ví dụ /siː/ có thể là {see} hoặc {sea}.
+- **Dạng biến tố cũng có thể đồng âm.** Ví dụ *flew* của {fly} phát âm giống *flu*.
+- **Khi làm bài**, ghép phiên âm với từng từ rồi kiểm tra nghĩa hoặc chức năng ngữ pháp của mỗi từ.
+
+### Xem thêm
+
+- [Bài 11 – Biến thể hình vị](#phon-14)
+- [Bài 04 – So sánh các từ đồng âm](#phon-05)
 
 ## Luyện tập
 

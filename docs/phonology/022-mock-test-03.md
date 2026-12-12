@@ -2,7 +2,13 @@
 
 ## Tóm tắt lý thuyết
 
-Xác định âm cuối theo cách phát âm. Âm tắc chặn luồng hơi rồi nhả, âm xát tạo ma sát, âm tắc-xát bắt đầu bằng tắc rồi chuyển sang xát. Âm mũi cho hơi qua mũi, còn /l/ là âm tiếp cận bên. Ví dụ, *cap* và *cab* đều kết thúc bằng âm tắc.
+- **Bước 1.** Xác định phụ âm cuối theo cách phát âm của từng từ.
+- **Bước 2.** Gọi tên phương thức cấu âm. Âm tắc chặn luồng hơi rồi nhả. Âm xát tạo ma sát. Âm tắc-xát bắt đầu bằng tắc rồi chuyển sang xát. Âm mũi cho hơi qua mũi. /l/ là âm tiếp cận bên.
+- **Bước 3.** So sánh hai âm. Ví dụ *cap* và *cab* đều kết thúc bằng âm tắc, nên chọn **S**.
+
+### Xem thêm
+
+- [Bài 03 – Phương thức cấu âm](#phon-03)
 
 ## Luyện tập
 

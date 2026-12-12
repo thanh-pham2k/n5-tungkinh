@@ -2,7 +2,14 @@
 
 ## Tóm tắt lý thuyết
 
-Đếm các hạt nhân âm tiết và tìm dấu /ˈ/ ngay trước âm tiết mang trọng âm chính. Dấu /ˌ/ chỉ trọng âm phụ. Ví dụ *hotel* /həʊˈtel/ có hai âm tiết và nhấn âm tiết thứ hai.
+- **Đếm âm tiết** bằng cách tìm các hạt nhân âm tiết.
+- **Tìm trọng âm chính** bằng dấu /ˈ/ ngay trước âm tiết được nhấn. Dấu /ˌ/ chỉ trọng âm phụ.
+- **Ví dụ** *hotel* /həʊˈtel/ có hai âm tiết, nhấn âm tiết thứ hai.
+
+### Xem thêm
+
+- [Bài 05 – Hạt nhân và cấu trúc âm tiết](#phon-06)
+- [Bài 04 – Ký hiệu trọng âm](#phon-05)
 
 ## Luyện tập
 

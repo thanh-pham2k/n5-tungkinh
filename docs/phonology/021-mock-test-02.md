@@ -2,7 +2,15 @@
 
 ## Tóm tắt lý thuyết
 
-Đếm âm trong phiên âm theo quy ước Anh–Anh của bộ câu hỏi. Âm tắc-xát /tʃ/, /dʒ/ và nguyên âm đôi như /eɪ/ mỗi loại tính là một âm vị. Chữ câm không được tính, còn /ks/ trong *box* gồm hai âm.
+- **Đếm theo âm**, dựa trên phiên âm Anh–Anh của bộ câu hỏi. Chữ câm không được tính.
+- **Tính một âm vị** cho âm tắc-xát /tʃ/, /dʒ/ hoặc một nguyên âm đôi như /eɪ/.
+- **Đếm riêng từng âm** trong cụm phụ âm. Ví dụ /ks/ trong *box* có hai âm vị.
+
+### Xem thêm
+
+- [Bài 04 – Âm vị](#phon-05)
+- [Bài 02 – Nguyên âm và nguyên âm đôi](#phon-02)
+- [Bài 03 – Phụ âm và âm tắc-xát](#phon-03)
 
 ## Luyện tập
 

@@ -21,7 +21,8 @@ async function computeSha256(text) {
 export default function PhonologyCourse({ onLogout, embedded = false }) {
   const { user, loading, setUser, logout } = useAuth();
   const [lessons, setLessons] = useState([]);
-  const [selected, setSelected] = useState(null);
+  const [selectedId, setSelectedId] = useState(null);
+  const selected = lessons.find((lesson) => lesson.id === selectedId);
   const [busy, setBusy] = useState(true);
   const [error, setError] = useState('');
   const [clock, setClock] = useState(0);
@@ -86,6 +87,16 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
     return () => clearInterval(timer);
   }, []);
 
+  useEffect(() => {
+    const selectFromHash = () => {
+      setSelectedId(window.location.hash.slice(1));
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    };
+    selectFromHash();
+    window.addEventListener('hashchange', selectFromHash);
+    return () => window.removeEventListener('hashchange', selectFromHash);
+  }, []);
+
   if (loading) return <Status>Đang kiểm tra phiên đăng nhập…</Status>;
   if (!user) return <LoginView onLoginSuccess={setUser} />;
   if (user.username !== 'yentr')
@@ -115,17 +126,11 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
       {selected && (
         <main className="foundation-page course-reading">
           <div style={{ marginBottom: 'var(--space-4)' }}>
-            <Button
-              onClick={() => {
-                setSelected(null);
-                window.scrollTo({ top: 0, behavior: 'instant' });
-              }}
-            >
-              ← Danh sách bài học
-            </Button>
+            <Button onClick={() => (window.location.hash = '')}>← Danh sách bài học</Button>
           </div>
           <h2 className="course-reading-title">{selected.title}</h2>
           <MarkdownWorkspace
+            key={selected.id}
             foundation={selected}
             onFoundationComplete={(completedAt, _completionCount, completionHistory) => {
               setClock(Date.now());
@@ -207,7 +212,7 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
                     key={item.id}
                     className="foundation-lesson"
                     type="button"
-                    onClick={() => setSelected(item)}
+                    onClick={() => (window.location.hash = item.id)}
                   >
                     <span className="foundation-lesson-main">
                       <span
