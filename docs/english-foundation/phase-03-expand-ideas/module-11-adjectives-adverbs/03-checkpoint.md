@@ -66,7 +66,7 @@ Với `be`:
 
 ## 2. Kiểm tra nhanh
 
-```quiz-deck id="checkpoint-adj-adv-01"
+```quiz-deck
 cp-01 | single_choice | Chọn cụm đúng. | a beautiful park | a park beautiful | beautiful a park | a beautifully park | 1 | Tính từ beautiful đứng trước danh từ park.
 cp-02 | single_choice | Chọn câu đúng. | My apartment small. | My apartment is small. | My apartment is slowly. | My small is apartment. | 2 | Dùng subject + be + adjective để mô tả apartment.
 cp-03 | single_choice | Hoàn thành câu: My new manager is very ___. | friendly | friendlyly | carefully | slowly | 1 | Friendly là tính từ mô tả manager.
@@ -97,7 +97,7 @@ cp-20 | typing | Gõ câu từ các từ đã xáo: carefully / My father / driv
 
 > Daniel lives in a quiet neighborhood. His apartment is small but comfortable. He usually gets up early and makes breakfast at home. He eats quickly because he starts work at eight. Daniel works carefully and speaks clearly during meetings. He is usually busy in the afternoon. In the evening, he often reads quietly at home.
 
-```quiz-deck id="checkpoint-adj-adv-reading"
+```quiz-deck
 cp-27 | single_choice | Daniel sống ở khu phố như thế nào? | busy | quiet | slow | careful | 2 | Quiet là tính từ mô tả neighborhood.
 cp-28 | single_choice | Căn hộ của Daniel được mô tả như thế nào? | small và comfortable | quiet và busy | careful và clear | early và quick | 1 | Đoạn đọc nói His apartment is small but comfortable.
 cp-29 | single_choice | Vì sao Daniel ăn nhanh? | He is always hungry. | He starts work at eight. | He walks to work. | His breakfast is small. | 2 | Đoạn đọc nói he eats quickly because he starts work at eight.
@@ -172,7 +172,7 @@ Kiểm tra:
 
 ## Ôn tập tổng hợp
 
-```quiz-deck id="checkpoint-adj-adv-review"
+```quiz-deck
 cp-32 | single_choice | Chọn câu đúng để mô tả một người lái xe cẩn thận. | He is a carefully driver. | He is a careful driver. | He is a driver carefully. | He careful is a driver. | 2 | Careful là tính từ nên đứng trước danh từ driver.
 cp-33 | single_choice | Chọn câu đúng để mô tả cách người đó lái xe. | He drives careful. | He drives carefully. | He is drives carefully. | He carefully is drive. | 2 | Carefully là trạng từ mô tả hành động drives.
 cp-34 | single_choice | Chọn câu đúng. | My room is usually quiet. | My room usually is quiet. | My room is quietly usually. | My room usually quiet. | 1 | Với be, usually đứng sau is và quiet là tính từ.
