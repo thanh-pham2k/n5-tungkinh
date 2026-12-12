@@ -341,11 +341,18 @@
   font-weight: 600;
   color: var(--muted);
 }
+#study-content:has(> .phonology-overview:not([hidden])) {
+  padding-block-start: var(--space-3);
+}
 .phonology-overview {
   max-width: 46rem;
+  padding-block-start: 0;
+}
+.phonology-overview > .eyebrow {
+  margin-block: 0 var(--space-1);
 }
 .phonology-overview-description {
-  margin-bottom: var(--space-3);
+  margin-bottom: var(--space-2);
   color: var(--muted);
 }
 .phonology-overview :is(.foundation-phase, .streak-banner) {
