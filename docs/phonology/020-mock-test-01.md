@@ -14,11 +14,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-What is a syllabic consonant?<br><em>Phụ âm âm tiết là gì?</em> | Phụ âm làm hạt nhân của âm tiết. Ví dụ [l̩] trong *little*.
-What does the mark [ ̩ ] below a consonant mean?<br><em>Dấu [ ̩ ] dưới phụ âm có nghĩa gì?</em> | Phụ âm đó có tính âm tiết. Ví dụ [n̩] trong *button*.
-What is a phoneme?<br><em>Âm vị là gì?</em> | Đơn vị âm thanh có chức năng phân biệt nghĩa.
-What makes two words a minimal pair?<br><em>Cặp tối thiểu cần thỏa điều kiện nào?</em> | Hai từ khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
-What do *pin* and *bin* demonstrate?<br><em>*Pin* và *bin* chứng minh điều gì?</em> | /p/ và /b/ là hai âm vị khác nhau trong tiếng Anh.
+*Syllabic consonant* là gì? | Phụ âm làm hạt nhân của âm tiết. Ví dụ [l̩] trong *little*.
+Dấu [ ̩ ] dưới phụ âm có nghĩa gì? | Phụ âm đó có tính âm tiết. Ví dụ [n̩] trong *button*.
+*Phoneme* là gì? | Đơn vị âm thanh có chức năng phân biệt nghĩa.
+*Minimal pair* cần thỏa điều kiện nào? | Hai từ khác nghĩa và chỉ khác một âm vị tại cùng vị trí.
+*Pin* và *bin* chứng minh điều gì? | /p/ và /b/ là hai âm vị khác nhau trong tiếng Anh.
 ```
 
 ## Luyện tập

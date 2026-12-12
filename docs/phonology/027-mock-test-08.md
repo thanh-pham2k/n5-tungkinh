@@ -14,11 +14,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-Give two dictionary words pronounced /tuː/.<br><em>Nêu hai mục từ có phiên âm /tuː/.</em> | {two} — số hai, {too} — cũng, quá.
-Give two words pronounced /bluː/.<br><em>Nêu hai mục từ có phiên âm /bluː/.</em> | {blue} — màu xanh lam, {blow} — dạng quá khứ *blew*.
-Give two words pronounced /hɪə/ in the British English pronunciation used in this course.<br><em>Nêu hai mục từ có phiên âm /hɪə/ theo cách phát âm Anh–Anh của bộ bài.</em> | {hear} — nghe, {here} — ở đây.
-Give two words pronounced /naɪt/.<br><em>Nêu hai mục từ có phiên âm /naɪt/.</em> | {night} — ban đêm, {knight} — hiệp sĩ.
-Why can /siː/ represent both {see} and {sea}?<br><em>Vì sao /siː/ có thể ứng với cả {see} và {sea}?</em> | Cùng dạng phát âm, khác nghĩa nên là hai hình vị khác nhau.
+Nêu hai từ đồng âm (*homophones*) có phiên âm /tuː/. | {two} — số hai, {too} — cũng, quá.
+Nêu hai từ đồng âm (*homophones*) có phiên âm /bluː/. | {blue} — màu xanh lam, {blow} — dạng quá khứ *blew*.
+Nêu hai từ đồng âm (*homophones*) có phiên âm /hɪə/ theo cách phát âm Anh–Anh của bộ bài. | {hear} — nghe, {here} — ở đây.
+Nêu hai từ đồng âm (*homophones*) có phiên âm /naɪt/. | {night} — ban đêm, {knight} — hiệp sĩ.
+Vì sao /siː/ có thể ứng với cả {see} và {sea}? | Cùng dạng phát âm, khác nghĩa nên là hai hình vị khác nhau.
 ```
 
 ## Luyện tập

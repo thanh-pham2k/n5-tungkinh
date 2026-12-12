@@ -23,7 +23,6 @@ test('Phonology catalog contains 29 distinct valid lessons in the agreed order',
     assert.match(theory.content, /## Thẻ ôn nhanh/);
     assert.equal(flashcards.type, 'flipcards');
     assert.ok(flashcards.cards.length >= 5);
-    assert.ok(flashcards.cards.every(({ front }) => /.+<br><em>.+<\/em>/.test(front)));
     assert.match(quizHeading.content, /## Luyện tập/);
     assert.match(theory.content, /## Tóm tắt lý thuyết/);
     assert.equal(deck.type, 'deck');

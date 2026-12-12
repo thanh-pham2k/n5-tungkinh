@@ -14,17 +14,17 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-AC — What word-formation process does *radar* illustrate?<br><em>AC — *radar* minh họa quá trình nào?</em> | **Acronymy** — lấy các chữ cái đầu của *radio detection and ranging* và đọc như một từ.
-AN — What word-formation process does *sandwich* illustrate?<br><em>AN — *sandwich* minh họa quá trình nào?</em> | **Antonomasia** — từ tên riêng hoặc tước hiệu, ở đây là *Earl of Sandwich*.
-BF — What word-formation process does *editor* → *edit* illustrate?<br><em>BF — *editor* → *edit* minh họa quá trình nào?</em> | **Back-formation** — bỏ phần được xem là phụ tố để tạo từ mới.
-BL — What word-formation process does *smoke* + *fog* → *smog* illustrate?<br><em>BL — *smoke* + *fog* → *smog* minh họa quá trình nào?</em> | **Blending** — hòa trộn các phần của hai từ nguồn.
-BO — What word-formation process does *piano* illustrate?<br><em>BO — *piano* minh họa quá trình nào?</em> | **Borrowing** — tiếp nhận một từ từ ngôn ngữ khác, ở đây là tiếng Ý.
-CL — What word-formation process does *laboratory* → *lab* illustrate?<br><em>CL — *laboratory* → *lab* minh họa quá trình nào?</em> | **Clipping** — rút ngắn từ và giữ nghĩa cơ bản.
-CO — What word-formation process does *rain* + *coat* → *raincoat* illustrate?<br><em>CO — *rain* + *coat* → *raincoat* minh họa quá trình nào?</em> | **Compounding** — ghép các dạng từ tự do.
-DE — What word-formation process does *kind* → *kindness* illustrate?<br><em>DE — *kind* → *kindness* minh họa quá trình nào?</em> | **Derivation** — thêm phụ tố phái sinh để tạo từ mới.
-EC — What word-formation process does *buzz* illustrate?<br><em>EC — *buzz* minh họa quá trình nào?</em> | **Echoism** — tạo từ bằng cách mô phỏng âm thanh.
-IN — What word-formation process does *Kodak* illustrate?<br><em>IN — *Kodak* minh họa quá trình nào?</em> | **Invention** — sáng tạo tên từ mới.
-RE — What word-formation process does *tick-tock* illustrate?<br><em>RE — *tick-tock* minh họa quá trình nào?</em> | **Reduplication** — lặp mẫu âm với sự biến đổi nguyên âm.
+AC — *radar* minh họa quá trình *word formation* nào? | **Acronymy** — lấy các chữ cái đầu của *radio detection and ranging* và đọc như một từ.
+AN — *sandwich* minh họa quá trình *word formation* nào? | **Antonomasia** — từ tên riêng hoặc tước hiệu, ở đây là *Earl of Sandwich*.
+BF — *editor* → *edit* minh họa quá trình *word formation* nào? | **Back-formation** — bỏ phần được xem là phụ tố để tạo từ mới.
+BL — *smoke* + *fog* → *smog* minh họa quá trình *word formation* nào? | **Blending** — hòa trộn các phần của hai từ nguồn.
+BO — *piano* minh họa quá trình *word formation* nào? | **Borrowing** — tiếp nhận một từ từ ngôn ngữ khác, ở đây là tiếng Ý.
+CL — *laboratory* → *lab* minh họa quá trình *word formation* nào? | **Clipping** — rút ngắn từ và giữ nghĩa cơ bản.
+CO — *rain* + *coat* → *raincoat* minh họa quá trình *word formation* nào? | **Compounding** — ghép các dạng từ tự do.
+DE — *kind* → *kindness* minh họa quá trình *word formation* nào? | **Derivation** — thêm phụ tố phái sinh để tạo từ mới.
+EC — *buzz* minh họa quá trình *word formation* nào? | **Echoism** — tạo từ bằng cách mô phỏng âm thanh.
+IN — *Kodak* minh họa quá trình *word formation* nào? | **Invention** — sáng tạo tên từ mới.
+RE — *tick-tock* minh họa quá trình *word formation* nào? | **Reduplication** — lặp mẫu âm với sự biến đổi nguyên âm.
 ```
 
 ## Luyện tập

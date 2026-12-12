@@ -14,11 +14,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-What do the marks /ˈ/ and /ˌ/ indicate?<br><em>Dấu /ˈ/ và /ˌ/ biểu thị gì?</em> | /ˈ/ đánh dấu trọng âm chính còn /ˌ/ đánh dấu trọng âm phụ. Dấu đứng trước âm tiết được nhấn.
-How many syllables are in *window* /ˈwɪndəʊ/, and which one is stressed?<br><em>*Window* /ˈwɪndəʊ/ có mấy âm tiết, nhấn ở đâu?</em> | 2 âm tiết, nhấn âm tiết 1.
-How many syllables are in *arrive* /əˈraɪv/, and which one is stressed?<br><em>*Arrive* /əˈraɪv/ có mấy âm tiết, nhấn ở đâu?</em> | 2 âm tiết, nhấn âm tiết 2.
-How many syllables are in *tomorrow* /təˈmɒrəʊ/, and which one is stressed?<br><em>*Tomorrow* /təˈmɒrəʊ/ có mấy âm tiết, nhấn ở đâu?</em> | 3 âm tiết, nhấn âm tiết 2.
-How many syllables are in *afternoon* /ˌɑːftəˈnuːn/, and which one has primary stress?<br><em>*Afternoon* /ˌɑːftəˈnuːn/ có mấy âm tiết, nhấn ở đâu?</em> | 3 âm tiết, trọng âm chính ở âm tiết 3, trọng âm phụ ở âm tiết 1.
+Dấu /ˈ/ và /ˌ/ đánh dấu loại *stress* nào? | /ˈ/ đánh dấu trọng âm chính còn /ˌ/ đánh dấu trọng âm phụ. Dấu đứng trước âm tiết được nhấn.
+*Window* /ˈwɪndəʊ/ có mấy *syllable* và *primary stress* nằm ở đâu? | 2 âm tiết, nhấn âm tiết 1.
+*Arrive* /əˈraɪv/ có mấy *syllable* và *primary stress* nằm ở đâu? | 2 âm tiết, nhấn âm tiết 2.
+*Tomorrow* /təˈmɒrəʊ/ có mấy *syllable* và *primary stress* nằm ở đâu? | 3 âm tiết, nhấn âm tiết 2.
+*Afternoon* /ˌɑːftəˈnuːn/ có mấy *syllable* và *primary stress* nằm ở đâu? | 3 âm tiết, trọng âm chính ở âm tiết 3, trọng âm phụ ở âm tiết 1.
 ```
 
 ## Luyện tập

@@ -14,11 +14,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-Is *chair* S, CX, CP, or GS?<br><em>*Chair* thuộc S, CX, CP hay GS?</em> | **S** (simple) — một hình vị.
-Is *fearless* S, CX, CP, or GS?<br><em>*Fearless* thuộc S, CX, CP hay GS?</em> | **CX** (complex) — *fear + -less*.
-Is *lighthouse* S, CX, CP, or GS?<br><em>*Lighthouse* thuộc S, CX, CP hay GS?</em> | **CP** (compound) — *light + house* tạo một đơn vị từ vựng.
-Is *the bright light* S, CX, CP, or GS?<br><em>*The bright light* thuộc S, CX, CP hay GS?</em> | **GS** (grammatical structure) — cụm danh từ gồm nhiều từ độc lập.
-Why can *ice cream* be a compound even though it is written as two words?<br><em>Vì sao *ice cream* vẫn có thể là CP dù viết cách?</em> | Hai thành phần cùng gọi tên một đơn vị từ vựng. Khoảng trắng không quyết định loại từ.
+*Chair* thuộc S, CX, CP hay GS? | **S** (simple) — một hình vị.
+*Fearless* thuộc S, CX, CP hay GS? | **CX** (complex) — *fear + -less*.
+*Lighthouse* thuộc S, CX, CP hay GS? | **CP** (compound) — *light + house* tạo một đơn vị từ vựng.
+*The bright light* thuộc S, CX, CP hay GS? | **GS** (grammatical structure) — cụm danh từ gồm nhiều từ độc lập.
+Vì sao *ice cream* vẫn có thể là CP dù viết cách? | Hai thành phần cùng gọi tên một đơn vị từ vựng. Khoảng trắng không quyết định loại từ.
 ```
 
 ## Luyện tập

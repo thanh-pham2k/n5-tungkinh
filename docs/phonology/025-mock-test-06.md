@@ -13,11 +13,11 @@
 ## Thẻ ôn nhanh
 
 ```flipcard
-What does a derivational affix do?<br><em>Phụ tố phái sinh có chức năng gì?</em> | Tạo từ mới. Có thể đổi nghĩa, từ loại hoặc cả hai.
-What does an inflectional affix do?<br><em>Phụ tố biến tố có chức năng gì?</em> | Tạo dạng ngữ pháp của từ. Ví dụ *-s* chỉ số nhiều trong *pens*.
-What type of affix is *-ness* in *sadness*?<br><em>*-ness* trong *sadness* là loại phụ tố nào?</em> | Phái sinh. Nó tạo danh từ từ tính từ *sad*.
-What type of affix is *re-* in *reread*?<br><em>*re-* trong *reread* là loại phụ tố nào?</em> | Phái sinh. Nó thêm nghĩa “đọc lại” và giữ từ loại động từ.
-What type of affix is *-ed* in *walked*?<br><em>*-ed* trong *walked* là loại phụ tố nào?</em> | Biến tố. Trong *She walked home*, nó đánh dấu thì quá khứ.
+*Derivational affix* có chức năng gì? | Tạo từ mới. Có thể đổi nghĩa, từ loại hoặc cả hai.
+*Inflectional affix* có chức năng gì? | Tạo dạng ngữ pháp của từ. Ví dụ *-s* chỉ số nhiều trong *pens*.
+*-ness* trong *sadness* là loại *affix* nào? | Phái sinh. Nó tạo danh từ từ tính từ *sad*.
+*re-* trong *reread* là loại *affix* nào? | Phái sinh. Nó thêm nghĩa “đọc lại” và giữ từ loại động từ.
+*-ed* trong *walked* là loại *affix* nào? | Biến tố. Trong *She walked home*, nó đánh dấu thì quá khứ.
 ```
 
 ## Luyện tập
