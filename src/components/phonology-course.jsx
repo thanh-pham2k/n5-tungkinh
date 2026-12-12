@@ -144,7 +144,7 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
         </main>
       )}
 
-      <main className="foundation-page" hidden={!!selected}>
+      <main className="foundation-page phonology-overview" hidden={!!selected}>
         {!embedded && (
           <div
             className="course-nav-bar"
@@ -167,7 +167,7 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
 
         <p className="eyebrow">PHONOLOGY & MORPHOLOGY · DÀNH RIÊNG CHO YENTR</p>
         <h1>Âm vị học & Hình thái học</h1>
-        <p style={{ marginBottom: '24px', color: 'var(--muted)' }}>
+        <p className="phonology-overview-description">
           14 bài học cốt lõi về ngữ âm học, âm vị học và hình thái học tiếng Anh kèm 5 bài ôn tập
           tổng hợp và quiz tương tác.
         </p>
@@ -202,8 +202,9 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
             return (
               <details className="foundation-phase" key={phase}>
                 <summary className="foundation-phase-toggle">
-                  <span>
-                    {title} ({completedCount}/{phaseLessons.length})
+                  <span>{title}</span>
+                  <span className="phonology-phase-progress">
+                    {completedCount}/{phaseLessons.length}
                   </span>
                   <span className="foundation-phase-icon" aria-hidden="true" />
                 </summary>
