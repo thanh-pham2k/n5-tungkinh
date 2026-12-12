@@ -194,7 +194,7 @@ export default function PhonologyCourse({ onLogout, embedded = false }) {
             const completedCount = phaseLessons.filter((l) => l.completedAt).length;
 
             return (
-              <details className="foundation-phase" key={phase} open={true}>
+              <details className="foundation-phase" key={phase}>
                 <summary className="foundation-phase-toggle">
                   <span>
                     {title} ({completedCount}/{phaseLessons.length})

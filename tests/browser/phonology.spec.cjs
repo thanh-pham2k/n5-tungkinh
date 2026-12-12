@@ -18,7 +18,21 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
 
   await page.goto('/phonology/');
   await expect(page.getByRole('heading', { name: 'Âm vị học & Hình thái học' })).toBeVisible();
-  await expect(page.locator('.foundation-lesson')).toHaveCount(19);
+  await expect(page.locator('.foundation-lesson')).toHaveCount(29);
+  const phases = page.locator('.foundation-phase');
+  const firstPhase = phases.first();
+  const toggle = firstPhase.locator('summary');
+  for (const width of [390, 1280]) {
+    await page.setViewportSize({ width, height: 844 });
+    await expect(page.locator('.foundation-phase[open]')).toHaveCount(0);
+    await expect(page.locator('.foundation-lesson:visible')).toHaveCount(0);
+    await toggle.click();
+    await expect(page.locator('.foundation-lesson:visible')).toHaveCount(5);
+    await expect(firstPhase.getByRole('button', { name: /Dạng 3 –/ })).toBeVisible();
+    await toggle.press('Enter');
+    await expect(page.locator('.foundation-lesson:visible')).toHaveCount(0);
+  }
+  await toggle.click();
 
   await page.locator('.foundation-lesson').first().click();
   const reading = page.locator('.course-reading');
@@ -32,6 +46,7 @@ test('Phonology is accessible for yentr, opens lessons with quiz, and saves comp
 
   await reading.getByRole('button', { name: '← Danh sách bài học' }).click();
   await page.reload();
+  await toggle.click();
   await expect(page.getByRole('img', { name: 'Đã hoàn thành' })).toBeVisible();
 });
 
