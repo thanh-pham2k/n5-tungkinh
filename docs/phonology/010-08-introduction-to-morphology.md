@@ -113,19 +113,22 @@ Quan sát:
 | active | act | -ive |
 | fertilize | fertile | -ize |
 
-**Base** là thành phần tiếp nhận phụ tố để tạo từ mới, mang nghĩa chính của cấu trúc đang xét.
+**Base** là thành phần tiếp nhận phụ tố (prefix hoặc suffix) để tạo từ mới, đồng thời mang nghĩa chính của cấu trúc đang xét.
 
-Một base có thể là free morpheme hoặc bound morpheme.
+- **Free base** (cơ sở tự do): có thể đứng độc lập như một từ hoàn chỉnh, ví dụ *act*, *fertile*, *hope*, *care*.
+- **Bound base** (cơ sở ràng buộc): không đứng độc lập được mà phải kết hợp với phụ tố hoặc cơ sở khác, ví dụ *wolv-* (trong *wolves*), *-ject* (trong *reject*, *inject*), *bio-* (trong *biology*).
+
+Ngoài ra, **base không nhất thiết chỉ gồm một morpheme**. Khi từ có nhiều tầng phụ tố, chính phần đã gắn phụ tố trước đó lại trở thành base cho phụ tố tiếp theo (ví dụ: *care* → *careful* → *carefully*, nên base trực tiếp của *-ly* là *careful*, không phải *care*).
 
 #### Ba cách nhận diện Base
 
-| Dấu hiệu | Example |
-| --- | --- |
-| Kết hợp trực tiếp với prefix hoặc suffix | react, active, fertilize |
-| Là biến thể của một hình vị có dạng tự do | depth – deep, wolves – wolf |
-| Có nguồn gốc từ một ngôn ngữ khác | biometrics, microcosm, phraseology |
+| Dấu hiệu | Giải thích nhanh | Example |
+| --- | --- | --- |
+| Kết hợp trực tiếp với prefix hoặc suffix | Thử tách phụ tố đầu/cuối; phần còn lại mang nghĩa gốc chính là base | *re- + act* → *react*; *act + -ive* → *active*; *fertile + -ize* → *fertilize* |
+| Là biến thể của một hình vị có dạng tự do | Khi gắn phụ tố, base có thể biến đổi nhẹ về âm hoặc chữ viết nhưng vẫn là cùng một hình vị | *dep-* (từ *deep*) trong *depth*; *wolv-* (từ *wolf*) trong *wolves* |
+| Có nguồn gốc từ ngôn ngữ khác (Hy Lạp, La-tinh...) | Nhiều gốc từ ngoại lai không đứng một mình trong tiếng Anh nhưng vẫn mang nghĩa chính và nhận phụ tố | *bio-* + *metrics* (*biometrics*), *micro-* + *cosm* (*microcosm*), *phraseo-* + *-logy* (*phraseology*) |
 
-Trong *wolves*, phần *wolv-* là biến thể của *wolf*. Những biến thể hình thức của cùng một morpheme là **allomorphs**.
+Trong *wolves*, phần *wolv-* là biến thể của *wolf*. Những biến thể hình thức của cùng một morpheme được gọi là **allomorphs** (biến thể hình vị).
 
 ### 2.2. Affix – Phụ tố
 
@@ -249,7 +252,7 @@ Không phải mọi chuỗi chữ giống prefix hoặc suffix đều là affix.
 
 quiz-deck
 
-`S08-R01 | single_choice | Từ replayed chứa bao nhiêu morphemes? | 1 | 2 | 4 | 3 | Replay ed gồm ba hình vị re-, play và -ed.
+`S08-R01 | single_choice | Từ replayed chứa bao nhiêu morphemes? | 1 | 2 | 3 | 4 | 3 | Replayed gồm ba hình vị re-, play và -ed.
 S08-R02 | single_choice | Trong hopeless, thành phần nào là free morpheme? | -less | hope | hop | -es | 2 | Hope có thể đứng độc lập với nghĩa.
 S08-R03 | single_choice | Phân tích nào đúng với từ unfair? | Prefix un- và base fair | Base un và suffix -fair | Hai free morphemes | Infix -fa- và base unir | 1 | Un- là tiền tố phủ định đứng trước fair.
 S08-R04 | single_choice | Base trực tiếp của -ly trong carefully là gì? | care | -ful | careful | carefully | 3 | Care kết hợp với -ful trước rồi careful kết hợp với -ly.
