@@ -26,7 +26,7 @@ export async function GET(
     const id = CatalogKey.parse((await context.params).catalogId);
     if (['eviu', 'reading-practice'].includes(id) && owner(request) !== 'thanhpv')
       throw new StudyError(403, 'forbidden', 'Bạn không có quyền xem mục này.');
-    if (['french', 'french-taxi', 'phonology'].includes(id) && owner(request) !== 'yentr')
+    if (['french', 'french-taxi', 'phonology', 'dlnn'].includes(id) && owner(request) !== 'yentr')
       throw new StudyError(403, 'forbidden', 'Bạn không có quyền xem mục này.');
     const data = await studyService().catalog(id);
     if (id === 'visual-samples') assertVisualSamplesAllowed(data, owner(request));

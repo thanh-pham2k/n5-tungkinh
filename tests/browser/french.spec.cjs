@@ -89,7 +89,7 @@ test('Navigation between TOEIC and French works for yentr', async ({ page, conte
   await expect(page.getByRole('heading', { name: '600 từ vựng TOEIC' })).toBeVisible();
 });
 
-test('yentr desktop view has sidebar with exactly two course tabs', async ({ page, context }) => {
+test('yentr desktop view shows its course tabs', async ({ page, context }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await context.clearCookies();
   await context.addCookies([
@@ -108,13 +108,14 @@ test('yentr desktop view has sidebar with exactly two course tabs', async ({ pag
   const sidebar = page.locator('.sidebar');
   await expect(sidebar).toBeVisible();
 
-  // Exactly 3 course tabs in the sidebar
+  // The sidebar includes all yentr courses and menu settings
   const tabs = sidebar.locator('.nav-item');
-  await expect(tabs).toHaveCount(3);
+  await expect(tabs).toHaveCount(6);
   await expect(tabs.nth(0)).toContainText('600 từ vựng TOEIC');
   await expect(tabs.nth(1)).toContainText('Tiếng Pháp A1–A2');
   await expect(tabs.nth(1)).toHaveClass(/is-current/);
   await expect(tabs.nth(2)).toContainText('Le Nouveau Taxi 1 · 24 bài');
+  await expect(sidebar.getByText('Dẫn luận ngôn ngữ (DLNN)')).toBeVisible();
 
   // Does not expose other private courses
   await expect(sidebar.getByText('Instant Vocab')).toHaveCount(0);

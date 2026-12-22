@@ -7751,8 +7751,11 @@
                 "eviu",
                 "french",
                 "french-taxi",
+                "phonology",
+                "dlnn",
                 "reading-practice",
-                "visual-samples"
+                "visual-samples",
+                "tab-config"
               ]
             }
           }

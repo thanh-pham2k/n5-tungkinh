@@ -165,6 +165,7 @@ export const CatalogKey = z.enum([
   'french',
   'french-taxi',
   'phonology',
+  'dlnn',
   'reading-practice',
   'visual-samples',
   'tab-config',

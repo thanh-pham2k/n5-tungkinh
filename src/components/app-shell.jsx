@@ -129,6 +129,7 @@ export default function AppShell({
           ['french', '🇫🇷', 'Tiếng Pháp A1–A2', '/french/'],
           ['french-taxi', '🚕', 'Le Nouveau Taxi 1 · 24 bài', '/french-taxi/'],
           ['phonology', '🗣️', 'Âm vị học', '/phonology/'],
+          ['dlnn', '📖', 'Dẫn luận ngôn ngữ (DLNN)', '/dlnn/'],
         ]
       : [
           ['eviu', '📚', 'EVIU', '/eviu/'],
@@ -160,7 +161,7 @@ export default function AppShell({
   if (loading) return null;
   if (!user) return <LoginView onLoginSuccess={setUser} />;
   if (
-    ['toeic', 'french', 'french-taxi', 'phonology'].includes(currentTab) &&
+    ['toeic', 'french', 'french-taxi', 'phonology', 'dlnn'].includes(currentTab) &&
     user.username !== 'yentr'
   ) {
     return (
