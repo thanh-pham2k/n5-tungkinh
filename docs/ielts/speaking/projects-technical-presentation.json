@@ -1,0 +1,103 @@
+{
+  "videoUrl": "/media/speaking/projects-technical.webm",
+  "sentences": [
+    {
+      "text": "Today, I’d like to talk about my projects and technical experience.",
+      "audioUrl": "/media/speaking/projects-technical/s01.wav",
+      "keywords": [
+        "my projects",
+        "technical experience"
+      ]
+    },
+    {
+      "text": "I’m a software developer with experience in both frontend and backend development.",
+      "audioUrl": "/media/speaking/projects-technical/s02.wav",
+      "keywords": [
+        "software developer",
+        "frontend",
+        "backend development"
+      ]
+    },
+    {
+      "text": "My daily work involves analyzing requirements, writing code, and fixing bugs.",
+      "audioUrl": "/media/speaking/projects-technical/s03.wav",
+      "keywords": [
+        "analyzing requirements",
+        "writing code",
+        "fixing bugs"
+      ]
+    },
+    {
+      "text": "Besides my work, I enjoy building personal projects.",
+      "audioUrl": "/media/speaking/projects-technical/s04.wav",
+      "keywords": [
+        "personal projects"
+      ]
+    },
+    {
+      "text": "One of my personal projects is a learning application for my family.",
+      "audioUrl": "/media/speaking/projects-technical/s05.wav",
+      "keywords": [
+        "learning application",
+        "my family"
+      ]
+    },
+    {
+      "text": "It helps my family members learn vocabulary, practice grammar, and review lessons.",
+      "audioUrl": "/media/speaking/projects-technical/s06.wav",
+      "keywords": [
+        "learn vocabulary",
+        "practice grammar",
+        "review lessons"
+      ]
+    },
+    {
+      "text": "I built the application using React and Next.js.",
+      "audioUrl": "/media/speaking/projects-technical/s07.wav",
+      "keywords": [
+        "React",
+        "Next.js"
+      ]
+    },
+    {
+      "text": "My biggest challenge was making it simple and easy to use.",
+      "audioUrl": "/media/speaking/projects-technical/s08.wav",
+      "keywords": [
+        "biggest challenge",
+        "simple and easy to use"
+      ]
+    },
+    {
+      "text": "To solve this problem, I developed and tested each feature step by step.",
+      "audioUrl": "/media/speaking/projects-technical/s09.wav",
+      "keywords": [
+        "tested each feature",
+        "step by step"
+      ]
+    },
+    {
+      "text": "This experience taught me the importance of simple design and user experience.",
+      "audioUrl": "/media/speaking/projects-technical/s10.wav",
+      "keywords": [
+        "simple design",
+        "user experience"
+      ]
+    },
+    {
+      "text": "It also helped me improve my problem-solving and technical skills.",
+      "audioUrl": "/media/speaking/projects-technical/s11.wav",
+      "keywords": [
+        "problem-solving",
+        "technical skills"
+      ]
+    },
+    {
+      "text": "In the future, I hope to build more useful products that solve real-world problems.",
+      "audioUrl": "/media/speaking/projects-technical/s12.wav",
+      "keywords": [
+        "useful products",
+        "real-world problems"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "speaking-questions-default",
+  "description": "Default local TTS voice profile for Speaking Questions videos and sentence-by-sentence listening tracks.",
+  "engine": "mlx_audio",
+  "pythonEnv": "/Users/thanhpv/Documents/Work/demo-voice/.venv_mlx_tts/bin/python",
+  "model": "mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit",
+  "speaker": "aiden",
+  "language": "english",
+  "instruct": "Speak clearly, calmly, and naturally at a moderate pace, like an English speaking presentation.",
+  "audio": {
+    "sampleRate": 24000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peakNormalize": 0.98
+  },
+  "timing": {
+    "sentenceGapSeconds": 0.5,
+    "outroHoldSeconds": 0.7
+  },
+  "videoMux": {
+    "videoCodec": "libvpx-vp9",
+    "crf": 32,
+    "audioCodec": "libopus",
+    "audioBitrate": "96k",
+    "audioSampleRate": 48000,
+    "audioChannels": 2
+  }
+}

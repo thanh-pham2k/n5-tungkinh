@@ -175,8 +175,15 @@ try {
     .find((item) => item?.videoUrl === '/media/speaking/work-and-my-career.webm');
   if (!presentation)
     throw new Error('Work presentation video is missing; refusing to replace speaking.');
-  const nextSpeaking = speaking.map((topic, index) =>
-    index === 0 ? { ...topic, presentation } : topic,
+  const presentations = new Map(
+    catalog.speaking
+      .filter((topic) => topic.presentation)
+      .map((topic) => [topic.topic, topic.presentation]),
+  );
+  const nextSpeaking = speaking.map((topic) =>
+    presentations.has(topic.topic)
+      ? { ...topic, presentation: presentations.get(topic.topic) }
+      : topic,
   );
   for (const [key, value] of Object.entries(catalog)) {
     if (key !== 'speaking' && value == null) throw new Error(`Catalog key ${key} is empty.`);

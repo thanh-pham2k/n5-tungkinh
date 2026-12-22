@@ -1,0 +1,100 @@
+[
+  {
+    "text": "Today, I’d like to talk about my projects and technical experience.",
+    "keywords": [
+      "my projects",
+      "technical experience"
+    ],
+    "duration": 4.48
+  },
+  {
+    "text": "I’m a software developer with experience in both frontend and backend development.",
+    "keywords": [
+      "software developer",
+      "frontend",
+      "backend development"
+    ],
+    "duration": 5.2
+  },
+  {
+    "text": "My daily work involves analyzing requirements, writing code, and fixing bugs.",
+    "keywords": [
+      "analyzing requirements",
+      "writing code",
+      "fixing bugs"
+    ],
+    "duration": 5.44
+  },
+  {
+    "text": "Besides my work, I enjoy building personal projects.",
+    "keywords": [
+      "personal projects"
+    ],
+    "duration": 4.08
+  },
+  {
+    "text": "One of my personal projects is a learning application for my family.",
+    "keywords": [
+      "learning application",
+      "my family"
+    ],
+    "duration": 4.4
+  },
+  {
+    "text": "It helps my family members learn vocabulary, practice grammar, and review lessons.",
+    "keywords": [
+      "learn vocabulary",
+      "practice grammar",
+      "review lessons"
+    ],
+    "duration": 5.28
+  },
+  {
+    "text": "I built the application using React and Next.js.",
+    "keywords": [
+      "React",
+      "Next.js"
+    ],
+    "duration": 3.68
+  },
+  {
+    "text": "My biggest challenge was making it simple and easy to use.",
+    "keywords": [
+      "biggest challenge",
+      "simple and easy to use"
+    ],
+    "duration": 4.08
+  },
+  {
+    "text": "To solve this problem, I developed and tested each feature step by step.",
+    "keywords": [
+      "tested each feature",
+      "step by step"
+    ],
+    "duration": 5.44
+  },
+  {
+    "text": "This experience taught me the importance of simple design and user experience.",
+    "keywords": [
+      "simple design",
+      "user experience"
+    ],
+    "duration": 4.88
+  },
+  {
+    "text": "It also helped me improve my problem-solving and technical skills.",
+    "keywords": [
+      "problem-solving",
+      "technical skills"
+    ],
+    "duration": 4.4
+  },
+  {
+    "text": "In the future, I hope to build more useful products that solve real-world problems.",
+    "keywords": [
+      "useful products",
+      "real-world problems"
+    ],
+    "duration": 4.8
+  }
+]
